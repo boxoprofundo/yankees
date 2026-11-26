@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         NYY Aggregator — Ticketmaster + SeatGeek + StubHub collector
 // @namespace    boxoprofundo.github.io/yankees-tickets
-// @version      3.21.0
+// @version      3.22.0
 // @description  Scrapes Ticketmaster, SeatGeek and StubHub Yankees prices from YOUR real logged-in browser (where they render normally) and publishes them to the aggregator. All three block automated browsers, so this is the only reliable way to get their per-section prices.
 // @author       boxoprofundo
 // @updateURL    https://yankees.mikeboxer.com/collector.user.js
@@ -155,6 +155,9 @@
   // scheduled home game — including playoffs (gameTypes R,F,D,L,W). Falls back
   // to the hardcoded maps if the fetch fails.
   const NYY_TEAM_ID = 147;
+  // Most games to collect in one run (soonest first). Keeps a run completable so
+  // it reaches the end-of-cycle publish; the site still shows the full schedule.
+  const MAX_COLLECT_GAMES = GM_getValue("yk_max_games", 20);
   const _etISO = new Intl.DateTimeFormat("en-CA",
     { timeZone: "America/New_York", year: "numeric", month: "2-digit", day: "2-digit" });
   const _etHour = new Intl.DateTimeFormat("en-US",
@@ -1621,10 +1624,13 @@
     let upcoming;
     if (disc.events && disc.events.length) {
       for (const e of disc.events) { eidToPk[e.eid] = e.gamePk; eidToUrl[e.eid] = e.url; }
-      upcoming = disc.events.map((e) => ({ eid: e.eid, url: e.url }));
-      await publishSgFallback(disc.events);
+      await publishSgFallback(disc.events);   // event-level price for EVERY game (one cheap API call)
+      // Per-section collection is heavier, so cap it to the soonest N games.
+      const sorted = disc.events.slice().sort((a, b) =>
+        (a.date || "9999") < (b.date || "9999") ? -1 : (a.date || "9999") > (b.date || "9999") ? 1 : 0);
+      upcoming = sorted.slice(0, MAX_COLLECT_GAMES).map((e) => ({ eid: e.eid, url: e.url }));
     } else {
-      upcoming = sgUpcoming();
+      upcoming = sgUpcoming().slice(0, MAX_COLLECT_GAMES);
     }
     // Hardcoded maps backstop any eid discovery didn't cover (or no client id).
     for (const k in SG_EID_TO_PK) if (!(k in eidToPk)) eidToPk[k] = SG_EID_TO_PK[k];
@@ -1862,6 +1868,13 @@
       return new Date(+m[3], +m[1] - 1, +m[2]) >= today;
     });
     if (!entries.length) { setChip("Ticketmaster: no upcoming games"); return 0; }
+    // Cap a run to the soonest N games (date is in the URL as MM-DD-YYYY) so it
+    // actually finishes and publishes. The off-season schedule can be ~81 games
+    // — far too many for one sitting, so runs were being interrupted before the
+    // end-of-cycle publish and nothing was ever saved.
+    const urlDate = (u) => { const m = String(u).match(/(\d\d)-(\d\d)-(\d{4})/); return m ? m[3] + m[1] + m[2] : "99999999"; };
+    entries.sort((a, b) => urlDate(a[1]) < urlDate(b[1]) ? -1 : urlDate(a[1]) > urlDate(b[1]) ? 1 : 0);
+    if (!probeOnly && entries.length > MAX_COLLECT_GAMES) entries = entries.slice(0, MAX_COLLECT_GAMES);
     if (probeOnly) entries = entries.slice(0, 1);
     const eidToPk = {};
     entries.forEach(([eid, , pk]) => { eidToPk[eid] = pk; });
@@ -1997,7 +2010,11 @@
     // 2) Cycle each event page; the per-event worker hooks the page's own API
     //    response. cycle stamps gamePk/url onto each quote it collects.
     const entries = [];
-    for (const e of evList) { const pk = sgGamePk(e.date, e.hour); if (pk) entries.push([e.eid, e.url, pk]); }
+    const evSorted = evList.slice().sort((a, b) =>
+      (a.date || "9999") < (b.date || "9999") ? -1 : (a.date || "9999") > (b.date || "9999") ? 1 : 0);
+    for (const e of evSorted.slice(0, MAX_COLLECT_GAMES)) {
+      const pk = sgGamePk(e.date, e.hour); if (pk) entries.push([e.eid, e.url, pk]);
+    }
     // Gentle pacing (≈5–8s between event pages) so 13 quick loads don't look
     // like a bot and re-trip TickPick's DataDome bot-wall.
     const { collected: raw } = await cycle("TickPick", "yk_tp_job", entries,
@@ -2134,6 +2151,15 @@
   GM_registerMenuCommand("Collect StubHub only", async () => { if (!running) { running = true; try { const n = await runStubHub(); setChip(`StubHub done: ${n}`); } finally { running = false; } } });
   GM_registerMenuCommand("Collect SeatGeek only", async () => { if (!running) { running = true; try { const n = await runSeatGeek(); setChip(`SeatGeek done: ${n}`); } finally { running = false; } } });
   GM_registerMenuCommand("Probe SeatGeek API (1 game)", async () => { if (!running) { running = true; try { await probeSeatGeekApi(); } finally { running = false; } } });
+  GM_registerMenuCommand("Set max games per run (soonest first)", () => {
+    const cur = GM_getValue("yk_max_games", 20);
+    const v = prompt("How many games (soonest first) to collect prices for per run?\n" +
+      "The site still shows the full schedule; this only limits how many get priced so a run finishes.", String(cur));
+    if (v == null) return;
+    const n = Math.max(1, Math.min(200, parseInt(v, 10) || 20));
+    GM_setValue("yk_max_games", n);
+    setChip(`Max games per run set to ${n} — reload the page to apply.`);
+  });
   GM_registerMenuCommand(
     bgTabs() ? "Tabs: background (won't steal focus) — click for foreground"
              : "Tabs: foreground — click for background",
