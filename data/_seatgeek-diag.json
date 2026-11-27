@@ -1,72 +1,103 @@
 {
-  "fetchedAt": "2026-10-06T16:07:18.425Z",
+  "fetchedAt": "2026-11-27T13:26:04.944Z",
   "mode": "direct-api",
   "result": {
     "qty": 2,
     "fetched": [
       {
-        "eid": 18343019,
-        "status": 200,
-        "n": 179,
-        "blocked": false
-      },
-      {
-        "eid": 18343021,
-        "status": 200,
-        "n": 186,
-        "blocked": false
-      },
-      {
-        "eid": 18343028,
+        "eid": 18383561,
         "status": 200,
         "n": 138,
         "blocked": false
       },
       {
-        "eid": 18343029,
+        "eid": 18383564,
         "status": 200,
-        "n": 124,
+        "n": 129,
         "blocked": false
       },
       {
-        "eid": 18343032,
+        "eid": 18383566,
+        "status": 200,
+        "n": 123,
+        "blocked": false
+      },
+      {
+        "eid": 18383569,
         "status": 200,
         "n": 127,
         "blocked": false
       },
       {
-        "eid": 18343033,
+        "eid": 18383570,
         "status": 200,
-        "n": 110,
+        "n": 126,
         "blocked": false
       },
       {
-        "eid": 18343034,
+        "eid": 18383572,
         "status": 200,
-        "n": 92,
+        "n": 111,
         "blocked": false
       },
       {
-        "eid": 18343035,
+        "eid": 18383574,
         "status": 200,
-        "n": 84,
+        "n": 124,
         "blocked": false
       },
       {
-        "eid": 18343040,
+        "eid": 18383575,
         "status": 200,
-        "n": 80,
+        "n": 122,
         "blocked": false
       },
       {
-        "eid": 18343042,
+        "eid": 18383577,
         "status": 200,
-        "n": 56,
+        "n": 124,
         "blocked": false
+      },
+      {
+        "eid": 18383579,
+        "status": 200,
+        "n": 125,
+        "blocked": false
+      },
+      {
+        "eid": 18383582,
+        "status": 200,
+        "n": 125,
+        "blocked": false
+      },
+      {
+        "eid": 18383585,
+        "status": 200,
+        "n": 125,
+        "blocked": false
+      },
+      {
+        "eid": 18383586,
+        "status": 200,
+        "n": 126,
+        "blocked": false
+      },
+      {
+        "eid": 18383587,
+        "status": 200,
+        "n": 126,
+        "blocked": false
+      },
+      {
+        "eid": 18383589,
+        "status": 403,
+        "n": 0,
+        "blocked": true
       }
     ],
+    "saw_listings": true,
     "blocked": false
   },
-  "games": 10,
-  "quotes": 1176
+  "games": 14,
+  "quotes": 1751
 }
