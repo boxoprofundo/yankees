@@ -1,254 +1,328 @@
 {
-  "fetchedAt": "2026-10-07T03:38:42.599Z",
-  "games": 4,
-  "gamesWithData": 2,
-  "sampleEvent": "https://www.ticketmaster.com/2026-ny-yankees-division-series-game-bronx-new-york-10-07-2026/event/1D00652CB3DCC452?promoCode=GRANDSLAM",
-  "totalQuotes": 47,
+  "fetchedAt": "2026-11-27T08:02:55.312Z",
+  "games": 20,
+  "gamesWithData": 7,
+  "sampleEvent": "https://www.ticketmaster.com/new-york-yankees-vs-toronto-blue-bronx-new-york-03-27-2027/event/1D00651B04F7B04A?promoCode=GRANDSLAM",
+  "totalQuotes": 54,
   "promoInSettings": true,
   "promoLen": 9,
   "perGame": [
     {
-      "eid": "1D00652CB3DCC452",
-      "date": "10-07-2026",
+      "eid": "1D00651B04F7B04A",
+      "date": "03-27-2027",
+      "sections": 6,
+      "blocked": false
+    },
+    {
+      "eid": "1D00651B0614B3B9",
+      "date": "03-27-2027",
       "sections": 0,
       "blocked": false
     },
     {
-      "eid": "1D00652CBDE8E197",
-      "date": "10-07-2026",
-      "sections": 22,
+      "eid": "1D00651B04F8B04D",
+      "date": "03-28-2027",
+      "sections": 10,
       "blocked": false
     },
     {
-      "eid": "1D00652CBE24E250",
-      "date": "10-08-2026",
-      "sections": 25,
+      "eid": "1D00651B0615B3BB",
+      "date": "03-28-2027",
+      "sections": 0,
       "blocked": false
     },
     {
-      "eid": "1D00652CB801D045",
-      "date": "10-08-2026",
+      "eid": "1D00651B04F9B055",
+      "date": "03-29-2027",
+      "sections": 8,
+      "blocked": false
+    },
+    {
+      "eid": "1D00651B0615B3BE",
+      "date": "03-29-2027",
+      "sections": 0,
+      "blocked": false
+    },
+    {
+      "eid": "1D00651B04FAB05F",
+      "date": "03-30-2027",
+      "sections": 8,
+      "blocked": false
+    },
+    {
+      "eid": "1D00651B0616B3C0",
+      "date": "03-30-2027",
+      "sections": 0,
+      "blocked": false
+    },
+    {
+      "eid": "1D00651B04FBB062",
+      "date": "03-31-2027",
+      "sections": 8,
+      "blocked": false
+    },
+    {
+      "eid": "1D00651B0617B3C9",
+      "date": "03-31-2027",
+      "sections": 0,
+      "blocked": false
+    },
+    {
+      "eid": "1D00651B04FCB064",
+      "date": "04-09-2027",
+      "sections": 7,
+      "blocked": false
+    },
+    {
+      "eid": "1D00651B0617B3CD",
+      "date": "04-09-2027",
+      "sections": 0,
+      "blocked": false
+    },
+    {
+      "eid": "1D00651B04FDB068",
+      "date": "04-10-2027",
+      "sections": 7,
+      "blocked": false
+    },
+    {
+      "eid": "1D00651B0618B3D0",
+      "date": "04-10-2027",
+      "sections": 0,
+      "blocked": false
+    },
+    {
+      "eid": "1D00651B04FEB06D",
+      "date": "04-11-2027",
+      "sections": 0,
+      "blocked": false
+    },
+    {
+      "eid": "1D00651B0618B3D4",
+      "date": "04-11-2027",
+      "sections": 0,
+      "blocked": false
+    },
+    {
+      "eid": "1D00651B04FFB072",
+      "date": "04-16-2027",
+      "sections": 0,
+      "blocked": false
+    },
+    {
+      "eid": "1D00651B0619B3D7",
+      "date": "04-16-2027",
+      "sections": 0,
+      "blocked": false
+    },
+    {
+      "eid": "1D00651B0500B074",
+      "date": "04-17-2027",
+      "sections": 0,
+      "blocked": false
+    },
+    {
+      "eid": "1D00651B0619B3DA",
+      "date": "04-17-2027",
       "sections": 0,
       "blocked": false
     }
   ],
   "diag": {
-    "title": "2026 NY Yankees Division Series Game 3 Tickets Oct 07, 2026 Bronx, NY | Ticketmaster",
+    "title": "New York Yankees vs. Toronto Blue Jays Tickets Mar 27, 2027 Bronx, NY | Ticketmaster",
     "blocked": false,
-    "bodyLen": 7963,
+    "bodyLen": 8479,
     "sections": {
-      "total": 22,
-      "fromBody": 21,
-      "fromJson": 22,
+      "total": 6,
+      "fromBody": 6,
+      "fromJson": 6,
       "qpReplayPicks": 0
     },
     "offerSample": [
       {
-        "name": "Standard Ticket",
+        "name": "Mastercard Preferred Pricing",
         "type": "standard",
-        "face": 556,
-        "list": 556,
-        "total": 621.64,
+        "face": 360,
+        "list": 360,
+        "total": 438.58,
         "rank": 1
       },
       {
-        "name": "Standard Ticket",
+        "name": "Mastercard Preferred Pricing",
         "type": "standard",
-        "face": 196,
-        "list": 196,
-        "total": 222.7,
+        "face": 150,
+        "list": 150,
+        "total": 182.76,
         "rank": 1
       },
       {
-        "name": "Standard Ticket",
+        "name": "Mastercard Preferred Pricing",
         "type": "standard",
-        "face": 531,
-        "list": 531,
-        "total": 593.97,
+        "face": 306,
+        "list": 306,
+        "total": 372.79,
         "rank": 1
       },
       {
-        "name": "Standard Ticket",
+        "name": "Mastercard Preferred Pricing",
         "type": "standard",
-        "face": 481,
-        "list": 481,
-        "total": 538.53,
+        "face": 290,
+        "list": 290,
+        "total": 353.32,
         "rank": 1
       },
       {
-        "name": "Standard Ticket",
+        "name": "Mastercard Preferred Pricing",
         "type": "standard",
-        "face": 351,
-        "list": 351,
-        "total": 394.45,
+        "face": 270,
+        "list": 270,
+        "total": 328.95,
         "rank": 1
       }
     ],
     "sectionRows": [
-      "Sec 427 • Row 2\nStandard Ticket\n$114",
-      "Sec 410 • Row 11\nStandard Ticket\n$114",
-      "Sec 414 • Row 13\nStandard Ticket\n$139",
-      "Sec 232A • Row 19\nStandard Ticket\n$195",
-      "Sec 233A • Row 14\nStandard Ticket\n$195",
-      "Sec 211 • Row 19\nStandard Ticket\n$205",
-      "Sec 210 • Row 19\nStandard Ticket\n$205",
-      "Sec 109 • Row 14\nStandard Ticket\n$231"
+      "Sec 407A • Row 6\nStandard Ticket\n$26",
+      "Sec 407A • Row 7\nStandard Ticket\n$26",
+      "Sec 406 • Row 4\nStandard Ticket\n$26",
+      "Sec 406 • Row 5\nStandard Ticket\n$26",
+      "Sec 406 • Row 6\nStandard Ticket\n$26",
+      "Sec 406 • Row 7\nStandard Ticket\n$26",
+      "Sec 405 • Row 4\nStandard Ticket\n$26",
+      "Sec 405 • Row 5\nStandard Ticket\n$26"
     ],
     "faceMentions": [],
     "ismdsUrls": [
-      "https://services.ticketmaster.com/api/ismds/event/1D00652CBDE8E197/facets",
-      "https://services.ticketmaster.com/api/ismds/event/1D00652CBDE8E197/quickpicks"
+      "https://services.ticketmaster.com/api/ismds/event/1D00651B04F7B04A/facets",
+      "https://services.ticketmaster.com/api/ismds/event/1D00651B04F7B04A/quickpicks"
     ],
     "promo": {
       "hasCode": true,
-      "found": false,
-      "submitted": false,
+      "found": true,
+      "submitted": true,
       "controls": []
     },
     "faces": {
-      "107": 221,
-      "109": 221,
-      "111": 301,
-      "112": 281,
-      "126": 351,
-      "128": 281,
-      "129": 301,
-      "210": 196,
-      "211": 196,
-      "216": 251,
-      "217": 251,
-      "219": 556,
-      "410": 106,
-      "414": 131,
-      "427": 106,
-      "232A": 186,
-      "233A": 186,
-      "214A": 226,
-      "127B": 281,
-      "127A": 326,
-      "114B": 351,
-      "114A": 351
+      "405": 24,
+      "406": 24,
+      "434B": 24,
+      "434A": 24,
+      "407A": 24,
+      "431A": 30
     },
     "captures": [
       {
-        "url": "https://services.ticketmaster.com/api/ismds/event/1D00652CBDE8E197/facets",
+        "url": "https://services.ticketmaster.com/api/ismds/event/1D00651B04F7B04A/facets",
         "summary": {
-          "bytes": 23360,
+          "bytes": 28494,
           "faceHits": 0,
           "faceSamples": [],
           "priceHits": 0,
           "sectionSamples": [
             "\"name\" : \"DELTA\"",
             "\"name\" : \"FIELD\"",
-            "\"name\" : \"MAINCAFE\"",
             "\"name\" : \"NETSEATS\"",
+            "\"name\" : \"DELTAWC\"",
             "\"name\" : \"FIELDWC\"",
             "\"name\" : \"MAINWC\"",
-            "\"name\" : \"TERRACWC\"",
-            "\"name\" : \"BLCHWC\"",
-            "\"name\" : \"FLDCAFE\"",
-            "\"name\" : \"CFSB\""
+            "\"name\" : \"OBST\"",
+            "\"name\" : \"TERRANA\"",
+            "\"name\" : \"TERNAWC\"",
+            "\"name\" : \"MAIN\""
           ]
         },
-        "sample": "{\n  \"schema\" : \"urn:com.ticketmaster.services:schema:ismds:EventFacets:1.0\",\n  \"meta\" : {\n    \"type\" : \"urn:com.ticketmaster.services:type:ismds:EventFacets\",\n    \"modified\" : \"2026-10-06T19:54:15.541326800Z\",\n    \"expires\" : \"2026-10-06T19:55:15.541326800Z\"\n  },\n  \"eventId\" : \"1D00652CBDE8E197\",\n  \"facets\" : [ {\n    \"areas\" : [ \"14\" ],\n    \"inventoryTypes\" : [ \"primary\" ],\n    \"offerTypes\" : [ \"standard\" ],\n    \"priceLevels\" : [ \"62\" ],\n    \"priceLevelSecnames\" : [ \"P15\" ],\n    \"ticketTypes\" : [ \"004000000001\" ],\n    \"count\" : 13,\n    \"listPriceRange\" : [ {\n      \"currency\" : \"USD\",\n      \"min\" : 216.00,\n      \"max\" : 216.00\n    } ]\n  }, {\n    \"areas\" : [ \"1\" ],\n    \"inventoryTypes\" : [ \"pr"
+        "sample": "{\n  \"schema\" : \"urn:com.ticketmaster.services:schema:ismds:EventFacets:1.0\",\n  \"meta\" : {\n    \"type\" : \"urn:com.ticketmaster.services:type:ismds:EventFacets\",\n    \"modified\" : \"2026-11-27T02:38:12.787715424Z\",\n    \"expires\" : \"2026-11-27T02:39:12.787715424Z\"\n  },\n  \"eventId\" : \"1D00651B04F7B04A\",\n  \"facets\" : [ {\n    \"areas\" : [ \"1\" ],\n    \"inventoryTypes\" : [ \"primary\" ],\n    \"offerTypes\" : [ \"standard\" ],\n    \"priceLevels\" : [ \"62\" ],\n    \"priceLevelSecnames\" : [ \"P15\" ],\n    \"ticketTypes\" : [ \"00C000000001\", \"02C000000006\" ],\n    \"count\" : 71,\n    \"listPriceRange\" : [ {\n      \"currency\" : \"USD\",\n      \"min\" : 120.00,\n      \"max\" : 125.00\n    } ]\n  }, {\n    \"areas\" : [ \"1\", \"2\" ],\n    \"inv"
       },
       {
-        "url": "https://services.ticketmaster.com/api/ismds/event/1D00652CBDE8E197/facets",
+        "url": "https://services.ticketmaster.com/api/ismds/event/1D00651B04F7B04A/facets",
         "summary": {
-          "bytes": 8784,
+          "bytes": 16539,
           "faceHits": 0,
           "faceSamples": [],
           "priceHits": 0,
           "sectionSamples": []
         },
-        "sample": "{\n  \"schema\" : \"urn:com.ticketmaster.services:schema:ismds:EventFacets:1.0\",\n  \"meta\" : {\n    \"type\" : \"urn:com.ticketmaster.services:type:ismds:EventFacets\",\n    \"modified\" : \"2026-10-06T19:54:15.541326800Z\",\n    \"expires\" : \"2026-10-06T19:55:15.541326800Z\"\n  },\n  \"eventId\" : \"1D00652CBDE8E197\",\n  \"facets\" : [ {\n    \"shapes\" : [ \"s_26\" ],\n    \"count\" : 2,\n    \"listPriceRange\" : [ {\n      \"currency\" : \"USD\",\n      \"min\" : 216.00,\n      \"max\" : 216.00\n    } ]\n  }, {\n    \"shapes\" : [ \"s_40\" ],\n    \"count\" : 4,\n    \"listPriceRange\" : [ {\n      \"currency\" : \"USD\",\n      \"min\" : 216.00,\n      \"max\" : 216.00\n    } ]\n  }, {\n    \"shapes\" : [ \"s_41\" ],\n    \"count\" : 2,\n    \"listPriceRange\" : [ {\n    "
+        "sample": "{\n  \"schema\" : \"urn:com.ticketmaster.services:schema:ismds:EventFacets:1.0\",\n  \"meta\" : {\n    \"type\" : \"urn:com.ticketmaster.services:type:ismds:EventFacets\",\n    \"modified\" : \"2026-11-27T02:38:12.787715424Z\",\n    \"expires\" : \"2026-11-27T02:39:12.787715424Z\"\n  },\n  \"eventId\" : \"1D00651B04F7B04A\",\n  \"facets\" : [ {\n    \"shapes\" : [ \"s_24\" ],\n    \"count\" : 13,\n    \"listPriceRange\" : [ {\n      \"currency\" : \"USD\",\n      \"min\" : 125.00,\n      \"max\" : 125.00\n    } ]\n  }, {\n    \"shapes\" : [ \"s_25\" ],\n    \"count\" : 38,\n    \"listPriceRange\" : [ {\n      \"currency\" : \"USD\",\n      \"min\" : 125.00,\n      \"max\" : 125.00\n    } ]\n  }, {\n    \"shapes\" : [ \"s_26\" ],\n    \"count\" : 4,\n    \"listPriceRange\" : [ {\n  "
       },
       {
-        "url": "https://services.ticketmaster.com/api/ismds/event/1D00652CBDE8E197/facets",
+        "url": "https://services.ticketmaster.com/api/ismds/event/1D00651B04F7B04A/facets",
         "summary": {
-          "bytes": 44244,
+          "bytes": 84050,
           "faceHits": 8,
           "faceSamples": [
-            "\"faceValue\" : 556.00",
-            "\"faceValue\" : 196.00",
-            "\"faceValue\" : 531.00",
-            "\"faceValue\" : 481.00",
-            "\"faceValue\" : 351.00",
-            "\"faceValue\" : 326.00",
-            "\"faceValue\" : 301.00",
-            "\"faceValue\" : 281.00"
+            "\"faceValue\" : 360.00",
+            "\"faceValue\" : 150.00",
+            "\"faceValue\" : 306.00",
+            "\"faceValue\" : 290.00",
+            "\"faceValue\" : 270.00",
+            "\"faceValue\" : 162.00",
+            "\"faceValue\" : 150.00",
+            "\"faceValue\" : 115.00"
           ],
-          "priceHits": 120,
+          "priceHits": 240,
           "sectionSamples": [
             "\"name\" : \"Standard Ticket\""
           ]
         },
-        "sample": "{\n  \"schema\" : \"urn:com.ticketmaster.services:schema:ismds:EventFacets:1.0\",\n  \"meta\" : {\n    \"type\" : \"urn:com.ticketmaster.services:type:ismds:EventFacets\",\n    \"modified\" : \"2026-10-06T19:54:15.541326800Z\",\n    \"expires\" : \"2026-10-06T19:55:15.541326800Z\"\n  },\n  \"eventId\" : \"1D00652CBDE8E197\",\n  \"facets\" : [ {\n    \"inventoryTypes\" : [ \"primary\" ],\n    \"offers\" : [ \"GJ6DIMBQGAYDAMBQGAYXYNRS\" ],\n    \"count\" : 13,\n    \"listPriceRange\" : [ {\n      \"currency\" : \"USD\",\n      \"min\" : 216.00,\n      \"max\" : 216.00\n    } ]\n  }, {\n    \"inventoryTypes\" : [ \"primary\" ],\n    \"offers\" : [ \"GJ6DIMBQGAYDAMBQGAYXYNRR\" ],\n    \"count\" : 6,\n    \"listPriceRange\" : [ {\n      \"currency\" : \"USD\",\n      \"min\" : 22"
+        "sample": "{\n  \"schema\" : \"urn:com.ticketmaster.services:schema:ismds:EventFacets:1.0\",\n  \"meta\" : {\n    \"type\" : \"urn:com.ticketmaster.services:type:ismds:EventFacets\",\n    \"modified\" : \"2026-11-27T02:38:12.787715424Z\",\n    \"expires\" : \"2026-11-27T02:39:12.787715424Z\"\n  },\n  \"eventId\" : \"1D00651B04F7B04A\",\n  \"facets\" : [ {\n    \"inventoryTypes\" : [ \"primary\" ],\n    \"offers\" : [ \"GJ6DEQZQGAYDAMBQGAYDM7BWGI\", \"GJ6EGMBQGAYDAMBQGAYXYNRS\" ],\n    \"count\" : 108,\n    \"listPriceRange\" : [ {\n      \"currency\" : \"USD\",\n      \"min\" : 120.00,\n      \"max\" : 125.00\n    } ]\n  }, {\n    \"inventoryTypes\" : [ \"primary\" ],\n    \"offers\" : [ \"GJ6DEQZQGAYDAMBQGAYDM7BWGA\", \"GJ6EGMBQGAYDAMBQGAYXYNRQ\" ],\n    \"count\" : 39,\n    \"li"
       },
       {
-        "url": "https://services.ticketmaster.com/api/ismds/event/1D00652CBDE8E197/quickpicks",
+        "url": "https://services.ticketmaster.com/api/ismds/event/1D00651B04F7B04A/facets",
         "summary": {
-          "bytes": 52932,
-          "faceHits": 8,
+          "bytes": 1169,
+          "faceHits": 0,
+          "faceSamples": [],
+          "priceHits": 0,
+          "sectionSamples": []
+        },
+        "sample": null
+      },
+      {
+        "url": "https://services.ticketmaster.com/api/ismds/event/1D00651B04F7B04A/facets",
+        "summary": {
+          "bytes": 5609,
+          "faceHits": 0,
+          "faceSamples": [],
+          "priceHits": 0,
+          "sectionSamples": []
+        },
+        "sample": null
+      },
+      {
+        "url": "https://services.ticketmaster.com/api/ismds/event/1D00651B04F7B04A/quickpicks",
+        "summary": {
+          "bytes": 39413,
+          "faceHits": 4,
           "faceSamples": [
-            "\"faceValue\" : 106.00",
-            "\"faceValue\" : 131.00",
-            "\"faceValue\" : 186.00",
-            "\"faceValue\" : 196.00",
-            "\"faceValue\" : 221.00",
-            "\"faceValue\" : 226.00",
-            "\"faceValue\" : 251.00",
-            "\"faceValue\" : 281.00"
+            "\"faceValue\" : 24.00",
+            "\"faceValue\" : 24.00",
+            "\"faceValue\" : 29.00",
+            "\"faceValue\" : 30.00"
           ],
-          "priceHits": 60,
+          "priceHits": 20,
           "sectionSamples": [
-            "\"section\" : \"410\"",
-            "\"section\" : \"427\"",
-            "\"section\" : \"414\"",
-            "\"section\" : \"232A\"",
-            "\"section\" : \"233A\"",
-            "\"section\" : \"211\"",
-            "\"section\" : \"210\"",
-            "\"section\" : \"109\"",
-            "\"section\" : \"107\"",
-            "\"section\" : \"214A\""
+            "\"section\" : \"434B\"",
+            "\"section\" : \"434A\"",
+            "\"section\" : \"405\"",
+            "\"section\" : \"406\"",
+            "\"section\" : \"407A\"",
+            "\"section\" : \"431A\"",
+            "\"name\" : \"Standard Ticket\"",
+            "\"name\" : \"GRAND\""
           ]
         },
-        "sample": "{\n  \"schema\" : \"urn:com.ticketmaster.services:schema:ismds:QuickPicks:4.0\",\n  \"meta\" : {\n    \"type\" : \"urn:com.ticketmaster.services:type:ismds:QuickPicks\",\n    \"modified\" : \"2026-10-06T19:53:14.860581637Z\",\n    \"expires\" : \"2026-10-06T19:54:14.860581637Z\"\n  },\n  \"eventId\" : \"1D00652CBDE8E197\",\n  \"offset\" : 0,\n  \"total\" : 26,\n  \"picks\" : [ {\n    \"type\" : \"seat\",\n    \"selection\" : \"standard\",\n    \"quality\" : 0.388889,\n    \"section\" : \"410\",\n    \"row\" : \"11\",\n    \"offerGroups\" : [ {\n      \"offers\" : [ \"GJ6DIMBQGAYDAMBQGAYXYNZV\" ],\n      \"places\" : [ \"GQYTAORRGE5DS\", \"GQYTAORRGE5DCMA\" ],\n      \"seats\" : [ \"9\", \"10\" ],\n      \"coordinates\" : [ ]\n    } ],\n    \"area\" : \"6\",\n    \"areasForPerks\" : [ "
-      },
-      {
-        "url": "https://services.ticketmaster.com/api/ismds/event/1D00652CBDE8E197/facets",
-        "summary": {
-          "bytes": 1120,
-          "faceHits": 0,
-          "faceSamples": [],
-          "priceHits": 0,
-          "sectionSamples": []
-        },
-        "sample": null
-      },
-      {
-        "url": "https://services.ticketmaster.com/api/ismds/event/1D00652CBDE8E197/facets",
-        "summary": {
-          "bytes": 4877,
-          "faceHits": 0,
-          "faceSamples": [],
-          "priceHits": 0,
-          "sectionSamples": []
-        },
-        "sample": null
+        "sample": "{\n  \"schema\" : \"urn:com.ticketmaster.services:schema:ismds:QuickPicks:4.0\",\n  \"meta\" : {\n    \"type\" : \"urn:com.ticketmaster.services:type:ismds:QuickPicks\",\n    \"modified\" : \"2026-11-27T02:41:40.634508274Z\",\n    \"expires\" : \"2026-11-27T02:42:40.634508274Z\"\n  },\n  \"eventId\" : \"1D00651B04F7B04A\",\n  \"offset\" : 0,\n  \"total\" : 336,\n  \"picks\" : [ {\n    \"type\" : \"seat\",\n    \"selection\" : \"standard\",\n    \"quality\" : 0.340988,\n    \"section\" : \"434B\",\n    \"row\" : \"4\",\n    \"offerGroups\" : [ {\n      \"offers\" : [ \"GJ6DEQZQGAYDAMBQGAYDM7BXG4\", \"GJ6EGMBQGAYDAMBQGAYXYNZX\" ],\n      \"places\" : [ \"GQZTIQR2GQ5DM\", \"GQZTIQR2GQ5DO\" ],\n      \"seats\" : [ \"6\", \"7\" ],\n      \"coordinates\" : [ ]\n    } ],\n    \"area\" : \""
       }
     ],
     "rawFace": [
       {
-        "url": "https://services.ticketmaster.com/api/ismds/event/1D00652CBDE8E197/facets",
-        "faces": 24,
-        "body": "{\n  \"schema\" : \"urn:com.ticketmaster.services:schema:ismds:EventFacets:1.0\",\n  \"meta\" : {\n    \"type\" : \"urn:com.ticketmaster.services:type:ismds:EventFacets\",\n    \"modified\" : \"2026-10-06T19:54:15.541326800Z\",\n    \"expires\" : \"2026-10-06T19:55:15.541326800Z\"\n  },\n  \"eventId\" : \"1D00652CBDE8E197\",\n  \"facets\" : [ {\n    \"inventoryTypes\" : [ \"primary\" ],\n    \"offers\" : [ \"GJ6DIMBQGAYDAMBQGAYXYNRS\" ],\n    \"count\" : 13,\n    \"listPriceRange\" : [ {\n      \"currency\" : \"USD\",\n      \"min\" : 216.00,\n      \"max\" : 216.00\n    } ]\n  }, {\n    \"inventoryTypes\" : [ \"primary\" ],\n    \"offers\" : [ \"GJ6DIMBQGAYDAMBQGAYXYNRR\" ],\n    \"count\" : 6,\n    \"listPriceRange\" : [ {\n      \"currency\" : \"USD\",\n      \"min\" : 221.00,\n      \"max\" : 221.00\n    } ]\n  }, {\n    \"inventoryTypes\" : [ \"primary\" ],\n    \"offers\" : [ \"GJ6DIMBQGAYDAMBQGAYXYNJX\" ],\n    \"count\" : 11,\n    \"listPriceRange\" : [ {\n      \"currency\" : \"USD\",\n      \"min\" : 301.00,\n      \"max\" : 301.00\n    } ]\n  }, {\n    \"inventoryTypes\" : [ \"primary\" ],\n    \"offers\" : [ \"GJ6DIMBQGAYDAMBQGAYXYNJZ\" ],\n    \"count\" : 2,\n    \"listPriceRange\" : [ {\n      \"currency\" : \"USD\",\n      \"min\" : 251.00,\n      \"max\" : 251.00\n    } ]\n  }, {\n    \"inventoryTypes\" : [ \"primary\" ],\n    \"offers\" : [ \"GJ6DIMBQGAYDAMBQGAYXYNJY\" ],\n    \"count\" : 22,\n    \"listPriceRange\" : [ {\n      \"currency\" : \"USD\",\n      \"min\" : 281.00,\n      \"max\" : 281.00\n    } ]\n  }, {\n    \"inventoryTypes\" : [ \"primary\" ],\n    \"offers\" : [ \"GJ6DIMBQGAYDAMBQGAYXYNJV\" ],\n    \"count\" : 10,\n    \"listPrice"
+        "url": "https://services.ticketmaster.com/api/ismds/event/1D00651B04F7B04A/facets",
+        "faces": 48,
+        "body": "{\n  \"schema\" : \"urn:com.ticketmaster.services:schema:ismds:EventFacets:1.0\",\n  \"meta\" : {\n    \"type\" : \"urn:com.ticketmaster.services:type:ismds:EventFacets\",\n    \"modified\" : \"2026-11-27T02:38:12.787715424Z\",\n    \"expires\" : \"2026-11-27T02:39:12.787715424Z\"\n  },\n  \"eventId\" : \"1D00651B04F7B04A\",\n  \"facets\" : [ {\n    \"inventoryTypes\" : [ \"primary\" ],\n    \"offers\" : [ \"GJ6DEQZQGAYDAMBQGAYDM7BWGI\", \"GJ6EGMBQGAYDAMBQGAYXYNRS\" ],\n    \"count\" : 108,\n    \"listPriceRange\" : [ {\n      \"currency\" : \"USD\",\n      \"min\" : 120.00,\n      \"max\" : 125.00\n    } ]\n  }, {\n    \"inventoryTypes\" : [ \"primary\" ],\n    \"offers\" : [ \"GJ6DEQZQGAYDAMBQGAYDM7BWGA\", \"GJ6EGMBQGAYDAMBQGAYXYNRQ\" ],\n    \"count\" : 39,\n    \"listPriceRange\" : [ {\n      \"currency\" : \"USD\",\n      \"min\" : 145.00,\n      \"max\" : 150.00\n    } ]\n  }, {\n    \"inventoryTypes\" : [ \"primary\" ],\n    \"offers\" : [ \"GJ6DEQZQGAYDAMBQGAYDM7BVHA\", \"GJ6EGMBQGAYDAMBQGAYXYNJY\" ],\n    \"count\" : 141,\n    \"listPriceRange\" : [ {\n      \"currency\" : \"USD\",\n      \"min\" : 162.00,\n      \"max\" : 167.00\n    } ]\n  }, {\n    \"inventoryTypes\" : [ \"primary\" ],\n    \"offers\" : [ \"GJ6DEQZQGAYDAMBQGAYDM7BVGU\", \"GJ6EGMBQGAYDAMBQGAYXYNJV\" ],\n    \"count\" : 71,\n    \"listPriceRange\" : [ {\n      \"currency\" : \"USD\",\n      \"min\" : 270.00,\n      \"max\" : 275.00\n    } ]\n  }, {\n    \"inventoryTypes\" : [ \"primary\" ],\n    \"offers\" : [ \"GJ6DEQZQGAYDAMBQGAYDM7BVGI\", \"GJ6EGMBQGAYDAMBQGAYXYNJS\" ],\n    \"count\" : 32,\n    \"listPriceRange\" : [ {\n      \"currency\" : \"USD\",\n      \"min\" : 306.00,"
       },
       {
-        "url": "https://services.ticketmaster.com/api/ismds/event/1D00652CBDE8E197/quickpicks",
-        "faces": 12,
-        "body": "{\n  \"schema\" : \"urn:com.ticketmaster.services:schema:ismds:QuickPicks:4.0\",\n  \"meta\" : {\n    \"type\" : \"urn:com.ticketmaster.services:type:ismds:QuickPicks\",\n    \"modified\" : \"2026-10-06T19:53:14.860581637Z\",\n    \"expires\" : \"2026-10-06T19:54:14.860581637Z\"\n  },\n  \"eventId\" : \"1D00652CBDE8E197\",\n  \"offset\" : 0,\n  \"total\" : 26,\n  \"picks\" : [ {\n    \"type\" : \"seat\",\n    \"selection\" : \"standard\",\n    \"quality\" : 0.388889,\n    \"section\" : \"410\",\n    \"row\" : \"11\",\n    \"offerGroups\" : [ {\n      \"offers\" : [ \"GJ6DIMBQGAYDAMBQGAYXYNZV\" ],\n      \"places\" : [ \"GQYTAORRGE5DS\", \"GQYTAORRGE5DCMA\" ],\n      \"seats\" : [ \"9\", \"10\" ],\n      \"coordinates\" : [ ]\n    } ],\n    \"area\" : \"6\",\n    \"areasForPerks\" : [ ],\n    \"descriptionId\" : \"IE5DM\",\n    \"maxQuantity\" : 2,\n    \"shapes\" : null,\n    \"snapshotImageUrl\" : \"image?systemId=HOST&sectionNames=410&placeId=GQYTAORRGE5DS\"\n  }, {\n    \"type\" : \"seat\",\n    \"selection\" : \"standard\",\n    \"quality\" : 0.401515,\n    \"section\" : \"427\",\n    \"row\" : \"2\",\n    \"offerGroups\" : [ {\n      \"offers\" : [ \"GJ6DIMBQGAYDAMBQGAYXYNZV\" ],\n      \"places\" : [ \"GQZDOORSHIYTC\", \"GQZDOORSHIYTE\" ],\n      \"seats\" : [ \"11\", \"12\" ],\n      \"coordinates\" : [ ]\n    } ],\n    \"area\" : \"6\",\n    \"areasForPerks\" : [ ],\n    \"descriptionId\" : \"IE5DM\",\n    \"maxQuantity\" : 2,\n    \"shapes\" : null,\n    \"snapshotImageUrl\" : \"image?systemId=HOST&sectionNames=427&placeId=GQZDOORSHIYTC\"\n  }, {\n    \"type\" : \"seat\",\n    \"selection\" : \"standard\",\n    \"quality\" : 0.446970,\n    \"section\" : \"414\",\n    "
+        "url": "https://services.ticketmaster.com/api/ismds/event/1D00651B04F7B04A/quickpicks",
+        "faces": 4,
+        "body": "{\n  \"schema\" : \"urn:com.ticketmaster.services:schema:ismds:QuickPicks:4.0\",\n  \"meta\" : {\n    \"type\" : \"urn:com.ticketmaster.services:type:ismds:QuickPicks\",\n    \"modified\" : \"2026-11-27T02:41:40.634508274Z\",\n    \"expires\" : \"2026-11-27T02:42:40.634508274Z\"\n  },\n  \"eventId\" : \"1D00651B04F7B04A\",\n  \"offset\" : 0,\n  \"total\" : 336,\n  \"picks\" : [ {\n    \"type\" : \"seat\",\n    \"selection\" : \"standard\",\n    \"quality\" : 0.340988,\n    \"section\" : \"434B\",\n    \"row\" : \"4\",\n    \"offerGroups\" : [ {\n      \"offers\" : [ \"GJ6DEQZQGAYDAMBQGAYDM7BXG4\", \"GJ6EGMBQGAYDAMBQGAYXYNZX\" ],\n      \"places\" : [ \"GQZTIQR2GQ5DM\", \"GQZTIQR2GQ5DO\" ],\n      \"seats\" : [ \"6\", \"7\" ],\n      \"coordinates\" : [ ]\n    } ],\n    \"area\" : \"6\",\n    \"areasForPerks\" : [ ],\n    \"descriptionId\" : \"IE5DM\",\n    \"maxQuantity\" : 2,\n    \"shapes\" : null,\n    \"snapshotImageUrl\" : \"image?systemId=HOST&sectionNames=434B&placeId=GQZTIQR2GQ5DM\"\n  }, {\n    \"type\" : \"seat\",\n    \"selection\" : \"standard\",\n    \"quality\" : 0.340988,\n    \"section\" : \"434B\",\n    \"row\" : \"5\",\n    \"offerGroups\" : [ {\n      \"offers\" : [ \"GJ6DEQZQGAYDAMBQGAYDM7BXG4\", \"GJ6EGMBQGAYDAMBQGAYXYNZX\" ],\n      \"places\" : [ \"GQZTIQR2GU5DG\", \"GQZTIQR2GU5DI\" ],\n      \"seats\" : [ \"3\", \"4\" ],\n      \"coordinates\" : [ ]\n    } ],\n    \"area\" : \"6\",\n    \"areasForPerks\" : [ ],\n    \"descriptionId\" : \"IE5DM\",\n    \"maxQuantity\" : 9,\n    \"shapes\" : null,\n    \"snapshotImageUrl\" : \"image?systemId=HOST&sectionNames=434B&placeId=GQZTIQR2GU5DG\"\n  }, {\n    \"type\" : \"seat\",\n    \"selection\" : \"stand"
       }
     ]
   }
