@@ -1,0 +1,3629 @@
+{
+  "fetchedAt": "2026-09-25T19:08:12Z",
+  "quotes": [
+    {
+      "gamePk": 823491,
+      "provider": "Gametime",
+      "section": "203",
+      "price": 21.0,
+      "faceValue": 30.49,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-25-2026-bronx-ny-yankee-stadium/events/68af5299504ca5fba8a2b1a0?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Gametime",
+      "section": "B",
+      "price": 21.0,
+      "faceValue": null,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-25-2026-bronx-ny-yankee-stadium/events/68af5299504ca5fba8a2b1a0?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Gametime",
+      "section": "409",
+      "price": 21.0,
+      "faceValue": 26.13,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-25-2026-bronx-ny-yankee-stadium/events/68af5299504ca5fba8a2b1a0?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Gametime",
+      "section": "419",
+      "price": 21.0,
+      "faceValue": 35.93,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-25-2026-bronx-ny-yankee-stadium/events/68af5299504ca5fba8a2b1a0?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Gametime",
+      "section": "421",
+      "price": 21.0,
+      "faceValue": 33.75,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-25-2026-bronx-ny-yankee-stadium/events/68af5299504ca5fba8a2b1a0?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Gametime",
+      "section": "418",
+      "price": 21.0,
+      "faceValue": null,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-25-2026-bronx-ny-yankee-stadium/events/68af5299504ca5fba8a2b1a0?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Gametime",
+      "section": "422",
+      "price": 21.0,
+      "faceValue": 35.93,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-25-2026-bronx-ny-yankee-stadium/events/68af5299504ca5fba8a2b1a0?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Gametime",
+      "section": "413",
+      "price": 21.0,
+      "faceValue": 31.58,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-25-2026-bronx-ny-yankee-stadium/events/68af5299504ca5fba8a2b1a0?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Gametime",
+      "section": "A",
+      "price": 21.0,
+      "faceValue": null,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-25-2026-bronx-ny-yankee-stadium/events/68af5299504ca5fba8a2b1a0?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Gametime",
+      "section": "417",
+      "price": 21.0,
+      "faceValue": 33.75,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-25-2026-bronx-ny-yankee-stadium/events/68af5299504ca5fba8a2b1a0?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Gametime",
+      "section": "410",
+      "price": 21.0,
+      "faceValue": 28.0,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-25-2026-bronx-ny-yankee-stadium/events/68af5299504ca5fba8a2b1a0?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Gametime",
+      "section": "237",
+      "price": 23.0,
+      "faceValue": 32.73,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-25-2026-bronx-ny-yankee-stadium/events/68af5299504ca5fba8a2b1a0?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Gametime",
+      "section": "204",
+      "price": 23.0,
+      "faceValue": 39.2,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-25-2026-bronx-ny-yankee-stadium/events/68af5299504ca5fba8a2b1a0?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Gametime",
+      "section": "238",
+      "price": 23.0,
+      "faceValue": 32.73,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-25-2026-bronx-ny-yankee-stadium/events/68af5299504ca5fba8a2b1a0?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Gametime",
+      "section": "405",
+      "price": 26.0,
+      "faceValue": 27.59,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-25-2026-bronx-ny-yankee-stadium/events/68af5299504ca5fba8a2b1a0?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Gametime",
+      "section": "433",
+      "price": 29.0,
+      "faceValue": null,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-25-2026-bronx-ny-yankee-stadium/events/68af5299504ca5fba8a2b1a0?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Gametime",
+      "section": "414",
+      "price": 29.0,
+      "faceValue": 51.56,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-25-2026-bronx-ny-yankee-stadium/events/68af5299504ca5fba8a2b1a0?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Gametime",
+      "section": "411",
+      "price": 30.0,
+      "faceValue": 28.0,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-25-2026-bronx-ny-yankee-stadium/events/68af5299504ca5fba8a2b1a0?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Gametime",
+      "section": "429",
+      "price": 30.0,
+      "faceValue": 31.57,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-25-2026-bronx-ny-yankee-stadium/events/68af5299504ca5fba8a2b1a0?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Gametime",
+      "section": "430",
+      "price": 31.0,
+      "faceValue": 31.58,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-25-2026-bronx-ny-yankee-stadium/events/68af5299504ca5fba8a2b1a0?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Gametime",
+      "section": "236",
+      "price": 32.0,
+      "faceValue": 5.74,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-25-2026-bronx-ny-yankee-stadium/events/68af5299504ca5fba8a2b1a0?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Gametime",
+      "section": "408",
+      "price": 32.0,
+      "faceValue": null,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-25-2026-bronx-ny-yankee-stadium/events/68af5299504ca5fba8a2b1a0?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Gametime",
+      "section": "427",
+      "price": 32.0,
+      "faceValue": 31.58,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-25-2026-bronx-ny-yankee-stadium/events/68af5299504ca5fba8a2b1a0?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Gametime",
+      "section": "235",
+      "price": 34.0,
+      "faceValue": 32.73,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-25-2026-bronx-ny-yankee-stadium/events/68af5299504ca5fba8a2b1a0?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Gametime",
+      "section": "406",
+      "price": 34.0,
+      "faceValue": null,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-25-2026-bronx-ny-yankee-stadium/events/68af5299504ca5fba8a2b1a0?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Gametime",
+      "section": "425",
+      "price": 36.0,
+      "faceValue": 35.93,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-25-2026-bronx-ny-yankee-stadium/events/68af5299504ca5fba8a2b1a0?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Gametime",
+      "section": "C",
+      "price": 36.0,
+      "faceValue": null,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-25-2026-bronx-ny-yankee-stadium/events/68af5299504ca5fba8a2b1a0?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Gametime",
+      "section": "330",
+      "price": 38.0,
+      "faceValue": 35.39,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-25-2026-bronx-ny-yankee-stadium/events/68af5299504ca5fba8a2b1a0?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Gametime",
+      "section": "424",
+      "price": 38.0,
+      "faceValue": 35.92,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-25-2026-bronx-ny-yankee-stadium/events/68af5299504ca5fba8a2b1a0?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Gametime",
+      "section": "211",
+      "price": 39.0,
+      "faceValue": 70.76,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-25-2026-bronx-ny-yankee-stadium/events/68af5299504ca5fba8a2b1a0?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Gametime",
+      "section": "202",
+      "price": 39.0,
+      "faceValue": 30.48,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-25-2026-bronx-ny-yankee-stadium/events/68af5299504ca5fba8a2b1a0?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Gametime",
+      "section": "314",
+      "price": 39.0,
+      "faceValue": null,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-25-2026-bronx-ny-yankee-stadium/events/68af5299504ca5fba8a2b1a0?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Gametime",
+      "section": "428",
+      "price": 40.0,
+      "faceValue": 28.0,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-25-2026-bronx-ny-yankee-stadium/events/68af5299504ca5fba8a2b1a0?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Gametime",
+      "section": "305",
+      "price": 49.0,
+      "faceValue": null,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-25-2026-bronx-ny-yankee-stadium/events/68af5299504ca5fba8a2b1a0?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Gametime",
+      "section": "416",
+      "price": 49.0,
+      "faceValue": 35.93,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-25-2026-bronx-ny-yankee-stadium/events/68af5299504ca5fba8a2b1a0?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Gametime",
+      "section": "328",
+      "price": 55.0,
+      "faceValue": 45.72,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-25-2026-bronx-ny-yankee-stadium/events/68af5299504ca5fba8a2b1a0?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Gametime",
+      "section": "129",
+      "price": 61.0,
+      "faceValue": 213.22,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-25-2026-bronx-ny-yankee-stadium/events/68af5299504ca5fba8a2b1a0?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Gametime",
+      "section": "107",
+      "price": 64.0,
+      "faceValue": null,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-25-2026-bronx-ny-yankee-stadium/events/68af5299504ca5fba8a2b1a0?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Gametime",
+      "section": "307",
+      "price": 64.0,
+      "faceValue": null,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-25-2026-bronx-ny-yankee-stadium/events/68af5299504ca5fba8a2b1a0?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Gametime",
+      "section": "229",
+      "price": 65.0,
+      "faceValue": null,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-25-2026-bronx-ny-yankee-stadium/events/68af5299504ca5fba8a2b1a0?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Gametime",
+      "section": "130",
+      "price": 67.0,
+      "faceValue": 173.0,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-25-2026-bronx-ny-yankee-stadium/events/68af5299504ca5fba8a2b1a0?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Gametime",
+      "section": "231",
+      "price": 68.0,
+      "faceValue": 70.8,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-25-2026-bronx-ny-yankee-stadium/events/68af5299504ca5fba8a2b1a0?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Gametime",
+      "section": "134",
+      "price": 70.0,
+      "faceValue": 90.37,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-25-2026-bronx-ny-yankee-stadium/events/68af5299504ca5fba8a2b1a0?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Gametime",
+      "section": "206",
+      "price": 70.0,
+      "faceValue": null,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-25-2026-bronx-ny-yankee-stadium/events/68af5299504ca5fba8a2b1a0?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Gametime",
+      "section": "205",
+      "price": 70.0,
+      "faceValue": 75.0,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-25-2026-bronx-ny-yankee-stadium/events/68af5299504ca5fba8a2b1a0?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Gametime",
+      "section": "228",
+      "price": 71.0,
+      "faceValue": 70.77,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-25-2026-bronx-ny-yankee-stadium/events/68af5299504ca5fba8a2b1a0?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Gametime",
+      "section": "207",
+      "price": 72.0,
+      "faceValue": null,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-25-2026-bronx-ny-yankee-stadium/events/68af5299504ca5fba8a2b1a0?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Gametime",
+      "section": "208",
+      "price": 72.0,
+      "faceValue": null,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-25-2026-bronx-ny-yankee-stadium/events/68af5299504ca5fba8a2b1a0?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Gametime",
+      "section": "209",
+      "price": 72.0,
+      "faceValue": 70.76,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-25-2026-bronx-ny-yankee-stadium/events/68af5299504ca5fba8a2b1a0?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Gametime",
+      "section": "319",
+      "price": 72.0,
+      "faceValue": null,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-25-2026-bronx-ny-yankee-stadium/events/68af5299504ca5fba8a2b1a0?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Gametime",
+      "section": "412",
+      "price": 72.0,
+      "faceValue": 31.57,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-25-2026-bronx-ny-yankee-stadium/events/68af5299504ca5fba8a2b1a0?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Gametime",
+      "section": "135",
+      "price": 73.0,
+      "faceValue": 90.37,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-25-2026-bronx-ny-yankee-stadium/events/68af5299504ca5fba8a2b1a0?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Gametime",
+      "section": "210",
+      "price": 73.0,
+      "faceValue": null,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-25-2026-bronx-ny-yankee-stadium/events/68af5299504ca5fba8a2b1a0?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Gametime",
+      "section": "106",
+      "price": 73.0,
+      "faceValue": 99.08,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-25-2026-bronx-ny-yankee-stadium/events/68af5299504ca5fba8a2b1a0?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Gametime",
+      "section": "230",
+      "price": 73.0,
+      "faceValue": null,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-25-2026-bronx-ny-yankee-stadium/events/68af5299504ca5fba8a2b1a0?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Gametime",
+      "section": "103",
+      "price": 76.0,
+      "faceValue": null,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-25-2026-bronx-ny-yankee-stadium/events/68af5299504ca5fba8a2b1a0?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Gametime",
+      "section": "136",
+      "price": 76.0,
+      "faceValue": null,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-25-2026-bronx-ny-yankee-stadium/events/68af5299504ca5fba8a2b1a0?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Gametime",
+      "section": "312",
+      "price": 79.0,
+      "faceValue": 45.72,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-25-2026-bronx-ny-yankee-stadium/events/68af5299504ca5fba8a2b1a0?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Gametime",
+      "section": "104",
+      "price": 82.0,
+      "faceValue": 159.0,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-25-2026-bronx-ny-yankee-stadium/events/68af5299504ca5fba8a2b1a0?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Gametime",
+      "section": "105",
+      "price": 82.0,
+      "faceValue": 99.08,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-25-2026-bronx-ny-yankee-stadium/events/68af5299504ca5fba8a2b1a0?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Gametime",
+      "section": "110",
+      "price": 84.0,
+      "faceValue": 142.58,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-25-2026-bronx-ny-yankee-stadium/events/68af5299504ca5fba8a2b1a0?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Gametime",
+      "section": "131",
+      "price": 85.0,
+      "faceValue": 104.52,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-25-2026-bronx-ny-yankee-stadium/events/68af5299504ca5fba8a2b1a0?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Gametime",
+      "section": "325",
+      "price": 87.0,
+      "faceValue": null,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-25-2026-bronx-ny-yankee-stadium/events/68af5299504ca5fba8a2b1a0?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Gametime",
+      "section": "111",
+      "price": 90.0,
+      "faceValue": null,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-25-2026-bronx-ny-yankee-stadium/events/68af5299504ca5fba8a2b1a0?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Gametime",
+      "section": "132",
+      "price": 90.0,
+      "faceValue": null,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-25-2026-bronx-ny-yankee-stadium/events/68af5299504ca5fba8a2b1a0?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Gametime",
+      "section": "128",
+      "price": 90.0,
+      "faceValue": 173.0,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-25-2026-bronx-ny-yankee-stadium/events/68af5299504ca5fba8a2b1a0?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Gametime",
+      "section": "215",
+      "price": 90.0,
+      "faceValue": 130.39,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-25-2026-bronx-ny-yankee-stadium/events/68af5299504ca5fba8a2b1a0?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Gametime",
+      "section": "109",
+      "price": 91.0,
+      "faceValue": 142.58,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-25-2026-bronx-ny-yankee-stadium/events/68af5299504ca5fba8a2b1a0?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Gametime",
+      "section": "108",
+      "price": 91.0,
+      "faceValue": null,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-25-2026-bronx-ny-yankee-stadium/events/68af5299504ca5fba8a2b1a0?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Gametime",
+      "section": "112",
+      "price": 93.0,
+      "faceValue": 164.25,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-25-2026-bronx-ny-yankee-stadium/events/68af5299504ca5fba8a2b1a0?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Gametime",
+      "section": "212",
+      "price": 94.0,
+      "faceValue": 101.11,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-25-2026-bronx-ny-yankee-stadium/events/68af5299504ca5fba8a2b1a0?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Gametime",
+      "section": "415",
+      "price": 94.0,
+      "faceValue": 35.93,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-25-2026-bronx-ny-yankee-stadium/events/68af5299504ca5fba8a2b1a0?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Gametime",
+      "section": "217",
+      "price": 103.0,
+      "faceValue": 152.25,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-25-2026-bronx-ny-yankee-stadium/events/68af5299504ca5fba8a2b1a0?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Gametime",
+      "section": "223",
+      "price": 106.0,
+      "faceValue": 142.58,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-25-2026-bronx-ny-yankee-stadium/events/68af5299504ca5fba8a2b1a0?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Gametime",
+      "section": "225",
+      "price": 106.0,
+      "faceValue": 130.39,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-25-2026-bronx-ny-yankee-stadium/events/68af5299504ca5fba8a2b1a0?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Gametime",
+      "section": "224",
+      "price": 106.0,
+      "faceValue": 142.58,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-25-2026-bronx-ny-yankee-stadium/events/68af5299504ca5fba8a2b1a0?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Gametime",
+      "section": "216",
+      "price": 108.0,
+      "faceValue": 142.58,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-25-2026-bronx-ny-yankee-stadium/events/68af5299504ca5fba8a2b1a0?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Gametime",
+      "section": "113",
+      "price": 109.0,
+      "faceValue": null,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-25-2026-bronx-ny-yankee-stadium/events/68af5299504ca5fba8a2b1a0?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Gametime",
+      "section": "324",
+      "price": 146.0,
+      "faceValue": 65.33,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-25-2026-bronx-ny-yankee-stadium/events/68af5299504ca5fba8a2b1a0?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Gametime",
+      "section": "213",
+      "price": 155.0,
+      "faceValue": 101.11,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-25-2026-bronx-ny-yankee-stadium/events/68af5299504ca5fba8a2b1a0?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Gametime",
+      "section": "126",
+      "price": 168.0,
+      "faceValue": null,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-25-2026-bronx-ny-yankee-stadium/events/68af5299504ca5fba8a2b1a0?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Gametime",
+      "section": "124",
+      "price": 191.0,
+      "faceValue": 310.0,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-25-2026-bronx-ny-yankee-stadium/events/68af5299504ca5fba8a2b1a0?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Gametime",
+      "section": "125",
+      "price": 208.0,
+      "faceValue": 305.81,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-25-2026-bronx-ny-yankee-stadium/events/68af5299504ca5fba8a2b1a0?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Gametime",
+      "section": "118",
+      "price": 217.0,
+      "faceValue": null,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-25-2026-bronx-ny-yankee-stadium/events/68af5299504ca5fba8a2b1a0?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Gametime",
+      "section": "122",
+      "price": 236.0,
+      "faceValue": null,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-25-2026-bronx-ny-yankee-stadium/events/68af5299504ca5fba8a2b1a0?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Gametime",
+      "section": "119",
+      "price": 237.0,
+      "faceValue": null,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-25-2026-bronx-ny-yankee-stadium/events/68af5299504ca5fba8a2b1a0?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Gametime",
+      "section": "116",
+      "price": 255.0,
+      "faceValue": null,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-25-2026-bronx-ny-yankee-stadium/events/68af5299504ca5fba8a2b1a0?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Gametime",
+      "section": "219",
+      "price": 310.0,
+      "faceValue": null,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-25-2026-bronx-ny-yankee-stadium/events/68af5299504ca5fba8a2b1a0?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Gametime",
+      "section": "123",
+      "price": 315.0,
+      "faceValue": null,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-25-2026-bronx-ny-yankee-stadium/events/68af5299504ca5fba8a2b1a0?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Gametime",
+      "section": "423",
+      "price": 607.0,
+      "faceValue": 51.56,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-25-2026-bronx-ny-yankee-stadium/events/68af5299504ca5fba8a2b1a0?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Gametime",
+      "section": "329",
+      "price": 607.0,
+      "faceValue": 35.39,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-25-2026-bronx-ny-yankee-stadium/events/68af5299504ca5fba8a2b1a0?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Gametime",
+      "section": "326",
+      "price": 607.0,
+      "faceValue": null,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-25-2026-bronx-ny-yankee-stadium/events/68af5299504ca5fba8a2b1a0?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Gametime",
+      "section": "315",
+      "price": 607.0,
+      "faceValue": 82.75,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-25-2026-bronx-ny-yankee-stadium/events/68af5299504ca5fba8a2b1a0?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Gametime",
+      "section": "316",
+      "price": 607.0,
+      "faceValue": 82.75,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-25-2026-bronx-ny-yankee-stadium/events/68af5299504ca5fba8a2b1a0?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Gametime",
+      "section": "311",
+      "price": 607.0,
+      "faceValue": 45.73,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-25-2026-bronx-ny-yankee-stadium/events/68af5299504ca5fba8a2b1a0?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Gametime",
+      "section": "310",
+      "price": 607.0,
+      "faceValue": null,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-25-2026-bronx-ny-yankee-stadium/events/68af5299504ca5fba8a2b1a0?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Gametime",
+      "section": "410",
+      "price": 6.0,
+      "faceValue": 28.0,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-27-2026-bronx-ny-yankee-stadium/events/68af5298561870a68b989328?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Gametime",
+      "section": "411",
+      "price": 6.0,
+      "faceValue": 28.0,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-27-2026-bronx-ny-yankee-stadium/events/68af5298561870a68b989328?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Gametime",
+      "section": "412",
+      "price": 6.0,
+      "faceValue": 31.57,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-27-2026-bronx-ny-yankee-stadium/events/68af5298561870a68b989328?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Gametime",
+      "section": "429",
+      "price": 6.0,
+      "faceValue": 31.57,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-27-2026-bronx-ny-yankee-stadium/events/68af5298561870a68b989328?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Gametime",
+      "section": "427",
+      "price": 6.0,
+      "faceValue": 31.58,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-27-2026-bronx-ny-yankee-stadium/events/68af5298561870a68b989328?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Gametime",
+      "section": "422",
+      "price": 7.0,
+      "faceValue": 33.75,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-27-2026-bronx-ny-yankee-stadium/events/68af5298561870a68b989328?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Gametime",
+      "section": "415",
+      "price": 7.0,
+      "faceValue": 35.93,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-27-2026-bronx-ny-yankee-stadium/events/68af5298561870a68b989328?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Gametime",
+      "section": "428",
+      "price": 7.0,
+      "faceValue": 28.0,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-27-2026-bronx-ny-yankee-stadium/events/68af5298561870a68b989328?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Gametime",
+      "section": "417",
+      "price": 7.0,
+      "faceValue": 33.75,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-27-2026-bronx-ny-yankee-stadium/events/68af5298561870a68b989328?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Gametime",
+      "section": "416",
+      "price": 7.0,
+      "faceValue": 35.93,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-27-2026-bronx-ny-yankee-stadium/events/68af5298561870a68b989328?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Gametime",
+      "section": "421",
+      "price": 7.0,
+      "faceValue": 34.09,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-27-2026-bronx-ny-yankee-stadium/events/68af5298561870a68b989328?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Gametime",
+      "section": "418",
+      "price": 7.0,
+      "faceValue": 33.75,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-27-2026-bronx-ny-yankee-stadium/events/68af5298561870a68b989328?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Gametime",
+      "section": "430",
+      "price": 7.0,
+      "faceValue": 31.58,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-27-2026-bronx-ny-yankee-stadium/events/68af5298561870a68b989328?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Gametime",
+      "section": "A",
+      "price": 7.0,
+      "faceValue": null,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-27-2026-bronx-ny-yankee-stadium/events/68af5298561870a68b989328?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Gametime",
+      "section": "413",
+      "price": 7.0,
+      "faceValue": 31.58,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-27-2026-bronx-ny-yankee-stadium/events/68af5298561870a68b989328?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Gametime",
+      "section": "419",
+      "price": 7.0,
+      "faceValue": 33.75,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-27-2026-bronx-ny-yankee-stadium/events/68af5298561870a68b989328?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Gametime",
+      "section": "C",
+      "price": 7.0,
+      "faceValue": null,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-27-2026-bronx-ny-yankee-stadium/events/68af5298561870a68b989328?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Gametime",
+      "section": "423",
+      "price": 8.0,
+      "faceValue": 33.75,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-27-2026-bronx-ny-yankee-stadium/events/68af5298561870a68b989328?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Gametime",
+      "section": "328",
+      "price": 8.0,
+      "faceValue": 45.72,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-27-2026-bronx-ny-yankee-stadium/events/68af5298561870a68b989328?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Gametime",
+      "section": "329",
+      "price": 8.0,
+      "faceValue": 35.39,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-27-2026-bronx-ny-yankee-stadium/events/68af5298561870a68b989328?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Gametime",
+      "section": "236",
+      "price": 8.0,
+      "faceValue": 28.0,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-27-2026-bronx-ny-yankee-stadium/events/68af5298561870a68b989328?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Gametime",
+      "section": "238",
+      "price": 8.0,
+      "faceValue": 28.0,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-27-2026-bronx-ny-yankee-stadium/events/68af5298561870a68b989328?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Gametime",
+      "section": "237",
+      "price": 8.0,
+      "faceValue": 37.2,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-27-2026-bronx-ny-yankee-stadium/events/68af5298561870a68b989328?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Gametime",
+      "section": "202",
+      "price": 8.0,
+      "faceValue": 30.48,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-27-2026-bronx-ny-yankee-stadium/events/68af5298561870a68b989328?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Gametime",
+      "section": "235",
+      "price": 8.0,
+      "faceValue": 30.83,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-27-2026-bronx-ny-yankee-stadium/events/68af5298561870a68b989328?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Gametime",
+      "section": "425",
+      "price": 8.0,
+      "faceValue": 35.93,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-27-2026-bronx-ny-yankee-stadium/events/68af5298561870a68b989328?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Gametime",
+      "section": "426",
+      "price": 8.0,
+      "faceValue": 35.93,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-27-2026-bronx-ny-yankee-stadium/events/68af5298561870a68b989328?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Gametime",
+      "section": "204",
+      "price": 9.0,
+      "faceValue": 39.2,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-27-2026-bronx-ny-yankee-stadium/events/68af5298561870a68b989328?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Gametime",
+      "section": "424",
+      "price": 10.0,
+      "faceValue": 35.92,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-27-2026-bronx-ny-yankee-stadium/events/68af5298561870a68b989328?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Gametime",
+      "section": "311",
+      "price": 11.0,
+      "faceValue": 45.73,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-27-2026-bronx-ny-yankee-stadium/events/68af5298561870a68b989328?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Gametime",
+      "section": "330",
+      "price": 13.0,
+      "faceValue": 34.83,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-27-2026-bronx-ny-yankee-stadium/events/68af5298561870a68b989328?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Gametime",
+      "section": "310",
+      "price": 14.0,
+      "faceValue": null,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-27-2026-bronx-ny-yankee-stadium/events/68af5298561870a68b989328?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Gametime",
+      "section": "B",
+      "price": 14.0,
+      "faceValue": null,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-27-2026-bronx-ny-yankee-stadium/events/68af5298561870a68b989328?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Gametime",
+      "section": "234",
+      "price": 15.0,
+      "faceValue": 54.44,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-27-2026-bronx-ny-yankee-stadium/events/68af5298561870a68b989328?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Gametime",
+      "section": "409",
+      "price": 15.0,
+      "faceValue": 23.97,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-27-2026-bronx-ny-yankee-stadium/events/68af5298561870a68b989328?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Gametime",
+      "section": "306",
+      "price": 15.0,
+      "faceValue": null,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-27-2026-bronx-ny-yankee-stadium/events/68af5298561870a68b989328?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Gametime",
+      "section": "203",
+      "price": 16.0,
+      "faceValue": 30.49,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-27-2026-bronx-ny-yankee-stadium/events/68af5298561870a68b989328?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Gametime",
+      "section": "326",
+      "price": 16.0,
+      "faceValue": 70.69,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-27-2026-bronx-ny-yankee-stadium/events/68af5298561870a68b989328?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Gametime",
+      "section": "208",
+      "price": 17.0,
+      "faceValue": 70.77,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-27-2026-bronx-ny-yankee-stadium/events/68af5298561870a68b989328?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Gametime",
+      "section": "324",
+      "price": 17.0,
+      "faceValue": 65.33,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-27-2026-bronx-ny-yankee-stadium/events/68af5298561870a68b989328?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Gametime",
+      "section": "205",
+      "price": 17.0,
+      "faceValue": 68.59,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-27-2026-bronx-ny-yankee-stadium/events/68af5298561870a68b989328?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Gametime",
+      "section": "325",
+      "price": 18.0,
+      "faceValue": 70.69,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-27-2026-bronx-ny-yankee-stadium/events/68af5298561870a68b989328?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Gametime",
+      "section": "210",
+      "price": 19.0,
+      "faceValue": 70.76,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-27-2026-bronx-ny-yankee-stadium/events/68af5298561870a68b989328?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Gametime",
+      "section": "316",
+      "price": 19.0,
+      "faceValue": 82.75,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-27-2026-bronx-ny-yankee-stadium/events/68af5298561870a68b989328?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Gametime",
+      "section": "334",
+      "price": 19.0,
+      "faceValue": null,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-27-2026-bronx-ny-yankee-stadium/events/68af5298561870a68b989328?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Gametime",
+      "section": "405",
+      "price": 19.0,
+      "faceValue": 22.79,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-27-2026-bronx-ny-yankee-stadium/events/68af5298561870a68b989328?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Gametime",
+      "section": "406",
+      "price": 19.0,
+      "faceValue": 22.79,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-27-2026-bronx-ny-yankee-stadium/events/68af5298561870a68b989328?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Gametime",
+      "section": "206",
+      "price": 19.0,
+      "faceValue": null,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-27-2026-bronx-ny-yankee-stadium/events/68af5298561870a68b989328?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Gametime",
+      "section": "209",
+      "price": 20.0,
+      "faceValue": 70.76,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-27-2026-bronx-ny-yankee-stadium/events/68af5298561870a68b989328?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Gametime",
+      "section": "231",
+      "price": 20.0,
+      "faceValue": 70.8,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-27-2026-bronx-ny-yankee-stadium/events/68af5298561870a68b989328?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Gametime",
+      "section": "228",
+      "price": 21.0,
+      "faceValue": 70.77,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-27-2026-bronx-ny-yankee-stadium/events/68af5298561870a68b989328?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Gametime",
+      "section": "230",
+      "price": 21.0,
+      "faceValue": 68.97,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-27-2026-bronx-ny-yankee-stadium/events/68af5298561870a68b989328?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Gametime",
+      "section": "132",
+      "price": 22.0,
+      "faceValue": 120.63,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-27-2026-bronx-ny-yankee-stadium/events/68af5298561870a68b989328?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Gametime",
+      "section": "229",
+      "price": 23.0,
+      "faceValue": 68.97,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-27-2026-bronx-ny-yankee-stadium/events/68af5298561870a68b989328?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Gametime",
+      "section": "313",
+      "price": 23.0,
+      "faceValue": 70.69,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-27-2026-bronx-ny-yankee-stadium/events/68af5298561870a68b989328?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Gametime",
+      "section": "212",
+      "price": 23.0,
+      "faceValue": 95.07,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-27-2026-bronx-ny-yankee-stadium/events/68af5298561870a68b989328?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Gametime",
+      "section": "207",
+      "price": 24.0,
+      "faceValue": null,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-27-2026-bronx-ny-yankee-stadium/events/68af5298561870a68b989328?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Gametime",
+      "section": "331",
+      "price": 24.0,
+      "faceValue": null,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-27-2026-bronx-ny-yankee-stadium/events/68af5298561870a68b989328?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Gametime",
+      "section": "134",
+      "price": 24.0,
+      "faceValue": 90.37,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-27-2026-bronx-ny-yankee-stadium/events/68af5298561870a68b989328?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Gametime",
+      "section": "108",
+      "price": 24.0,
+      "faceValue": 120.63,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-27-2026-bronx-ny-yankee-stadium/events/68af5298561870a68b989328?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Gametime",
+      "section": "211",
+      "price": 24.0,
+      "faceValue": 70.76,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-27-2026-bronx-ny-yankee-stadium/events/68af5298561870a68b989328?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Gametime",
+      "section": "105",
+      "price": 25.0,
+      "faceValue": 99.08,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-27-2026-bronx-ny-yankee-stadium/events/68af5298561870a68b989328?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Gametime",
+      "section": "307",
+      "price": 25.0,
+      "faceValue": null,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-27-2026-bronx-ny-yankee-stadium/events/68af5298561870a68b989328?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Gametime",
+      "section": "133",
+      "price": 25.0,
+      "faceValue": 90.25,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-27-2026-bronx-ny-yankee-stadium/events/68af5298561870a68b989328?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Gametime",
+      "section": "314",
+      "price": 25.0,
+      "faceValue": 65.33,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-27-2026-bronx-ny-yankee-stadium/events/68af5298561870a68b989328?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Gametime",
+      "section": "312",
+      "price": 25.0,
+      "faceValue": 45.72,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-27-2026-bronx-ny-yankee-stadium/events/68af5298561870a68b989328?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Gametime",
+      "section": "135",
+      "price": 26.0,
+      "faceValue": 90.37,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-27-2026-bronx-ny-yankee-stadium/events/68af5298561870a68b989328?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Gametime",
+      "section": "136",
+      "price": 26.0,
+      "faceValue": null,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-27-2026-bronx-ny-yankee-stadium/events/68af5298561870a68b989328?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Gametime",
+      "section": "131",
+      "price": 28.0,
+      "faceValue": 104.52,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-27-2026-bronx-ny-yankee-stadium/events/68af5298561870a68b989328?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Gametime",
+      "section": "107",
+      "price": 28.0,
+      "faceValue": 134.01,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-27-2026-bronx-ny-yankee-stadium/events/68af5298561870a68b989328?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Gametime",
+      "section": "110",
+      "price": 28.0,
+      "faceValue": 140.1,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-27-2026-bronx-ny-yankee-stadium/events/68af5298561870a68b989328?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Gametime",
+      "section": "106",
+      "price": 29.0,
+      "faceValue": 99.07,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-27-2026-bronx-ny-yankee-stadium/events/68af5298561870a68b989328?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Gametime",
+      "section": "111",
+      "price": 29.0,
+      "faceValue": 158.38,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-27-2026-bronx-ny-yankee-stadium/events/68af5298561870a68b989328?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Gametime",
+      "section": "104",
+      "price": 30.0,
+      "faceValue": 159.0,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-27-2026-bronx-ny-yankee-stadium/events/68af5298561870a68b989328?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Gametime",
+      "section": "129",
+      "price": 30.0,
+      "faceValue": 158.38,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-27-2026-bronx-ny-yankee-stadium/events/68af5298561870a68b989328?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Gametime",
+      "section": "319",
+      "price": 31.0,
+      "faceValue": 152.29,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-27-2026-bronx-ny-yankee-stadium/events/68af5298561870a68b989328?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Gametime",
+      "section": "318",
+      "price": 31.0,
+      "faceValue": 88.0,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-27-2026-bronx-ny-yankee-stadium/events/68af5298561870a68b989328?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Gametime",
+      "section": "109",
+      "price": 31.0,
+      "faceValue": 99.07,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-27-2026-bronx-ny-yankee-stadium/events/68af5298561870a68b989328?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Gametime",
+      "section": "103",
+      "price": 31.0,
+      "faceValue": null,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-27-2026-bronx-ny-yankee-stadium/events/68af5298561870a68b989328?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Gametime",
+      "section": "213",
+      "price": 33.0,
+      "faceValue": 101.11,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-27-2026-bronx-ny-yankee-stadium/events/68af5298561870a68b989328?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Gametime",
+      "section": "224",
+      "price": 34.0,
+      "faceValue": 112.11,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-27-2026-bronx-ny-yankee-stadium/events/68af5298561870a68b989328?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Gametime",
+      "section": "130",
+      "price": 35.0,
+      "faceValue": 140.1,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-27-2026-bronx-ny-yankee-stadium/events/68af5298561870a68b989328?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Gametime",
+      "section": "317",
+      "price": 35.0,
+      "faceValue": 152.29,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-27-2026-bronx-ny-yankee-stadium/events/68af5298561870a68b989328?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Gametime",
+      "section": "225",
+      "price": 36.0,
+      "faceValue": 104.78,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-27-2026-bronx-ny-yankee-stadium/events/68af5298561870a68b989328?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Gametime",
+      "section": "315",
+      "price": 37.0,
+      "faceValue": 70.69,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-27-2026-bronx-ny-yankee-stadium/events/68af5298561870a68b989328?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Gametime",
+      "section": "217",
+      "price": 37.0,
+      "faceValue": 112.11,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-27-2026-bronx-ny-yankee-stadium/events/68af5298561870a68b989328?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Gametime",
+      "section": "226",
+      "price": 37.0,
+      "faceValue": 101.11,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-27-2026-bronx-ny-yankee-stadium/events/68af5298561870a68b989328?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Gametime",
+      "section": "223",
+      "price": 41.0,
+      "faceValue": 112.11,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-27-2026-bronx-ny-yankee-stadium/events/68af5298561870a68b989328?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Gametime",
+      "section": "128",
+      "price": 42.0,
+      "faceValue": 164.17,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-27-2026-bronx-ny-yankee-stadium/events/68af5298561870a68b989328?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Gametime",
+      "section": "215",
+      "price": 42.0,
+      "faceValue": 104.78,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-27-2026-bronx-ny-yankee-stadium/events/68af5298561870a68b989328?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Gametime",
+      "section": "216",
+      "price": 43.0,
+      "faceValue": 112.11,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-27-2026-bronx-ny-yankee-stadium/events/68af5298561870a68b989328?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Gametime",
+      "section": "113",
+      "price": 47.0,
+      "faceValue": null,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-27-2026-bronx-ny-yankee-stadium/events/68af5298561870a68b989328?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Gametime",
+      "section": "112",
+      "price": 47.0,
+      "faceValue": 164.25,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-27-2026-bronx-ny-yankee-stadium/events/68af5298561870a68b989328?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Gametime",
+      "section": "327",
+      "price": 53.0,
+      "faceValue": 70.69,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-27-2026-bronx-ny-yankee-stadium/events/68af5298561870a68b989328?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Gametime",
+      "section": "126",
+      "price": 57.0,
+      "faceValue": 212.25,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-27-2026-bronx-ny-yankee-stadium/events/68af5298561870a68b989328?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Gametime",
+      "section": "321",
+      "price": 64.0,
+      "faceValue": 152.29,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-27-2026-bronx-ny-yankee-stadium/events/68af5298561870a68b989328?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Gametime",
+      "section": "219",
+      "price": 76.0,
+      "faceValue": null,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-27-2026-bronx-ny-yankee-stadium/events/68af5298561870a68b989328?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Gametime",
+      "section": "323",
+      "price": 88.0,
+      "faceValue": 70.69,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-27-2026-bronx-ny-yankee-stadium/events/68af5298561870a68b989328?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Gametime",
+      "section": "116",
+      "price": 93.0,
+      "faceValue": null,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-27-2026-bronx-ny-yankee-stadium/events/68af5298561870a68b989328?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Gametime",
+      "section": "123",
+      "price": 111.0,
+      "faceValue": 280.0,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-27-2026-bronx-ny-yankee-stadium/events/68af5298561870a68b989328?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Gametime",
+      "section": "222",
+      "price": 118.0,
+      "faceValue": null,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-27-2026-bronx-ny-yankee-stadium/events/68af5298561870a68b989328?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Gametime",
+      "section": "119",
+      "price": 151.0,
+      "faceValue": null,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-27-2026-bronx-ny-yankee-stadium/events/68af5298561870a68b989328?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Gametime",
+      "section": "122",
+      "price": 176.0,
+      "faceValue": 341.14,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-27-2026-bronx-ny-yankee-stadium/events/68af5298561870a68b989328?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Gametime",
+      "section": "125",
+      "price": 183.0,
+      "faceValue": 402.02,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-27-2026-bronx-ny-yankee-stadium/events/68af5298561870a68b989328?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Gametime",
+      "section": "115",
+      "price": 243.0,
+      "faceValue": null,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-27-2026-bronx-ny-yankee-stadium/events/68af5298561870a68b989328?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Gametime",
+      "section": "124",
+      "price": 246.0,
+      "faceValue": 310.0,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-27-2026-bronx-ny-yankee-stadium/events/68af5298561870a68b989328?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Gametime",
+      "section": "28",
+      "price": 280.0,
+      "faceValue": null,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-27-2026-bronx-ny-yankee-stadium/events/68af5298561870a68b989328?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Gametime",
+      "section": "29",
+      "price": 280.0,
+      "faceValue": null,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-27-2026-bronx-ny-yankee-stadium/events/68af5298561870a68b989328?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Gametime",
+      "section": "118",
+      "price": 343.0,
+      "faceValue": null,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-27-2026-bronx-ny-yankee-stadium/events/68af5298561870a68b989328?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Gametime",
+      "section": "26",
+      "price": 386.0,
+      "faceValue": null,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-27-2026-bronx-ny-yankee-stadium/events/68af5298561870a68b989328?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Gametime",
+      "section": "22",
+      "price": 580.0,
+      "faceValue": null,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-27-2026-bronx-ny-yankee-stadium/events/68af5298561870a68b989328?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Gametime",
+      "section": "18",
+      "price": 642.0,
+      "faceValue": null,
+      "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/9-27-2026-bronx-ny-yankee-stadium/events/68af5298561870a68b989328?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "XP",
+      "section": "411",
+      "price": 30.0,
+      "faceValue": 28.0,
+      "url": "https://xp.tickets/event/1649628?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "XP",
+      "section": "405",
+      "price": 30.0,
+      "faceValue": 27.59,
+      "url": "https://xp.tickets/event/1649628?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "XP",
+      "section": "433",
+      "price": 33.0,
+      "faceValue": null,
+      "url": "https://xp.tickets/event/1649628?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "XP",
+      "section": "419",
+      "price": 44.0,
+      "faceValue": 35.93,
+      "url": "https://xp.tickets/event/1649628?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "XP",
+      "section": "238",
+      "price": 44.0,
+      "faceValue": 32.73,
+      "url": "https://xp.tickets/event/1649628?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "XP",
+      "section": "237",
+      "price": 46.0,
+      "faceValue": 32.73,
+      "url": "https://xp.tickets/event/1649628?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "XP",
+      "section": "235",
+      "price": 47.0,
+      "faceValue": 32.73,
+      "url": "https://xp.tickets/event/1649628?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "XP",
+      "section": "236",
+      "price": 48.0,
+      "faceValue": 5.74,
+      "url": "https://xp.tickets/event/1649628?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "XP",
+      "section": "429",
+      "price": 49.0,
+      "faceValue": 31.57,
+      "url": "https://xp.tickets/event/1649628?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "XP",
+      "section": "202",
+      "price": 50.0,
+      "faceValue": 30.48,
+      "url": "https://xp.tickets/event/1649628?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "XP",
+      "section": "204",
+      "price": 50.0,
+      "faceValue": 39.2,
+      "url": "https://xp.tickets/event/1649628?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "XP",
+      "section": "203",
+      "price": 50.0,
+      "faceValue": 30.49,
+      "url": "https://xp.tickets/event/1649628?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "XP",
+      "section": "312",
+      "price": 68.0,
+      "faceValue": 45.72,
+      "url": "https://xp.tickets/event/1649628?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "XP",
+      "section": "314",
+      "price": 80.0,
+      "faceValue": null,
+      "url": "https://xp.tickets/event/1649628?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "XP",
+      "section": "325",
+      "price": 83.0,
+      "faceValue": null,
+      "url": "https://xp.tickets/event/1649628?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "XP",
+      "section": "212",
+      "price": 85.0,
+      "faceValue": 101.11,
+      "url": "https://xp.tickets/event/1649628?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "XP",
+      "section": "228",
+      "price": 93.0,
+      "faceValue": 70.77,
+      "url": "https://xp.tickets/event/1649628?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "XP",
+      "section": "108",
+      "price": 96.0,
+      "faceValue": null,
+      "url": "https://xp.tickets/event/1649628?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "XP",
+      "section": "104",
+      "price": 111.0,
+      "faceValue": 159.0,
+      "url": "https://xp.tickets/event/1649628?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "XP",
+      "section": "105",
+      "price": 118.0,
+      "faceValue": 99.08,
+      "url": "https://xp.tickets/event/1649628?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "XP",
+      "section": "215",
+      "price": 118.0,
+      "faceValue": 130.39,
+      "url": "https://xp.tickets/event/1649628?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "XP",
+      "section": "217",
+      "price": 120.0,
+      "faceValue": 152.25,
+      "url": "https://xp.tickets/event/1649628?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "XP",
+      "section": "127A",
+      "price": 135.0,
+      "faceValue": null,
+      "url": "https://xp.tickets/event/1649628?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "XP",
+      "section": "216",
+      "price": 135.0,
+      "faceValue": 142.58,
+      "url": "https://xp.tickets/event/1649628?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "XP",
+      "section": "227A",
+      "price": 135.0,
+      "faceValue": null,
+      "url": "https://xp.tickets/event/1649628?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "XP",
+      "section": "214A",
+      "price": 151.0,
+      "faceValue": 101.11,
+      "url": "https://xp.tickets/event/1649628?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "XP",
+      "section": "412",
+      "price": 6.0,
+      "faceValue": 31.57,
+      "url": "https://xp.tickets/event/1649555?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "XP",
+      "section": "428",
+      "price": 6.0,
+      "faceValue": 28.0,
+      "url": "https://xp.tickets/event/1649555?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "XP",
+      "section": "419",
+      "price": 6.0,
+      "faceValue": 33.75,
+      "url": "https://xp.tickets/event/1649555?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "XP",
+      "section": "420C",
+      "price": 6.0,
+      "faceValue": 35.92,
+      "url": "https://xp.tickets/event/1649555?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "XP",
+      "section": "416",
+      "price": 6.0,
+      "faceValue": 35.93,
+      "url": "https://xp.tickets/event/1649555?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "XP",
+      "section": "429",
+      "price": 6.0,
+      "faceValue": 31.57,
+      "url": "https://xp.tickets/event/1649555?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "XP",
+      "section": "411",
+      "price": 6.0,
+      "faceValue": 28.0,
+      "url": "https://xp.tickets/event/1649555?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "XP",
+      "section": "423",
+      "price": 7.0,
+      "faceValue": 33.75,
+      "url": "https://xp.tickets/event/1649555?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "XP",
+      "section": "420B",
+      "price": 7.0,
+      "faceValue": 35.93,
+      "url": "https://xp.tickets/event/1649555?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "XP",
+      "section": "427",
+      "price": 7.0,
+      "faceValue": 31.58,
+      "url": "https://xp.tickets/event/1649555?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "XP",
+      "section": "413",
+      "price": 7.0,
+      "faceValue": 31.58,
+      "url": "https://xp.tickets/event/1649555?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "XP",
+      "section": "417",
+      "price": 7.0,
+      "faceValue": 33.75,
+      "url": "https://xp.tickets/event/1649555?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "XP",
+      "section": "421",
+      "price": 7.0,
+      "faceValue": 34.09,
+      "url": "https://xp.tickets/event/1649555?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "XP",
+      "section": "422",
+      "price": 7.0,
+      "faceValue": 33.75,
+      "url": "https://xp.tickets/event/1649555?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "XP",
+      "section": "418",
+      "price": 7.0,
+      "faceValue": 33.75,
+      "url": "https://xp.tickets/event/1649555?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "XP",
+      "section": "236",
+      "price": 8.0,
+      "faceValue": 28.0,
+      "url": "https://xp.tickets/event/1649555?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "XP",
+      "section": "425",
+      "price": 8.0,
+      "faceValue": 35.93,
+      "url": "https://xp.tickets/event/1649555?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "XP",
+      "section": "329",
+      "price": 8.0,
+      "faceValue": 35.39,
+      "url": "https://xp.tickets/event/1649555?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "XP",
+      "section": "238",
+      "price": 8.0,
+      "faceValue": 28.0,
+      "url": "https://xp.tickets/event/1649555?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "XP",
+      "section": "237",
+      "price": 8.0,
+      "faceValue": 37.2,
+      "url": "https://xp.tickets/event/1649555?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "XP",
+      "section": "202",
+      "price": 8.0,
+      "faceValue": 30.48,
+      "url": "https://xp.tickets/event/1649555?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "XP",
+      "section": "235",
+      "price": 8.0,
+      "faceValue": 30.83,
+      "url": "https://xp.tickets/event/1649555?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "XP",
+      "section": "311",
+      "price": 9.0,
+      "faceValue": 45.73,
+      "url": "https://xp.tickets/event/1649555?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "XP",
+      "section": "204",
+      "price": 9.0,
+      "faceValue": 39.2,
+      "url": "https://xp.tickets/event/1649555?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "XP",
+      "section": "420A",
+      "price": 14.0,
+      "faceValue": 35.93,
+      "url": "https://xp.tickets/event/1649555?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "XP",
+      "section": "232A",
+      "price": 15.0,
+      "faceValue": 54.44,
+      "url": "https://xp.tickets/event/1649555?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "XP",
+      "section": "203",
+      "price": 16.0,
+      "faceValue": 30.49,
+      "url": "https://xp.tickets/event/1649555?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "XP",
+      "section": "415",
+      "price": 18.0,
+      "faceValue": 35.93,
+      "url": "https://xp.tickets/event/1649555?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "XP",
+      "section": "325",
+      "price": 18.0,
+      "faceValue": 70.69,
+      "url": "https://xp.tickets/event/1649555?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "XP",
+      "section": "330",
+      "price": 18.0,
+      "faceValue": 34.83,
+      "url": "https://xp.tickets/event/1649555?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "XP",
+      "section": "324",
+      "price": 19.0,
+      "faceValue": 65.33,
+      "url": "https://xp.tickets/event/1649555?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "XP",
+      "section": "209",
+      "price": 19.0,
+      "faceValue": 70.76,
+      "url": "https://xp.tickets/event/1649555?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "XP",
+      "section": "424",
+      "price": 20.0,
+      "faceValue": 35.92,
+      "url": "https://xp.tickets/event/1649555?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "XP",
+      "section": "231",
+      "price": 21.0,
+      "faceValue": 70.8,
+      "url": "https://xp.tickets/event/1649555?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "XP",
+      "section": "430",
+      "price": 22.0,
+      "faceValue": 31.58,
+      "url": "https://xp.tickets/event/1649555?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "XP",
+      "section": "210",
+      "price": 23.0,
+      "faceValue": 70.76,
+      "url": "https://xp.tickets/event/1649555?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "XP",
+      "section": "230",
+      "price": 25.0,
+      "faceValue": 68.97,
+      "url": "https://xp.tickets/event/1649555?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "XP",
+      "section": "316",
+      "price": 26.0,
+      "faceValue": 82.75,
+      "url": "https://xp.tickets/event/1649555?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "XP",
+      "section": "227B",
+      "price": 27.0,
+      "faceValue": 84.92,
+      "url": "https://xp.tickets/event/1649555?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "XP",
+      "section": "211",
+      "price": 28.0,
+      "faceValue": 70.76,
+      "url": "https://xp.tickets/event/1649555?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "XP",
+      "section": "313",
+      "price": 28.0,
+      "faceValue": 70.69,
+      "url": "https://xp.tickets/event/1649555?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "XP",
+      "section": "312",
+      "price": 31.0,
+      "faceValue": 45.72,
+      "url": "https://xp.tickets/event/1649555?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "XP",
+      "section": "214A",
+      "price": 31.0,
+      "faceValue": 101.11,
+      "url": "https://xp.tickets/event/1649555?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "XP",
+      "section": "212",
+      "price": 35.0,
+      "faceValue": 95.07,
+      "url": "https://xp.tickets/event/1649555?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "XP",
+      "section": "217",
+      "price": 38.0,
+      "faceValue": 112.11,
+      "url": "https://xp.tickets/event/1649555?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "XP",
+      "section": "434B",
+      "price": 38.0,
+      "faceValue": 22.79,
+      "url": "https://xp.tickets/event/1649555?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "XP",
+      "section": "434A",
+      "price": 38.0,
+      "faceValue": 22.79,
+      "url": "https://xp.tickets/event/1649555?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "XP",
+      "section": "213",
+      "price": 38.0,
+      "faceValue": 101.11,
+      "url": "https://xp.tickets/event/1649555?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "XP",
+      "section": "105",
+      "price": 38.0,
+      "faceValue": 99.08,
+      "url": "https://xp.tickets/event/1649555?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "XP",
+      "section": "227A",
+      "price": 38.0,
+      "faceValue": 101.11,
+      "url": "https://xp.tickets/event/1649555?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "XP",
+      "section": "103",
+      "price": 38.0,
+      "faceValue": null,
+      "url": "https://xp.tickets/event/1649555?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "XP",
+      "section": "229",
+      "price": 38.0,
+      "faceValue": 68.97,
+      "url": "https://xp.tickets/event/1649555?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "XP",
+      "section": "110",
+      "price": 41.0,
+      "faceValue": 140.1,
+      "url": "https://xp.tickets/event/1649555?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "XP",
+      "section": "228",
+      "price": 43.0,
+      "faceValue": 70.77,
+      "url": "https://xp.tickets/event/1649555?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "XP",
+      "section": "407B",
+      "price": 46.0,
+      "faceValue": null,
+      "url": "https://xp.tickets/event/1649555?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "XP",
+      "section": "432A",
+      "price": 46.0,
+      "faceValue": 23.97,
+      "url": "https://xp.tickets/event/1649555?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "XP",
+      "section": "133",
+      "price": 48.0,
+      "faceValue": 90.25,
+      "url": "https://xp.tickets/event/1649555?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "XP",
+      "section": "129",
+      "price": 50.0,
+      "faceValue": 158.38,
+      "url": "https://xp.tickets/event/1649555?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "XP",
+      "section": "104",
+      "price": 50.0,
+      "faceValue": 159.0,
+      "url": "https://xp.tickets/event/1649555?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Vivid Seats",
+      "section": "418",
+      "price": 21.0,
+      "faceValue": null,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-25-2026--sports-mlb-baseball/production/5965741?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Vivid Seats",
+      "section": "419",
+      "price": 23.0,
+      "faceValue": 35.93,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-25-2026--sports-mlb-baseball/production/5965741?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Vivid Seats",
+      "section": "420A",
+      "price": 25.0,
+      "faceValue": 35.93,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-25-2026--sports-mlb-baseball/production/5965741?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Vivid Seats",
+      "section": "405",
+      "price": 28.0,
+      "faceValue": 27.59,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-25-2026--sports-mlb-baseball/production/5965741?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Vivid Seats",
+      "section": "407B",
+      "price": 28.0,
+      "faceValue": null,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-25-2026--sports-mlb-baseball/production/5965741?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Vivid Seats",
+      "section": "432A",
+      "price": 28.0,
+      "faceValue": null,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-25-2026--sports-mlb-baseball/production/5965741?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Vivid Seats",
+      "section": "427",
+      "price": 28.0,
+      "faceValue": 31.58,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-25-2026--sports-mlb-baseball/production/5965741?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Vivid Seats",
+      "section": "408",
+      "price": 28.0,
+      "faceValue": null,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-25-2026--sports-mlb-baseball/production/5965741?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Vivid Seats",
+      "section": "413",
+      "price": 28.0,
+      "faceValue": 31.58,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-25-2026--sports-mlb-baseball/production/5965741?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Vivid Seats",
+      "section": "430",
+      "price": 28.0,
+      "faceValue": 31.58,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-25-2026--sports-mlb-baseball/production/5965741?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Vivid Seats",
+      "section": "409",
+      "price": 28.0,
+      "faceValue": 26.13,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-25-2026--sports-mlb-baseball/production/5965741?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Vivid Seats",
+      "section": "434A",
+      "price": 29.0,
+      "faceValue": 27.59,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-25-2026--sports-mlb-baseball/production/5965741?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Vivid Seats",
+      "section": "411",
+      "price": 30.0,
+      "faceValue": 28.0,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-25-2026--sports-mlb-baseball/production/5965741?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Vivid Seats",
+      "section": "417",
+      "price": 33.0,
+      "faceValue": 33.75,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-25-2026--sports-mlb-baseball/production/5965741?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Vivid Seats",
+      "section": "406",
+      "price": 34.0,
+      "faceValue": null,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-25-2026--sports-mlb-baseball/production/5965741?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Vivid Seats",
+      "section": "424",
+      "price": 38.0,
+      "faceValue": 35.92,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-25-2026--sports-mlb-baseball/production/5965741?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Vivid Seats",
+      "section": "203",
+      "price": 39.0,
+      "faceValue": 30.49,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-25-2026--sports-mlb-baseball/production/5965741?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Vivid Seats",
+      "section": "416",
+      "price": 45.0,
+      "faceValue": 35.93,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-25-2026--sports-mlb-baseball/production/5965741?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Vivid Seats",
+      "section": "237",
+      "price": 46.0,
+      "faceValue": 32.73,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-25-2026--sports-mlb-baseball/production/5965741?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Vivid Seats",
+      "section": "204",
+      "price": 52.0,
+      "faceValue": 39.2,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-25-2026--sports-mlb-baseball/production/5965741?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Vivid Seats",
+      "section": "429",
+      "price": 53.0,
+      "faceValue": 31.57,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-25-2026--sports-mlb-baseball/production/5965741?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Vivid Seats",
+      "section": "238",
+      "price": 54.0,
+      "faceValue": 32.73,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-25-2026--sports-mlb-baseball/production/5965741?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Vivid Seats",
+      "section": "236",
+      "price": 56.0,
+      "faceValue": 5.74,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-25-2026--sports-mlb-baseball/production/5965741?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Vivid Seats",
+      "section": "235",
+      "price": 58.0,
+      "faceValue": 32.73,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-25-2026--sports-mlb-baseball/production/5965741?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Vivid Seats",
+      "section": "202",
+      "price": 59.0,
+      "faceValue": 30.48,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-25-2026--sports-mlb-baseball/production/5965741?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Vivid Seats",
+      "section": "130",
+      "price": 61.0,
+      "faceValue": 173.0,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-25-2026--sports-mlb-baseball/production/5965741?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Vivid Seats",
+      "section": "233A",
+      "price": 62.0,
+      "faceValue": null,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-25-2026--sports-mlb-baseball/production/5965741?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Vivid Seats",
+      "section": "129",
+      "price": 63.0,
+      "faceValue": 213.22,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-25-2026--sports-mlb-baseball/production/5965741?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Vivid Seats",
+      "section": "212",
+      "price": 76.0,
+      "faceValue": 101.11,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-25-2026--sports-mlb-baseball/production/5965741?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Vivid Seats",
+      "section": "136",
+      "price": 79.0,
+      "faceValue": null,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-25-2026--sports-mlb-baseball/production/5965741?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Vivid Seats",
+      "section": "314",
+      "price": 84.0,
+      "faceValue": null,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-25-2026--sports-mlb-baseball/production/5965741?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Vivid Seats",
+      "section": "420B",
+      "price": 85.0,
+      "faceValue": 33.75,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-25-2026--sports-mlb-baseball/production/5965741?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Vivid Seats",
+      "section": "325",
+      "price": 89.0,
+      "faceValue": null,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-25-2026--sports-mlb-baseball/production/5965741?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Vivid Seats",
+      "section": "321",
+      "price": 94.0,
+      "faceValue": 164.47,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-25-2026--sports-mlb-baseball/production/5965741?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Vivid Seats",
+      "section": "432B",
+      "price": 95.79,
+      "faceValue": null,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-25-2026--sports-mlb-baseball/production/5965741?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Vivid Seats",
+      "section": "228",
+      "price": 98.0,
+      "faceValue": 70.77,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-25-2026--sports-mlb-baseball/production/5965741?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Vivid Seats",
+      "section": "108",
+      "price": 101.0,
+      "faceValue": null,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-25-2026--sports-mlb-baseball/production/5965741?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Vivid Seats",
+      "section": "131",
+      "price": 109.0,
+      "faceValue": 104.52,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-25-2026--sports-mlb-baseball/production/5965741?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Vivid Seats",
+      "section": "113",
+      "price": 112.0,
+      "faceValue": null,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-25-2026--sports-mlb-baseball/production/5965741?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Vivid Seats",
+      "section": "127B",
+      "price": 114.0,
+      "faceValue": 173.0,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-25-2026--sports-mlb-baseball/production/5965741?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Vivid Seats",
+      "section": "105",
+      "price": 118.0,
+      "faceValue": 99.08,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-25-2026--sports-mlb-baseball/production/5965741?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Vivid Seats",
+      "section": "215",
+      "price": 126.0,
+      "faceValue": 130.39,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-25-2026--sports-mlb-baseball/production/5965741?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Vivid Seats",
+      "section": "127A",
+      "price": 127.0,
+      "faceValue": null,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-25-2026--sports-mlb-baseball/production/5965741?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Vivid Seats",
+      "section": "216",
+      "price": 127.0,
+      "faceValue": 142.58,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-25-2026--sports-mlb-baseball/production/5965741?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Vivid Seats",
+      "section": "227A",
+      "price": 127.0,
+      "faceValue": null,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-25-2026--sports-mlb-baseball/production/5965741?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Vivid Seats",
+      "section": "210",
+      "price": 135.79,
+      "faceValue": null,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-25-2026--sports-mlb-baseball/production/5965741?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Vivid Seats",
+      "section": "112",
+      "price": 138.0,
+      "faceValue": 164.25,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-25-2026--sports-mlb-baseball/production/5965741?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Vivid Seats",
+      "section": "234",
+      "price": 141.0,
+      "faceValue": 54.44,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-25-2026--sports-mlb-baseball/production/5965741?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Vivid Seats",
+      "section": "110",
+      "price": 150.0,
+      "faceValue": 142.58,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-25-2026--sports-mlb-baseball/production/5965741?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Vivid Seats",
+      "section": "114A",
+      "price": 152.0,
+      "faceValue": 212.13,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-25-2026--sports-mlb-baseball/production/5965741?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Vivid Seats",
+      "section": "214A",
+      "price": 165.0,
+      "faceValue": 101.11,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-25-2026--sports-mlb-baseball/production/5965741?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Vivid Seats",
+      "section": "134",
+      "price": 166.0,
+      "faceValue": 90.37,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-25-2026--sports-mlb-baseball/production/5965741?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Vivid Seats",
+      "section": "133",
+      "price": 166.0,
+      "faceValue": 90.25,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-25-2026--sports-mlb-baseball/production/5965741?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Vivid Seats",
+      "section": "231",
+      "price": 166.0,
+      "faceValue": 70.8,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-25-2026--sports-mlb-baseball/production/5965741?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Vivid Seats",
+      "section": "211",
+      "price": 166.0,
+      "faceValue": 70.76,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-25-2026--sports-mlb-baseball/production/5965741?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Vivid Seats",
+      "section": "205",
+      "price": 166.0,
+      "faceValue": 75.0,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-25-2026--sports-mlb-baseball/production/5965741?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Vivid Seats",
+      "section": "209",
+      "price": 166.0,
+      "faceValue": 70.76,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-25-2026--sports-mlb-baseball/production/5965741?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Vivid Seats",
+      "section": "206",
+      "price": 166.0,
+      "faceValue": null,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-25-2026--sports-mlb-baseball/production/5965741?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Vivid Seats",
+      "section": "111",
+      "price": 172.0,
+      "faceValue": null,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-25-2026--sports-mlb-baseball/production/5965741?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Vivid Seats",
+      "section": "132",
+      "price": 177.0,
+      "faceValue": null,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-25-2026--sports-mlb-baseball/production/5965741?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Vivid Seats",
+      "section": "119",
+      "price": 216.0,
+      "faceValue": null,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-25-2026--sports-mlb-baseball/production/5965741?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Vivid Seats",
+      "section": "226",
+      "price": 221.0,
+      "faceValue": null,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-25-2026--sports-mlb-baseball/production/5965741?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Vivid Seats",
+      "section": "214B",
+      "price": 221.0,
+      "faceValue": null,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-25-2026--sports-mlb-baseball/production/5965741?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Vivid Seats",
+      "section": "218B",
+      "price": 263.0,
+      "faceValue": null,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-25-2026--sports-mlb-baseball/production/5965741?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Vivid Seats",
+      "section": "224",
+      "price": 367.37,
+      "faceValue": 142.58,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-25-2026--sports-mlb-baseball/production/5965741?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Vivid Seats",
+      "section": "117B",
+      "price": 384.0,
+      "faceValue": null,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-25-2026--sports-mlb-baseball/production/5965741?quantity=3"
+    },
+    {
+      "gamePk": 823491,
+      "provider": "Vivid Seats",
+      "section": "124",
+      "price": 452.0,
+      "faceValue": 310.0,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-25-2026--sports-mlb-baseball/production/5965741?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Vivid Seats",
+      "section": "411",
+      "price": 6.0,
+      "faceValue": 28.0,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-27-2026--sports-mlb-baseball/production/5965755?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Vivid Seats",
+      "section": "412",
+      "price": 6.0,
+      "faceValue": 31.57,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-27-2026--sports-mlb-baseball/production/5965755?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Vivid Seats",
+      "section": "429",
+      "price": 6.0,
+      "faceValue": 31.57,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-27-2026--sports-mlb-baseball/production/5965755?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Vivid Seats",
+      "section": "427",
+      "price": 6.0,
+      "faceValue": 31.58,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-27-2026--sports-mlb-baseball/production/5965755?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Vivid Seats",
+      "section": "416",
+      "price": 7.0,
+      "faceValue": 35.93,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-27-2026--sports-mlb-baseball/production/5965755?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Vivid Seats",
+      "section": "413",
+      "price": 7.0,
+      "faceValue": 31.58,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-27-2026--sports-mlb-baseball/production/5965755?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Vivid Seats",
+      "section": "428",
+      "price": 7.0,
+      "faceValue": 28.0,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-27-2026--sports-mlb-baseball/production/5965755?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Vivid Seats",
+      "section": "417",
+      "price": 7.0,
+      "faceValue": 33.75,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-27-2026--sports-mlb-baseball/production/5965755?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Vivid Seats",
+      "section": "420C",
+      "price": 7.0,
+      "faceValue": 35.92,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-27-2026--sports-mlb-baseball/production/5965755?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Vivid Seats",
+      "section": "422",
+      "price": 7.0,
+      "faceValue": 33.75,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-27-2026--sports-mlb-baseball/production/5965755?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Vivid Seats",
+      "section": "425",
+      "price": 7.0,
+      "faceValue": 35.93,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-27-2026--sports-mlb-baseball/production/5965755?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Vivid Seats",
+      "section": "419",
+      "price": 7.0,
+      "faceValue": 33.75,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-27-2026--sports-mlb-baseball/production/5965755?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Vivid Seats",
+      "section": "418",
+      "price": 7.0,
+      "faceValue": 33.75,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-27-2026--sports-mlb-baseball/production/5965755?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Vivid Seats",
+      "section": "421",
+      "price": 7.0,
+      "faceValue": 34.09,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-27-2026--sports-mlb-baseball/production/5965755?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Vivid Seats",
+      "section": "235",
+      "price": 8.0,
+      "faceValue": 30.83,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-27-2026--sports-mlb-baseball/production/5965755?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Vivid Seats",
+      "section": "204",
+      "price": 8.0,
+      "faceValue": 39.2,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-27-2026--sports-mlb-baseball/production/5965755?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Vivid Seats",
+      "section": "202",
+      "price": 8.0,
+      "faceValue": 30.48,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-27-2026--sports-mlb-baseball/production/5965755?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Vivid Seats",
+      "section": "236",
+      "price": 8.0,
+      "faceValue": 28.0,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-27-2026--sports-mlb-baseball/production/5965755?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Vivid Seats",
+      "section": "238",
+      "price": 8.0,
+      "faceValue": 28.0,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-27-2026--sports-mlb-baseball/production/5965755?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Vivid Seats",
+      "section": "237",
+      "price": 8.0,
+      "faceValue": 37.2,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-27-2026--sports-mlb-baseball/production/5965755?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Vivid Seats",
+      "section": "420B",
+      "price": 8.0,
+      "faceValue": 35.93,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-27-2026--sports-mlb-baseball/production/5965755?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Vivid Seats",
+      "section": "423",
+      "price": 8.0,
+      "faceValue": 33.75,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-27-2026--sports-mlb-baseball/production/5965755?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Vivid Seats",
+      "section": "329",
+      "price": 8.0,
+      "faceValue": 35.39,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-27-2026--sports-mlb-baseball/production/5965755?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Vivid Seats",
+      "section": "311",
+      "price": 10.0,
+      "faceValue": 45.73,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-27-2026--sports-mlb-baseball/production/5965755?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Vivid Seats",
+      "section": "415",
+      "price": 12.0,
+      "faceValue": 35.93,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-27-2026--sports-mlb-baseball/production/5965755?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Vivid Seats",
+      "section": "420A",
+      "price": 14.74,
+      "faceValue": 35.93,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-27-2026--sports-mlb-baseball/production/5965755?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Vivid Seats",
+      "section": "203",
+      "price": 16.0,
+      "faceValue": 30.49,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-27-2026--sports-mlb-baseball/production/5965755?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Vivid Seats",
+      "section": "232A",
+      "price": 16.0,
+      "faceValue": 54.44,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-27-2026--sports-mlb-baseball/production/5965755?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Vivid Seats",
+      "section": "327",
+      "price": 18.0,
+      "faceValue": 70.69,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-27-2026--sports-mlb-baseball/production/5965755?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Vivid Seats",
+      "section": "325",
+      "price": 19.0,
+      "faceValue": 70.69,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-27-2026--sports-mlb-baseball/production/5965755?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Vivid Seats",
+      "section": "330",
+      "price": 19.0,
+      "faceValue": 34.83,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-27-2026--sports-mlb-baseball/production/5965755?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Vivid Seats",
+      "section": "324",
+      "price": 20.0,
+      "faceValue": 65.33,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-27-2026--sports-mlb-baseball/production/5965755?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Vivid Seats",
+      "section": "209",
+      "price": 21.0,
+      "faceValue": 70.76,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-27-2026--sports-mlb-baseball/production/5965755?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Vivid Seats",
+      "section": "424",
+      "price": 22.0,
+      "faceValue": 35.92,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-27-2026--sports-mlb-baseball/production/5965755?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Vivid Seats",
+      "section": "231",
+      "price": 23.0,
+      "faceValue": 70.8,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-27-2026--sports-mlb-baseball/production/5965755?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Vivid Seats",
+      "section": "430",
+      "price": 23.0,
+      "faceValue": 31.58,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-27-2026--sports-mlb-baseball/production/5965755?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Vivid Seats",
+      "section": "210",
+      "price": 25.0,
+      "faceValue": 70.76,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-27-2026--sports-mlb-baseball/production/5965755?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Vivid Seats",
+      "section": "426",
+      "price": 25.0,
+      "faceValue": 35.93,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-27-2026--sports-mlb-baseball/production/5965755?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Vivid Seats",
+      "section": "316",
+      "price": 26.0,
+      "faceValue": 82.75,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-27-2026--sports-mlb-baseball/production/5965755?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Vivid Seats",
+      "section": "230",
+      "price": 26.0,
+      "faceValue": 68.97,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-27-2026--sports-mlb-baseball/production/5965755?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Vivid Seats",
+      "section": "227B",
+      "price": 29.0,
+      "faceValue": 84.92,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-27-2026--sports-mlb-baseball/production/5965755?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Vivid Seats",
+      "section": "211",
+      "price": 30.0,
+      "faceValue": 70.76,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-27-2026--sports-mlb-baseball/production/5965755?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Vivid Seats",
+      "section": "313",
+      "price": 31.0,
+      "faceValue": 70.69,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-27-2026--sports-mlb-baseball/production/5965755?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Vivid Seats",
+      "section": "312",
+      "price": 33.0,
+      "faceValue": 45.72,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-27-2026--sports-mlb-baseball/production/5965755?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Vivid Seats",
+      "section": "214A",
+      "price": 35.0,
+      "faceValue": 101.11,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-27-2026--sports-mlb-baseball/production/5965755?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Vivid Seats",
+      "section": "315",
+      "price": 38.0,
+      "faceValue": 70.69,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-27-2026--sports-mlb-baseball/production/5965755?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Vivid Seats",
+      "section": "227A",
+      "price": 39.0,
+      "faceValue": 101.11,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-27-2026--sports-mlb-baseball/production/5965755?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Vivid Seats",
+      "section": "103",
+      "price": 39.0,
+      "faceValue": null,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-27-2026--sports-mlb-baseball/production/5965755?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Vivid Seats",
+      "section": "213",
+      "price": 39.0,
+      "faceValue": 101.11,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-27-2026--sports-mlb-baseball/production/5965755?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Vivid Seats",
+      "section": "105",
+      "price": 39.0,
+      "faceValue": 99.08,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-27-2026--sports-mlb-baseball/production/5965755?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Vivid Seats",
+      "section": "229",
+      "price": 39.0,
+      "faceValue": 68.97,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-27-2026--sports-mlb-baseball/production/5965755?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Vivid Seats",
+      "section": "217",
+      "price": 42.0,
+      "faceValue": 112.11,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-27-2026--sports-mlb-baseball/production/5965755?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Vivid Seats",
+      "section": "228",
+      "price": 45.0,
+      "faceValue": 70.77,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-27-2026--sports-mlb-baseball/production/5965755?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Vivid Seats",
+      "section": "408",
+      "price": 45.26,
+      "faceValue": 23.97,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-27-2026--sports-mlb-baseball/production/5965755?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Vivid Seats",
+      "section": "110",
+      "price": 48.0,
+      "faceValue": 140.1,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-27-2026--sports-mlb-baseball/production/5965755?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Vivid Seats",
+      "section": "322",
+      "price": 50.0,
+      "faceValue": 70.69,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-27-2026--sports-mlb-baseball/production/5965755?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Vivid Seats",
+      "section": "129",
+      "price": 52.0,
+      "faceValue": 158.38,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-27-2026--sports-mlb-baseball/production/5965755?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Vivid Seats",
+      "section": "104",
+      "price": 52.0,
+      "faceValue": 159.0,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-27-2026--sports-mlb-baseball/production/5965755?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Vivid Seats",
+      "section": "212",
+      "price": 53.0,
+      "faceValue": 95.07,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-27-2026--sports-mlb-baseball/production/5965755?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Vivid Seats",
+      "section": "133",
+      "price": 53.0,
+      "faceValue": 90.25,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-27-2026--sports-mlb-baseball/production/5965755?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Vivid Seats",
+      "section": "434B",
+      "price": 54.74,
+      "faceValue": 22.79,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-27-2026--sports-mlb-baseball/production/5965755?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Vivid Seats",
+      "section": "114A",
+      "price": 58.0,
+      "faceValue": 212.13,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-27-2026--sports-mlb-baseball/production/5965755?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Vivid Seats",
+      "section": "126",
+      "price": 59.0,
+      "faceValue": 212.25,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-27-2026--sports-mlb-baseball/production/5965755?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Vivid Seats",
+      "section": "131",
+      "price": 61.0,
+      "faceValue": 104.52,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-27-2026--sports-mlb-baseball/production/5965755?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Vivid Seats",
+      "section": "234",
+      "price": 62.0,
+      "faceValue": 54.44,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-27-2026--sports-mlb-baseball/production/5965755?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Vivid Seats",
+      "section": "216",
+      "price": 64.0,
+      "faceValue": 112.11,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-27-2026--sports-mlb-baseball/production/5965755?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Vivid Seats",
+      "section": "225",
+      "price": 64.0,
+      "faceValue": 104.78,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-27-2026--sports-mlb-baseball/production/5965755?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Vivid Seats",
+      "section": "235W",
+      "price": 67.0,
+      "faceValue": null,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-27-2026--sports-mlb-baseball/production/5965755?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Vivid Seats",
+      "section": "414",
+      "price": 71.0,
+      "faceValue": 40.77,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-27-2026--sports-mlb-baseball/production/5965755?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Vivid Seats",
+      "section": "114B",
+      "price": 74.0,
+      "faceValue": 210.13,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-27-2026--sports-mlb-baseball/production/5965755?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Vivid Seats",
+      "section": "224",
+      "price": 74.0,
+      "faceValue": 112.11,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-27-2026--sports-mlb-baseball/production/5965755?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Vivid Seats",
+      "section": "113",
+      "price": 75.0,
+      "faceValue": null,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-27-2026--sports-mlb-baseball/production/5965755?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Vivid Seats",
+      "section": "127B",
+      "price": 77.0,
+      "faceValue": 182.76,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-27-2026--sports-mlb-baseball/production/5965755?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Vivid Seats",
+      "section": "127A",
+      "price": 77.0,
+      "faceValue": null,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-27-2026--sports-mlb-baseball/production/5965755?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Vivid Seats",
+      "section": "112",
+      "price": 79.0,
+      "faceValue": 164.25,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-27-2026--sports-mlb-baseball/production/5965755?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Vivid Seats",
+      "section": "236W",
+      "price": 81.0,
+      "faceValue": null,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-27-2026--sports-mlb-baseball/production/5965755?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Vivid Seats",
+      "section": "135",
+      "price": 82.0,
+      "faceValue": 90.37,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-27-2026--sports-mlb-baseball/production/5965755?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Vivid Seats",
+      "section": "134",
+      "price": 82.0,
+      "faceValue": 90.37,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-27-2026--sports-mlb-baseball/production/5965755?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Vivid Seats",
+      "section": "106",
+      "price": 82.0,
+      "faceValue": 99.07,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-27-2026--sports-mlb-baseball/production/5965755?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Vivid Seats",
+      "section": "136",
+      "price": 86.0,
+      "faceValue": null,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-27-2026--sports-mlb-baseball/production/5965755?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Vivid Seats",
+      "section": "314",
+      "price": 91.0,
+      "faceValue": 65.33,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-27-2026--sports-mlb-baseball/production/5965755?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Vivid Seats",
+      "section": "317",
+      "price": 94.0,
+      "faceValue": 152.29,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-27-2026--sports-mlb-baseball/production/5965755?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Vivid Seats",
+      "section": "215",
+      "price": 98.0,
+      "faceValue": 104.78,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-27-2026--sports-mlb-baseball/production/5965755?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Vivid Seats",
+      "section": "208",
+      "price": 102.0,
+      "faceValue": 70.77,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-27-2026--sports-mlb-baseball/production/5965755?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Vivid Seats",
+      "section": "219",
+      "price": 128.0,
+      "faceValue": null,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-27-2026--sports-mlb-baseball/production/5965755?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Vivid Seats",
+      "section": "222",
+      "price": 144.0,
+      "faceValue": null,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-27-2026--sports-mlb-baseball/production/5965755?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Vivid Seats",
+      "section": "119",
+      "price": 151.0,
+      "faceValue": null,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-27-2026--sports-mlb-baseball/production/5965755?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Vivid Seats",
+      "section": "221B",
+      "price": 157.0,
+      "faceValue": null,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-27-2026--sports-mlb-baseball/production/5965755?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Vivid Seats",
+      "section": "220B",
+      "price": 174.0,
+      "faceValue": null,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-27-2026--sports-mlb-baseball/production/5965755?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Vivid Seats",
+      "section": "320C",
+      "price": 213.0,
+      "faceValue": 82.0,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-27-2026--sports-mlb-baseball/production/5965755?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Vivid Seats",
+      "section": "117B",
+      "price": 256.0,
+      "faceValue": null,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-27-2026--sports-mlb-baseball/production/5965755?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Vivid Seats",
+      "section": "320A",
+      "price": 268.0,
+      "faceValue": 152.29,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-27-2026--sports-mlb-baseball/production/5965755?quantity=3"
+    },
+    {
+      "gamePk": 823490,
+      "provider": "Vivid Seats",
+      "section": "012",
+      "price": 282.0,
+      "faceValue": null,
+      "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-27-2026--sports-mlb-baseball/production/5965755?quantity=3"
+    }
+  ]
+}
