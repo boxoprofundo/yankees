@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-27T08:02:56Z",
+  "fetchedAt": "2026-11-28T14:21:22Z",
   "promo": "GRANDSLAM",
   "promoHits": 0,
   "quotes": [
@@ -88,9 +88,18 @@
       "gamePk": 852987,
       "url": "https://www.ticketmaster.com/new-york-yankees-vs-toronto-blue-bronx-new-york-03-28-2027/event/1D00651B04F8B04D?promoCode=GRANDSLAM",
       "provider": "Ticketmaster",
+      "section": "237",
+      "price": 37.75,
+      "faceValue": 34,
+      "promoApplied": false
+    },
+    {
+      "gamePk": 852987,
+      "url": "https://www.ticketmaster.com/new-york-yankees-vs-toronto-blue-bronx-new-york-03-28-2027/event/1D00651B04F8B04D?promoCode=GRANDSLAM",
+      "provider": "Ticketmaster",
       "section": "405",
-      "price": 33.3,
-      "faceValue": 30,
+      "price": 35.55,
+      "faceValue": 32,
       "promoApplied": false
     },
     {
@@ -98,8 +107,8 @@
       "url": "https://www.ticketmaster.com/new-york-yankees-vs-toronto-blue-bronx-new-york-03-28-2027/event/1D00651B04F8B04D?promoCode=GRANDSLAM",
       "provider": "Ticketmaster",
       "section": "406",
-      "price": 33.3,
-      "faceValue": 30,
+      "price": 35.55,
+      "faceValue": 32,
       "promoApplied": false
     },
     {
@@ -107,8 +116,8 @@
       "url": "https://www.ticketmaster.com/new-york-yankees-vs-toronto-blue-bronx-new-york-03-28-2027/event/1D00651B04F8B04D?promoCode=GRANDSLAM",
       "provider": "Ticketmaster",
       "section": "409",
-      "price": 33.3,
-      "faceValue": 30,
+      "price": 35.55,
+      "faceValue": 32,
       "promoApplied": false
     },
     {
@@ -116,8 +125,8 @@
       "url": "https://www.ticketmaster.com/new-york-yankees-vs-toronto-blue-bronx-new-york-03-28-2027/event/1D00651B04F8B04D?promoCode=GRANDSLAM",
       "provider": "Ticketmaster",
       "section": "431A",
-      "price": 33.3,
-      "faceValue": 30,
+      "price": 35.55,
+      "faceValue": 32,
       "promoApplied": false
     },
     {
@@ -125,8 +134,8 @@
       "url": "https://www.ticketmaster.com/new-york-yankees-vs-toronto-blue-bronx-new-york-03-28-2027/event/1D00651B04F8B04D?promoCode=GRANDSLAM",
       "provider": "Ticketmaster",
       "section": "407A",
-      "price": 33.3,
-      "faceValue": 30,
+      "price": 35.55,
+      "faceValue": 32,
       "promoApplied": false
     },
     {
@@ -134,8 +143,8 @@
       "url": "https://www.ticketmaster.com/new-york-yankees-vs-toronto-blue-bronx-new-york-03-28-2027/event/1D00651B04F8B04D?promoCode=GRANDSLAM",
       "provider": "Ticketmaster",
       "section": "434A",
-      "price": 33.3,
-      "faceValue": 30,
+      "price": 35.55,
+      "faceValue": 32,
       "promoApplied": false
     },
     {
@@ -143,8 +152,8 @@
       "url": "https://www.ticketmaster.com/new-york-yankees-vs-toronto-blue-bronx-new-york-03-28-2027/event/1D00651B04F8B04D?promoCode=GRANDSLAM",
       "provider": "Ticketmaster",
       "section": "434B",
-      "price": 33.3,
-      "faceValue": 30,
+      "price": 35.55,
+      "faceValue": 32,
       "promoApplied": false
     },
     {
@@ -485,6 +494,204 @@
       "url": "https://www.ticketmaster.com/new-york-yankees-vs-arizona-diamondbacks-bronx-new-york-04-10-2027/event/1D00651B04FDB068?promoCode=GRANDSLAM",
       "provider": "Ticketmaster",
       "section": "431A",
+      "price": 33.3,
+      "faceValue": 30,
+      "promoApplied": false
+    },
+    {
+      "gamePk": 852975,
+      "url": "https://www.ticketmaster.com/new-york-yankees-vs-arizona-diamondbacks-bronx-new-york-04-11-2027/event/1D00651B04FEB06D?promoCode=GRANDSLAM",
+      "provider": "Ticketmaster",
+      "section": "405",
+      "price": 11.1,
+      "faceValue": 10,
+      "promoApplied": false
+    },
+    {
+      "gamePk": 852975,
+      "url": "https://www.ticketmaster.com/new-york-yankees-vs-arizona-diamondbacks-bronx-new-york-04-11-2027/event/1D00651B04FEB06D?promoCode=GRANDSLAM",
+      "provider": "Ticketmaster",
+      "section": "406",
+      "price": 11.1,
+      "faceValue": 10,
+      "promoApplied": false
+    },
+    {
+      "gamePk": 852975,
+      "url": "https://www.ticketmaster.com/new-york-yankees-vs-arizona-diamondbacks-bronx-new-york-04-11-2027/event/1D00651B04FEB06D?promoCode=GRANDSLAM",
+      "provider": "Ticketmaster",
+      "section": "409",
+      "price": 33.3,
+      "faceValue": 30,
+      "promoApplied": false
+    },
+    {
+      "gamePk": 852975,
+      "url": "https://www.ticketmaster.com/new-york-yankees-vs-arizona-diamondbacks-bronx-new-york-04-11-2027/event/1D00651B04FEB06D?promoCode=GRANDSLAM",
+      "provider": "Ticketmaster",
+      "section": "433",
+      "price": 11.1,
+      "faceValue": 10,
+      "promoApplied": false
+    },
+    {
+      "gamePk": 852975,
+      "url": "https://www.ticketmaster.com/new-york-yankees-vs-arizona-diamondbacks-bronx-new-york-04-11-2027/event/1D00651B04FEB06D?promoCode=GRANDSLAM",
+      "provider": "Ticketmaster",
+      "section": "434A",
+      "price": 11.1,
+      "faceValue": 10,
+      "promoApplied": false
+    },
+    {
+      "gamePk": 852975,
+      "url": "https://www.ticketmaster.com/new-york-yankees-vs-arizona-diamondbacks-bronx-new-york-04-11-2027/event/1D00651B04FEB06D?promoCode=GRANDSLAM",
+      "provider": "Ticketmaster",
+      "section": "434B",
+      "price": 11.1,
+      "faceValue": 10,
+      "promoApplied": false
+    },
+    {
+      "gamePk": 852975,
+      "url": "https://www.ticketmaster.com/new-york-yankees-vs-arizona-diamondbacks-bronx-new-york-04-11-2027/event/1D00651B04FEB06D?promoCode=GRANDSLAM",
+      "provider": "Ticketmaster",
+      "section": "431A",
+      "price": 33.3,
+      "faceValue": 30,
+      "promoApplied": false
+    },
+    {
+      "gamePk": 852979,
+      "url": "https://www.ticketmaster.com/new-york-yankees-vs-washington-nationals-bronx-new-york-04-16-2027/event/1D00651B04FFB072?promoCode=GRANDSLAM",
+      "provider": "Ticketmaster",
+      "section": "405",
+      "price": 14.45,
+      "faceValue": 13,
+      "promoApplied": false
+    },
+    {
+      "gamePk": 852979,
+      "url": "https://www.ticketmaster.com/new-york-yankees-vs-washington-nationals-bronx-new-york-04-16-2027/event/1D00651B04FFB072?promoCode=GRANDSLAM",
+      "provider": "Ticketmaster",
+      "section": "406",
+      "price": 14.45,
+      "faceValue": 13,
+      "promoApplied": false
+    },
+    {
+      "gamePk": 852979,
+      "url": "https://www.ticketmaster.com/new-york-yankees-vs-washington-nationals-bronx-new-york-04-16-2027/event/1D00651B04FFB072?promoCode=GRANDSLAM",
+      "provider": "Ticketmaster",
+      "section": "409",
+      "price": 33.3,
+      "faceValue": 30,
+      "promoApplied": false
+    },
+    {
+      "gamePk": 852979,
+      "url": "https://www.ticketmaster.com/new-york-yankees-vs-washington-nationals-bronx-new-york-04-16-2027/event/1D00651B04FFB072?promoCode=GRANDSLAM",
+      "provider": "Ticketmaster",
+      "section": "407A",
+      "price": 14.45,
+      "faceValue": 13,
+      "promoApplied": false
+    },
+    {
+      "gamePk": 852979,
+      "url": "https://www.ticketmaster.com/new-york-yankees-vs-washington-nationals-bronx-new-york-04-16-2027/event/1D00651B04FFB072?promoCode=GRANDSLAM",
+      "provider": "Ticketmaster",
+      "section": "434A",
+      "price": 14.45,
+      "faceValue": 13,
+      "promoApplied": false
+    },
+    {
+      "gamePk": 852979,
+      "url": "https://www.ticketmaster.com/new-york-yankees-vs-washington-nationals-bronx-new-york-04-16-2027/event/1D00651B04FFB072?promoCode=GRANDSLAM",
+      "provider": "Ticketmaster",
+      "section": "434B",
+      "price": 14.45,
+      "faceValue": 13,
+      "promoApplied": false
+    },
+    {
+      "gamePk": 852979,
+      "url": "https://www.ticketmaster.com/new-york-yankees-vs-washington-nationals-bronx-new-york-04-16-2027/event/1D00651B04FFB072?promoCode=GRANDSLAM",
+      "provider": "Ticketmaster",
+      "section": "431A",
+      "price": 33.3,
+      "faceValue": 30,
+      "promoApplied": false
+    },
+    {
+      "gamePk": 852981,
+      "url": "https://www.ticketmaster.com/new-york-yankees-vs-washington-nationals-bronx-new-york-04-17-2027/event/1D00651B0500B074?promoCode=GRANDSLAM",
+      "provider": "Ticketmaster",
+      "section": "405",
+      "price": 33.3,
+      "faceValue": 30,
+      "promoApplied": false
+    },
+    {
+      "gamePk": 852981,
+      "url": "https://www.ticketmaster.com/new-york-yankees-vs-washington-nationals-bronx-new-york-04-17-2027/event/1D00651B0500B074?promoCode=GRANDSLAM",
+      "provider": "Ticketmaster",
+      "section": "406",
+      "price": 33.3,
+      "faceValue": 30,
+      "promoApplied": false
+    },
+    {
+      "gamePk": 852981,
+      "url": "https://www.ticketmaster.com/new-york-yankees-vs-washington-nationals-bronx-new-york-04-17-2027/event/1D00651B0500B074?promoCode=GRANDSLAM",
+      "provider": "Ticketmaster",
+      "section": "409",
+      "price": 33.3,
+      "faceValue": 30,
+      "promoApplied": false
+    },
+    {
+      "gamePk": 852981,
+      "url": "https://www.ticketmaster.com/new-york-yankees-vs-washington-nationals-bronx-new-york-04-17-2027/event/1D00651B0500B074?promoCode=GRANDSLAM",
+      "provider": "Ticketmaster",
+      "section": "433",
+      "price": 16.65,
+      "faceValue": 15,
+      "promoApplied": false
+    },
+    {
+      "gamePk": 852981,
+      "url": "https://www.ticketmaster.com/new-york-yankees-vs-washington-nationals-bronx-new-york-04-17-2027/event/1D00651B0500B074?promoCode=GRANDSLAM",
+      "provider": "Ticketmaster",
+      "section": "434A",
+      "price": 16.65,
+      "faceValue": 15,
+      "promoApplied": false
+    },
+    {
+      "gamePk": 852981,
+      "url": "https://www.ticketmaster.com/new-york-yankees-vs-washington-nationals-bronx-new-york-04-17-2027/event/1D00651B0500B074?promoCode=GRANDSLAM",
+      "provider": "Ticketmaster",
+      "section": "434B",
+      "price": 16.65,
+      "faceValue": 15,
+      "promoApplied": false
+    },
+    {
+      "gamePk": 852981,
+      "url": "https://www.ticketmaster.com/new-york-yankees-vs-washington-nationals-bronx-new-york-04-17-2027/event/1D00651B0500B074?promoCode=GRANDSLAM",
+      "provider": "Ticketmaster",
+      "section": "431A",
+      "price": 33.3,
+      "faceValue": 30,
+      "promoApplied": false
+    },
+    {
+      "gamePk": 852981,
+      "url": "https://www.ticketmaster.com/new-york-yankees-vs-washington-nationals-bronx-new-york-04-17-2027/event/1D00651B0500B074?promoCode=GRANDSLAM",
+      "provider": "Ticketmaster",
+      "section": "407A",
       "price": 33.3,
       "faceValue": 30,
       "promoApplied": false
