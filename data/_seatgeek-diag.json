@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-27T13:26:04.944Z",
+  "fetchedAt": "2026-11-28T14:35:32.601Z",
   "mode": "direct-api",
   "result": {
     "qty": 2,
@@ -19,7 +19,7 @@
       {
         "eid": 18383566,
         "status": 200,
-        "n": 123,
+        "n": 124,
         "blocked": false
       },
       {
@@ -55,7 +55,7 @@
       {
         "eid": 18383577,
         "status": 200,
-        "n": 124,
+        "n": 123,
         "blocked": false
       },
       {
@@ -79,7 +79,7 @@
       {
         "eid": 18383586,
         "status": 200,
-        "n": 126,
+        "n": 125,
         "blocked": false
       },
       {
@@ -90,14 +90,14 @@
       },
       {
         "eid": 18383589,
-        "status": 403,
-        "n": 0,
-        "blocked": true
+        "status": 200,
+        "n": 128,
+        "blocked": false
       }
     ],
     "saw_listings": true,
     "blocked": false
   },
-  "games": 14,
-  "quotes": 1751
+  "games": 15,
+  "quotes": 1878
 }
