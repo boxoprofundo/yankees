@@ -250,9 +250,6 @@ header h1 { margin: 0; font-size: 1.7rem; }
   border: 1px solid #eadfae;
 }
 .status.error { background: #fdecec; border-color: #f0b9b9; }
-/* Inside the controls bar the status sits next to Refresh, growing to fill the
-   remaining width (wrapping to its own line within the white box if narrow). */
-.controls .status { margin: 0; max-width: none; flex: 1 1 14rem; padding: .5rem .8rem; font-size: .9rem; }
 
 /* ------------------------------ tables ------------------------------- */
 main { max-width: 76rem; margin: 0 auto; padding: 0 1rem 2rem; }

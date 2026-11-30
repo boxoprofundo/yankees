@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>NYY Ticket Aggregator</title>
 <link rel="icon" type="image/svg+xml" href="favicon.svg?v=1">
-<link rel="stylesheet" href="style.css?v=20261130f">
+<link rel="stylesheet" href="style.css?v=20261130g">
 </head>
 <body>
 <header>
@@ -43,7 +43,6 @@
       <label class="scrape-toggle" for="scrape-all" data-scope="all" hidden>Scrape new data (takes several minutes)</label>
       <small class="last-collection" data-scope="all" hidden></small>
     </span>
-    <div class="status" hidden></div>
   </div>
 </section>
 
@@ -58,7 +57,6 @@
       <label class="scrape-toggle" for="scrape-specific" data-scope="specific" hidden>Scrape new data (takes several minutes)</label>
       <small class="last-collection" data-scope="specific" hidden></small>
     </span>
-    <div class="status" hidden></div>
   </div>
   <div class="game-picker">
     <div class="picker-head">
@@ -117,6 +115,10 @@
 </section>
 
 <main>
+  <!-- Status/notice box: always below the controls card and above the results,
+       spanning the same width as the card. -->
+  <div id="status" class="status" hidden></div>
+
   <section id="section-results" hidden>
     <h2>Cheapest block by section</h2>
     <p id="section-sub" class="sub"></p>
@@ -168,9 +170,9 @@
   </div>
 </div>
 
-<script src="providers.js?v=20261130f"></script>
-<script src="sections.js?v=20261130f"></script>
-<script src="stubhub-events.js?v=20261130f"></script>
-<script src="app.js?v=20261130f"></script>
+<script src="providers.js?v=20261130g"></script>
+<script src="sections.js?v=20261130g"></script>
+<script src="stubhub-events.js?v=20261130g"></script>
+<script src="app.js?v=20261130g"></script>
 </body>
 </html>
