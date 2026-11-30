@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         NYY Aggregator — Ticketmaster + SeatGeek + StubHub collector
 // @namespace    boxoprofundo.github.io/yankees-tickets
-// @version      3.23.0
+// @version      3.24.0
 // @description  Scrapes Ticketmaster, SeatGeek and StubHub Yankees prices from YOUR real logged-in browser (where they render normally) and publishes them to the aggregator. All three block automated browsers, so this is the only reliable way to get their per-section prices.
 // @author       boxoprofundo
 // @updateURL    https://yankees.mikeboxer.com/collector.user.js
@@ -1564,7 +1564,7 @@
       const [key, url, gamePk] = entries[i];
       setChip(`${label} ${i + 1}/${entries.length}…`, true);
       const tab = GM_openInTab(url + (url.includes("?") ? "&" : "?") + "quantity=" + qty,
-                               { active: tabActive(), insert: true });
+                               { active: tabActive(), insert: true, setParent: true });
       let result = null;
       for (let w = 0; w < waits; w++) { result = GM_getValue(resultKey(key), null); if (result) break; await sleep(500); }
       try { tab.close(); } catch {}
@@ -1659,7 +1659,7 @@
       GM_setValue("yk_sg_apijob", { active: true, startedAt: Date.now(), eids, qty });
       const tag = attempt > 1 ? ` (try ${attempt}/${seeds.length})` : "";
       setChip(`SeatGeek: opening session…${tag}`, true);
-      const tab = GM_openInTab(seedUrl, { active: tabActive(), insert: true });
+      const tab = GM_openInTab(seedUrl, { active: tabActive(), insert: true, setParent: true });
       const started = Date.now();
       for (let w = 0; w < 400; w++) {                // up to ~200s
         res = GM_getValue("yk_sg_apiresult", null);
@@ -1999,7 +1999,7 @@
     GM_setValue("yk_tp_discjob", { active: true, startedAt: Date.now() });
     setChip("TickPick: finding games…", true);
     const dtab = GM_openInTab("https://www.tickpick.com/mlb/new-york-yankees-tickets/",
-      { active: tabActive(), insert: true });
+      { active: tabActive(), insert: true, setParent: true });
     let disc = null;
     for (let w = 0; w < 120; w++) { disc = GM_getValue("yk_tp_discresult", null); if (disc) break; await sleep(500); }
     try { dtab.close(); } catch {}
@@ -2129,7 +2129,7 @@
     GM_deleteValue("yk_sg_result_" + eid);
     GM_setValue("yk_sg_job", { active: true, startedAt: Date.now() });
     setChip("Probing SeatGeek API (1 tab)…", true);
-    const tab = GM_openInTab(url + "?quantity=2", { active: tabActive(), insert: true });
+    const tab = GM_openInTab(url + "?quantity=2", { active: tabActive(), insert: true, setParent: true });
     let r = null;
     for (let w = 0; w < 130; w++) { r = GM_getValue("yk_sg_result_" + eid, null); if (r) break; await sleep(500); }
     try { tab.close(); } catch {}
