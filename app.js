@@ -68,12 +68,36 @@
     return s;
   }
 
-  // "Refresh prices" only works with an access key, so it's for the
-  // data-maintainer, not visitors. Hide it (and its sub-note) unless a key is
-  // present — a new device then shows the latest prices with nothing to enter.
+  // Scraping new data only works with an access key, so the "Scrape new data"
+  // checkbox is for the data-maintainer, not visitors. Hide it unless a key is
+  // present — a new device then just shows the latest collected prices.
   function syncRefreshVisibility() {
     const show = !!loadSettings().ghToken;
-    $$(".refresh-btn").forEach((b) => (b.hidden = !show));
+    $$(".scrape-toggle").forEach((b) => (b.hidden = !show));
+  }
+
+  // "Last collection: 11/30/2026 at 4:40 AM" under the Search row. cachedAt is
+  // the newest fetchedAt across every collected file, so it reflects the most
+  // recent scrape of any source.
+  function fmtStamp(d) {
+    const date = d.toLocaleDateString("en-US");
+    const time = d.toLocaleTimeString("en-US", { hour: "numeric", minute: "2-digit" });
+    return `${date} at ${time}`;
+  }
+  function paintLastCollection(ts) {
+    const txt = ts ? `Last collection: ${fmtStamp(new Date(ts))}` : "";
+    $$(".last-collection").forEach((el) => {
+      el.textContent = txt;
+      el.hidden = !txt;
+    });
+  }
+
+  // One Search button. If "Scrape new data" is ticked, kick off a fresh scrape
+  // (then results auto-load); otherwise just show the already-collected prices.
+  function startSearch(scope) {
+    const cb = $(`.scrape-cb[data-scope="${scope}"]`);
+    if (cb && cb.checked) return refreshPrices(scope);
+    return runSearch(scope);
   }
 
   function loadPriceHistory() {
@@ -361,7 +385,7 @@
 
   let pollTimer = null;
 
-  const reenableRefresh = () => $$(".refresh-btn").forEach((b) => (b.disabled = false));
+  const reenableRefresh = () => $$(".search-btn").forEach((b) => (b.disabled = false));
 
   async function refreshPrices(scope) {
     const qty = readQty(scope);
@@ -371,7 +395,7 @@
       selectTab("settings");
       $("#gh-token").focus();
       setStatus(
-        "The Refresh button needs a one-time access key — add it in Settings " +
+        "Scraping new data needs a one-time access key — add it in Settings " +
         "(opened for you), then press Save.",
         true
       );
@@ -383,7 +407,7 @@
     // collector, which runs in a real logged-in browser where they don't block.
     const jobs = [{ file: SCRAPE_WORKFLOW, inputs: { qty: String(qty) } }];
 
-    $$(".refresh-btn").forEach((b) => (b.disabled = true));
+    $$(".search-btn").forEach((b) => (b.disabled = true));
     try {
       const startedAt = Date.now();
       for (const j of jobs) {
@@ -400,6 +424,9 @@
           throw new Error(`GitHub answered ${res.status} for ${j.file}: ${body.slice(0, 160)}`);
         }
       }
+      // Clear the toggle so the next plain Search just loads data instead of
+      // kicking off another scrape; the run already dispatched keeps going.
+      $$(".scrape-cb").forEach((cb) => (cb.checked = false));
       setStatus(
         `Price scrape started for blocks of ${qty} — usually 5–10 minutes. ` +
         "Fresh prices will load here automatically when it finishes."
@@ -458,7 +485,7 @@
         setStatus(
           failed.length
             ? `Loading fresh prices… (${failed.map(label).join(", ")} ended as ` +
-              `${failed.map((j) => done[j.file]).join(", ")} — you can Refresh again.)`
+              `${failed.map((j) => done[j.file]).join(", ")} — tick Scrape new data and Search again.)`
             : "Scrape finished — loading fresh prices…"
         );
         await runSearch(scope);
@@ -528,6 +555,7 @@
       }
       state.tmPromo = (listings && listings.tmPromo) || null;
       paintFreshness(listings && listings.sourceTimes);
+      paintLastCollection(cachedAt);
       results.forEach((r, i) => {
         if (r.status === "fulfilled") quotes.push(...r.value);
         else {
@@ -543,12 +571,12 @@
         ? `Some sources failed and were skipped: ${failed.join(", ")}. `
         : "";
       if (cachedAt) {
-        note += `Includes prices auto-collected ${new Date(cachedAt).toLocaleString()}. `;
+        /* The "Last collection" line under the controls already states this. */
       } else if (settings.ghToken) {
         note +=
-          "No collected prices loaded yet for this block size — press " +
-          "↻ Refresh prices to run the scraper, then they'll load here " +
-          "automatically. Store links below work either way.";
+          "No collected prices loaded yet for this block size — tick " +
+          "“Scrape new data” and press Search to run the scraper, then they'll " +
+          "load here automatically. Store links below work either way.";
       } else {
         note +=
           "No collected prices are loaded yet for this block size. " +
@@ -1261,16 +1289,13 @@
     );
 
     $$(".search-btn").forEach((b) =>
-      b.addEventListener("click", () => runSearch(b.dataset.scope))
-    );
-    $$(".refresh-btn").forEach((b) =>
-      b.addEventListener("click", () => refreshPrices(b.dataset.scope))
+      b.addEventListener("click", () => startSearch(b.dataset.scope))
     );
     $$(".qty").forEach((el) =>
       el.addEventListener("keydown", (e) => {
         if (e.key === "Enter") {
           const scope = el.id === "qty-specific" ? "specific" : "all";
-          runSearch(scope);
+          startSearch(scope);
         }
       })
     );

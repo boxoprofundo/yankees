@@ -135,6 +135,27 @@ header h1 { margin: 0; font-size: 1.7rem; }
   border: 1px solid var(--border);
   font-weight: 500;
 }
+.controls .scrape-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: .4rem;
+  font-weight: 500;
+  font-size: .9rem;
+  color: var(--text);
+  cursor: pointer;
+  user-select: none;
+}
+.controls .scrape-toggle input {
+  width: 1.05rem;
+  height: 1.05rem;
+  cursor: pointer;
+}
+.last-collection {
+  display: block;
+  margin: .5rem .2rem .2rem;
+  font-size: .82rem;
+  color: var(--muted);
+}
 
 /* --------------------------- game picker ----------------------------- */
 .game-picker {
