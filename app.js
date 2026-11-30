@@ -407,14 +407,24 @@
       return;
     }
 
-    // One cloud run covers the sites that aren't bot-blocked (Gametime, XP,
-    // Vivid Seats). Ticketmaster, SeatGeek and StubHub come from the browser
-    // collector, which runs in a real logged-in browser where they don't block.
-    const jobs = [{ file: SCRAPE_WORKFLOW, inputs: { qty: String(qty) } }];
-
     $$(".search-btn").forEach((b) => (b.disabled = true));
+    // Clear the toggle so the next plain Search just loads data instead of
+    // kicking off another scrape; whatever we start here keeps going.
+    $$(".scrape-cb").forEach((cb) => (cb.checked = false));
+    state.scrapeScope = scope;
+
+    // 1) Marketplace sites (Ticketmaster, SeatGeek, StubHub, TickPick) only work
+    //    in a real browser, so ask the collector (if installed here) to run.
+    //    This needs nothing from the scraper repo, so it goes first and always.
+    window.dispatchEvent(new CustomEvent("yk-scrape-all", { detail: { qty, scope } }));
+
+    // 2) Cloud sites (Gametime, Vivid) run in GitHub Actions. This needs the
+    //    access key to have Actions access on the scraper repo; if it doesn't,
+    //    don't let that block the marketplace collection already underway.
+    const jobs = [{ file: SCRAPE_WORKFLOW, inputs: { qty: String(qty) } }];
+    const startedAt = Date.now();
+    let cloudErr = "";
     try {
-      const startedAt = Date.now();
       for (const j of jobs) {
         const res = await fetch(
           `${SCRAPER_API}/actions/workflows/${j.file}/dispatches`,
@@ -426,29 +436,31 @@
         );
         if (res.status !== 204) {
           const body = await res.text();
-          throw new Error(`GitHub answered ${res.status} for ${j.file}: ${body.slice(0, 160)}`);
+          cloudErr = `GitHub answered ${res.status}: ${body.slice(0, 120)}`;
+          break;
         }
       }
-      // Clear the toggle so the next plain Search just loads data instead of
-      // kicking off another scrape; the run already dispatched keeps going.
-      $$(".scrape-cb").forEach((cb) => (cb.checked = false));
-      // Tell the browser collector (if installed on this device) to scrape the
-      // marketplace sites — Ticketmaster, SeatGeek, StubHub, TickPick — which
-      // only work in a real browser. The cloud run above covers Gametime/Vivid.
-      state.scrapeScope = scope;
-      window.dispatchEvent(new CustomEvent("yk-scrape-all", { detail: { qty, scope } }));
+    } catch (err) {
+      cloudErr = err.message;
+    }
+
+    if (!cloudErr) {
       setStatus(
         `Scraping all sites for blocks of ${qty}. The cloud sites (Gametime, ` +
         "Vivid) take ~5–10 min; the marketplace sites run in this browser and " +
         "can take longer. Prices load automatically as each finishes."
       );
       watchScrape(scope, startedAt, jobs);
-    } catch (err) {
-      console.error(err);
+    } else {
+      // Marketplace collection (step 1) may still be running in the browser; the
+      // collector's "done" event will reload prices when it finishes.
+      console.error("cloud dispatch:", cloudErr);
       reenableRefresh();
       setStatus(
-        "Couldn't start the scraper: " + err.message +
-        " — check the access key in Settings.",
+        "Collecting the marketplace sites in this browser… but couldn't start " +
+        `the cloud scrape for Gametime/Vivid: ${cloudErr}. The access key needs ` +
+        `Actions: Read and write on ${SCRAPER_REPO} to refresh those two. ` +
+        "Marketplace prices will load here when the browser collection finishes.",
         true
       );
     }

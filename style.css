@@ -155,9 +155,12 @@ header h1 { margin: 0; font-size: 1.7rem; }
   height: 1.05rem;
   cursor: pointer;
 }
-/* Sits directly under the "Scrape new data" label; same size/color, italic. */
+/* Sits directly under the "Scrape new data" label; same size/color, italic.
+   Indented past the checkbox (its width + gap) so it lines up with the label
+   text rather than the checkbox. */
 .controls .last-collection {
   margin: 0;
+  margin-left: calc(1.05rem + .4rem);
   font-size: .9rem;
   font-style: italic;
   color: var(--text);
