@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-28T14:48:09.373Z",
+  "fetchedAt": "2026-11-30T05:04:14.901Z",
   "note": "Keyless TM event map; refreshed by any run that still has a TM key in storage.",
   "entries": [
     [
@@ -211,6 +211,11 @@
       "1D00651B061FB3FF",
       "https://www.ticketmaster.com/new-york-yankees-vs-tampa-bay-bronx-new-york-05-06-2027/event/1D00651B061FB3FF",
       852962
+    ],
+    [
+      "1D00651B050BB0A6",
+      "https://www.ticketmaster.com/new-york-yankees-vs-philadelphia-phillies-bronx-new-york-05-14-2027/event/1D00651B050BB0A6",
+      852969
     ]
   ]
 }
