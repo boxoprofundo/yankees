@@ -1,0 +1,8 @@
+{
+  "manifest_version": 3,
+  "name": "Yankees collector tab grouper",
+  "version": "1.0.0",
+  "description": "Adds tabs opened while collecting prices on yankees.mikeboxer.com into that page's Chrome tab group, so the collector's tabs stay grouped instead of scattering.",
+  "permissions": ["tabs", "tabGroups"],
+  "background": { "service_worker": "background.js" }
+}
