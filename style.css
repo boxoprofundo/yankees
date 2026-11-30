@@ -135,33 +135,40 @@ header h1 { margin: 0; font-size: 1.7rem; }
   border: 1px solid var(--border);
   font-weight: 500;
 }
+/* A 2-column grid acts like an invisible table: checkbox in column 1, the
+   label in column 2, and the "Last collection" line in column 2 of row 2 — so
+   it lines up with the label text exactly, whatever the checkbox's width. */
 .controls .scrape-wrap {
-  display: inline-flex;
-  flex-direction: column;
-  gap: .2rem;
+  display: grid;
+  grid-template-columns: auto 1fr;
+  column-gap: .4rem;
+  row-gap: .05rem;
+  align-items: center;
+}
+.controls .scrape-cb {
+  grid-column: 1;
+  grid-row: 1;
+  width: 1.05rem;
+  height: 1.05rem;
+  margin: 0;
+  cursor: pointer;
 }
 .controls .scrape-toggle {
-  display: inline-flex;
-  align-items: center;
-  gap: .4rem;
+  grid-column: 2;
+  grid-row: 1;
+  margin: 0;
   font-weight: 500;
   font-size: .9rem;
   color: var(--text);
   cursor: pointer;
   user-select: none;
 }
-.controls .scrape-toggle input {
-  width: 1.05rem;
-  height: 1.05rem;
-  cursor: pointer;
-}
-/* Sits directly under the "Scrape new data" label; same size/color, italic.
-   Indented past the checkbox (its width + gap) so it lines up with the label
-   text rather than the checkbox. */
+/* Directly under the label text (same column), slightly smaller, italic. */
 .controls .last-collection {
+  grid-column: 2;
+  grid-row: 2;
   margin: 0;
-  margin-left: calc(1.05rem + .4rem);
-  font-size: .9rem;
+  font-size: .8rem;
   font-style: italic;
   color: var(--text);
 }

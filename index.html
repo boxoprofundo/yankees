@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>NYY Ticket Aggregator</title>
 <link rel="icon" type="image/svg+xml" href="favicon.svg?v=1">
-<link rel="stylesheet" href="style.css?v=20261130d">
+<link rel="stylesheet" href="style.css?v=20261130f">
 </head>
 <body>
 <header>
@@ -39,10 +39,8 @@
     <input id="qty-all" class="qty" type="number" min="1" max="12" value="2">
     <button class="search-btn" data-scope="all">Search</button>
     <span class="scrape-wrap">
-      <label class="scrape-toggle" data-scope="all" hidden>
-        <input type="checkbox" class="scrape-cb" data-scope="all">
-        Scrape new data (takes several minutes)
-      </label>
+      <input type="checkbox" class="scrape-cb" id="scrape-all" data-scope="all" hidden>
+      <label class="scrape-toggle" for="scrape-all" data-scope="all" hidden>Scrape new data (takes several minutes)</label>
       <small class="last-collection" data-scope="all" hidden></small>
     </span>
     <div class="status" hidden></div>
@@ -56,10 +54,8 @@
     <input id="qty-specific" class="qty" type="number" min="1" max="12" value="2">
     <button class="search-btn" data-scope="specific">Search</button>
     <span class="scrape-wrap">
-      <label class="scrape-toggle" data-scope="specific" hidden>
-        <input type="checkbox" class="scrape-cb" data-scope="specific">
-        Scrape new data (takes several minutes)
-      </label>
+      <input type="checkbox" class="scrape-cb" id="scrape-specific" data-scope="specific" hidden>
+      <label class="scrape-toggle" for="scrape-specific" data-scope="specific" hidden>Scrape new data (takes several minutes)</label>
       <small class="last-collection" data-scope="specific" hidden></small>
     </span>
     <div class="status" hidden></div>
@@ -172,9 +168,9 @@
   </div>
 </div>
 
-<script src="providers.js?v=20261130d"></script>
-<script src="sections.js?v=20261130d"></script>
-<script src="stubhub-events.js?v=20261130d"></script>
-<script src="app.js?v=20261130d"></script>
+<script src="providers.js?v=20261130f"></script>
+<script src="sections.js?v=20261130f"></script>
+<script src="stubhub-events.js?v=20261130f"></script>
+<script src="app.js?v=20261130f"></script>
 </body>
 </html>

@@ -73,7 +73,7 @@
   // present — a new device then just shows the latest collected prices.
   function syncRefreshVisibility() {
     const show = !!loadSettings().ghToken;
-    $$(".scrape-toggle").forEach((b) => (b.hidden = !show));
+    $$(".scrape-cb, .scrape-toggle").forEach((b) => (b.hidden = !show));
   }
 
   // "Last collection: 11/30/2026 at 4:40 AM" under the Search row. cachedAt is
@@ -417,14 +417,21 @@
     //    in a real browser, so ask the collector (if installed here) to run.
     //    This needs nothing from the scraper repo, so it goes first and always.
     window.dispatchEvent(new CustomEvent("yk-scrape-all", { detail: { qty, scope } }));
+    setStatus(
+      "Scraping the marketplace sites in this browser (Ticketmaster, SeatGeek, " +
+      "StubHub, TickPick) — this can take several minutes. Prices load here " +
+      "automatically when it finishes."
+    );
 
-    // 2) Cloud sites (Gametime, Vivid) run in GitHub Actions. This needs the
-    //    access key to have Actions access on the scraper repo; if it doesn't,
-    //    don't let that block the marketplace collection already underway.
+    // 2) Cloud sites (Gametime, Vivid) run in GitHub Actions. Dispatching that
+    //    needs the access key to have Actions access on the scraper repo; it's a
+    //    best-effort bonus here (a daily scheduled run keeps those two fresh on
+    //    their own), so a failure is logged quietly and never blocks the browser
+    //    collection or shows a scary error.
     const jobs = [{ file: SCRAPE_WORKFLOW, inputs: { qty: String(qty) } }];
     const startedAt = Date.now();
-    let cloudErr = "";
     try {
+      let ok = true;
       for (const j of jobs) {
         const res = await fetch(
           `${SCRAPER_API}/actions/workflows/${j.file}/dispatches`,
@@ -434,35 +441,18 @@
             body: JSON.stringify({ ref: "main", inputs: j.inputs }),
           }
         );
-        if (res.status !== 204) {
-          const body = await res.text();
-          cloudErr = `GitHub answered ${res.status}: ${body.slice(0, 120)}`;
-          break;
-        }
+        if (res.status !== 204) { ok = false; break; }
+      }
+      if (ok) {
+        watchScrape(scope, startedAt, jobs);
+      } else {
+        reenableRefresh();
+        console.warn("Cloud scrape not dispatched (access key lacks Actions on " +
+          SCRAPER_REPO + "); Gametime/Vivid refresh on their daily schedule instead.");
       }
     } catch (err) {
-      cloudErr = err.message;
-    }
-
-    if (!cloudErr) {
-      setStatus(
-        `Scraping all sites for blocks of ${qty}. The cloud sites (Gametime, ` +
-        "Vivid) take ~5–10 min; the marketplace sites run in this browser and " +
-        "can take longer. Prices load automatically as each finishes."
-      );
-      watchScrape(scope, startedAt, jobs);
-    } else {
-      // Marketplace collection (step 1) may still be running in the browser; the
-      // collector's "done" event will reload prices when it finishes.
-      console.error("cloud dispatch:", cloudErr);
       reenableRefresh();
-      setStatus(
-        "Collecting the marketplace sites in this browser… but couldn't start " +
-        `the cloud scrape for Gametime/Vivid: ${cloudErr}. The access key needs ` +
-        `Actions: Read and write on ${SCRAPER_REPO} to refresh those two. ` +
-        "Marketplace prices will load here when the browser collection finishes.",
-        true
-      );
+      console.warn("Cloud scrape dispatch failed:", err.message);
     }
   }
 
