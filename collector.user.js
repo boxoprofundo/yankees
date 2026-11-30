@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         NYY Aggregator — Ticketmaster + SeatGeek + StubHub collector
 // @namespace    boxoprofundo.github.io/yankees-tickets
-// @version      3.22.0
+// @version      3.23.0
 // @description  Scrapes Ticketmaster, SeatGeek and StubHub Yankees prices from YOUR real logged-in browser (where they render normally) and publishes them to the aggregator. All three block automated browsers, so this is the only reliable way to get their per-section prices.
 // @author       boxoprofundo
 // @updateURL    https://yankees.mikeboxer.com/collector.user.js
@@ -2144,7 +2144,17 @@
     setChip(apiUrl ? "API URL captured ✓ (tell Claude)" : "API URL not captured — see console");
   }
 
-  GM_registerMenuCommand("Collect all (TM + SeatGeek + StubHub) now", runAll);
+  GM_registerMenuCommand("Collect all (TM + SeatGeek + StubHub + TickPick) now", runAll);
+
+  // The site's "Scrape new data" checkbox fires this on the page when Search is
+  // pressed. The site dispatches the cloud scrape (Gametime/Vivid) itself; here
+  // we collect the marketplace sites that only work in a real browser, then tell
+  // the site to reload prices so the fresh numbers show without another click.
+  window.addEventListener("yk-scrape-all", async () => {
+    if (running) { setChip("Already collecting…", true); return; }
+    const res = await runAll();
+    window.dispatchEvent(new CustomEvent("yk-collector-done", { detail: res || null }));
+  });
   GM_registerMenuCommand("Collect Ticketmaster only", async () => { if (!running) { running = true; try { const n = await runTicketmaster(); setChip(`Ticketmaster done: ${n}`); } finally { running = false; } } });
   GM_registerMenuCommand("Probe Ticketmaster (1 game)", async () => { if (!running) { running = true; try { await collectTicketmaster(true); } finally { running = false; } } });
   GM_registerMenuCommand("Collect TickPick only", async () => { if (!running) { running = true; try { const n = await runTickPick(); setChip(`TickPick done: ${n}`); } finally { running = false; } } });

@@ -427,9 +427,15 @@
       // Clear the toggle so the next plain Search just loads data instead of
       // kicking off another scrape; the run already dispatched keeps going.
       $$(".scrape-cb").forEach((cb) => (cb.checked = false));
+      // Tell the browser collector (if installed on this device) to scrape the
+      // marketplace sites — Ticketmaster, SeatGeek, StubHub, TickPick — which
+      // only work in a real browser. The cloud run above covers Gametime/Vivid.
+      state.scrapeScope = scope;
+      window.dispatchEvent(new CustomEvent("yk-scrape-all", { detail: { qty, scope } }));
       setStatus(
-        `Price scrape started for blocks of ${qty} — usually 5–10 minutes. ` +
-        "Fresh prices will load here automatically when it finishes."
+        `Scraping all sites for blocks of ${qty}. The cloud sites (Gametime, ` +
+        "Vivid) take ~5–10 min; the marketplace sites run in this browser and " +
+        "can take longer. Prices load automatically as each finishes."
       );
       watchScrape(scope, startedAt, jobs);
     } catch (err) {
@@ -1302,6 +1308,19 @@
 
     $("#save-settings").addEventListener("click", saveSettings);
     syncRefreshVisibility();
+
+    // When the browser collector finishes its marketplace scrape (fired by the
+    // userscript), reload prices so the fresh numbers show without another click.
+    window.addEventListener("yk-collector-done", (e) => {
+      const d = e && e.detail;
+      const tallZero = d && !d.total;
+      setStatus(
+        tallZero
+          ? "Marketplace collection finished but returned nothing — loading what's available."
+          : "Marketplace collection finished — loading fresh prices…"
+      );
+      runSearch(state.scrapeScope || "all");
+    });
 
     $("#pick-all-cb").addEventListener("change", (e) => setAllPicked(e.target.checked));
 
