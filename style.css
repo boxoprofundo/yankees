@@ -135,6 +135,11 @@ header h1 { margin: 0; font-size: 1.7rem; }
   border: 1px solid var(--border);
   font-weight: 500;
 }
+.controls .scrape-wrap {
+  display: inline-flex;
+  flex-direction: column;
+  gap: .2rem;
+}
 .controls .scrape-toggle {
   display: inline-flex;
   align-items: center;
@@ -150,11 +155,12 @@ header h1 { margin: 0; font-size: 1.7rem; }
   height: 1.05rem;
   cursor: pointer;
 }
-.last-collection {
-  display: block;
-  margin: .5rem .2rem .2rem;
-  font-size: .82rem;
-  color: var(--muted);
+/* Sits directly under the "Scrape new data" label; same size/color, italic. */
+.controls .last-collection {
+  margin: 0;
+  font-size: .9rem;
+  font-style: italic;
+  color: var(--text);
 }
 
 /* --------------------------- game picker ----------------------------- */

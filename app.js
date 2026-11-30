@@ -80,9 +80,14 @@
   // the newest fetchedAt across every collected file, so it reflects the most
   // recent scrape of any source.
   function fmtStamp(d) {
-    const date = d.toLocaleDateString("en-US");
-    const time = d.toLocaleTimeString("en-US", { hour: "numeric", minute: "2-digit" });
-    return `${date} at ${time}`;
+    const p = {};
+    for (const x of new Intl.DateTimeFormat("en-US", {
+      timeZone: "America/New_York",
+      month: "numeric", day: "numeric", year: "numeric",
+      hour: "numeric", minute: "2-digit", hour12: true,
+      timeZoneName: "short",
+    }).formatToParts(d)) p[x.type] = x.value;
+    return `${p.month}/${p.day}/${p.year} at ${p.hour}:${p.minute} ${p.dayPeriod} ${p.timeZoneName}`;
   }
   function paintLastCollection(ts) {
     const txt = ts ? `Last collection: ${fmtStamp(new Date(ts))}` : "";
