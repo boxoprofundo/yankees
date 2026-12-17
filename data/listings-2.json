@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-16T19:23:49Z",
+  "fetchedAt": "2026-12-17T15:36:54Z",
   "quotes": [
     {
       "gamePk": 852989,
@@ -141,7 +141,7 @@
       "gamePk": 852977,
       "provider": "Gametime",
       "section": "112",
-      "price": 2604.0,
+      "price": 3028.0,
       "faceValue": null,
       "url": "https://gametime.co/mlb-baseball/cubs-at-yankees-tickets/5-2-2027-bronx-ny-yankee-stadium/events/6a5982c8398ad60051db767b?quantity=2"
     },
@@ -693,7 +693,7 @@
       "gamePk": 852988,
       "provider": "Vivid Seats",
       "section": null,
-      "price": 17.0,
+      "price": 19.0,
       "faceValue": null,
       "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-3-31-2027--sports-mlb-baseball/production/7306071?quantity=2"
     },
@@ -765,7 +765,7 @@
       "gamePk": 852982,
       "provider": "Vivid Seats",
       "section": null,
-      "price": 22.0,
+      "price": 17.0,
       "faceValue": null,
       "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-4-21-2027--sports-mlb-baseball/production/7306089?quantity=2"
     },
@@ -789,7 +789,7 @@
       "gamePk": 852977,
       "provider": "Vivid Seats",
       "section": null,
-      "price": 48.0,
+      "price": 35.0,
       "faceValue": null,
       "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-5-2-2027--sports-mlb-baseball/production/7306095?quantity=2"
     },
@@ -797,7 +797,7 @@
       "gamePk": 852976,
       "provider": "Vivid Seats",
       "section": null,
-      "price": 25.0,
+      "price": 24.0,
       "faceValue": null,
       "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-5-3-2027--sports-mlb-baseball/production/7306097?quantity=2"
     },
@@ -917,7 +917,7 @@
       "gamePk": 852950,
       "provider": "Vivid Seats",
       "section": null,
-      "price": 15.0,
+      "price": 29.0,
       "faceValue": null,
       "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-6-2-2027--sports-mlb-baseball/production/7306127?quantity=2"
     },
