@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-18T15:32:54Z",
+  "fetchedAt": "2026-12-19T14:43:19Z",
   "quotes": [
     {
       "gamePk": 852989,
@@ -13,7 +13,7 @@
       "gamePk": 852998,
       "provider": "Gametime",
       "section": "A",
-      "price": 2604.0,
+      "price": 2734.0,
       "faceValue": null,
       "url": "https://gametime.co/mlb-baseball/blue-jays-at-yankees-tickets/3-27-2027-bronx-ny-yankee-stadium/events/6a5982c63d28279a364e01fa?quantity=2"
     },
@@ -21,7 +21,7 @@
       "gamePk": 852987,
       "provider": "Gametime",
       "section": "A",
-      "price": 2604.0,
+      "price": 2734.0,
       "faceValue": null,
       "url": "https://gametime.co/mlb-baseball/blue-jays-at-yankees-tickets/3-28-2027-bronx-ny-yankee-stadium/events/6a5982c663af24e0173952b1?quantity=2"
     },
@@ -29,7 +29,7 @@
       "gamePk": 852991,
       "provider": "Gametime",
       "section": "A",
-      "price": 2117.0,
+      "price": 2222.0,
       "faceValue": null,
       "url": "https://gametime.co/mlb-baseball/as-at-yankees-tickets/3-29-2027-bronx-ny-yankee-stadium/events/6a5982c6398ad60051db767a?quantity=2"
     },
@@ -37,7 +37,7 @@
       "gamePk": 852996,
       "provider": "Gametime",
       "section": "A",
-      "price": 2117.0,
+      "price": 2222.0,
       "faceValue": null,
       "url": "https://gametime.co/mlb-baseball/as-at-yankees-tickets/3-30-2027-bronx-ny-yankee-stadium/events/6a5982c6de7afe12fa91756c?quantity=2"
     },
@@ -45,7 +45,7 @@
       "gamePk": 852988,
       "provider": "Gametime",
       "section": "A",
-      "price": 2117.0,
+      "price": 2222.0,
       "faceValue": null,
       "url": "https://gametime.co/mlb-baseball/as-at-yankees-tickets/3-31-2027-bronx-ny-yankee-stadium/events/6a5982c6179ff4e271589ffd?quantity=2"
     },
@@ -53,7 +53,7 @@
       "gamePk": 852974,
       "provider": "Gametime",
       "section": "A",
-      "price": 2279.0,
+      "price": 2392.0,
       "faceValue": null,
       "url": "https://gametime.co/mlb-baseball/diamondbacks-at-yankees-tickets/4-9-2027-bronx-ny-yankee-stadium/events/6a5982c6cffcd4b5cab569c8?quantity=2"
     },
@@ -61,7 +61,7 @@
       "gamePk": 852972,
       "provider": "Gametime",
       "section": "A",
-      "price": 2279.0,
+      "price": 2392.0,
       "faceValue": null,
       "url": "https://gametime.co/mlb-baseball/diamondbacks-at-yankees-tickets/4-10-2027-bronx-ny-yankee-stadium/events/6a5982c6eba3ce1a7e72b942?quantity=2"
     },
@@ -69,7 +69,7 @@
       "gamePk": 852975,
       "provider": "Gametime",
       "section": "A",
-      "price": 2279.0,
+      "price": 2392.0,
       "faceValue": null,
       "url": "https://gametime.co/mlb-baseball/diamondbacks-at-yankees-tickets/4-11-2027-bronx-ny-yankee-stadium/events/6a5982c65c9b940271f715a2?quantity=2"
     },
@@ -77,7 +77,7 @@
       "gamePk": 852979,
       "provider": "Gametime",
       "section": "A",
-      "price": 2279.0,
+      "price": 2392.0,
       "faceValue": null,
       "url": "https://gametime.co/mlb-baseball/nationals-at-yankees-tickets/4-16-2027-bronx-ny-yankee-stadium/events/6a5982c60dbfc674448db900?quantity=2"
     },
@@ -85,7 +85,7 @@
       "gamePk": 852981,
       "provider": "Gametime",
       "section": "A",
-      "price": 2279.0,
+      "price": 2392.0,
       "faceValue": null,
       "url": "https://gametime.co/mlb-baseball/nationals-at-yankees-tickets/4-17-2027-bronx-ny-yankee-stadium/events/6a5982c6fa43916f73bd50eb?quantity=2"
     },
@@ -93,7 +93,7 @@
       "gamePk": 852978,
       "provider": "Gametime",
       "section": "A",
-      "price": 2279.0,
+      "price": 2392.0,
       "faceValue": null,
       "url": "https://gametime.co/mlb-baseball/nationals-at-yankees-tickets/4-18-2027-bronx-ny-yankee-stadium/events/6a5982c6c40d169ac9eb4ba3?quantity=2"
     },
@@ -101,7 +101,7 @@
       "gamePk": 852980,
       "provider": "Gametime",
       "section": "A",
-      "price": 2604.0,
+      "price": 2734.0,
       "faceValue": null,
       "url": "https://gametime.co/mlb-baseball/brewers-at-yankees-tickets/4-19-2027-bronx-ny-yankee-stadium/events/6a5982c6703f529a49c5810c?quantity=2"
     },
@@ -109,7 +109,7 @@
       "gamePk": 852973,
       "provider": "Gametime",
       "section": "A",
-      "price": 2604.0,
+      "price": 2734.0,
       "faceValue": null,
       "url": "https://gametime.co/mlb-baseball/brewers-at-yankees-tickets/4-20-2027-bronx-ny-yankee-stadium/events/6a5982c6673e0bf3e507bff5?quantity=2"
     },
@@ -117,31 +117,31 @@
       "gamePk": 852982,
       "provider": "Gametime",
       "section": "A",
-      "price": 2604.0,
+      "price": 2734.0,
       "faceValue": null,
       "url": "https://gametime.co/mlb-baseball/brewers-at-yankees-tickets/4-21-2027-bronx-ny-yankee-stadium/events/6a5982c67702f23c4144a0ac?quantity=2"
     },
     {
       "gamePk": 852983,
       "provider": "Gametime",
-      "section": "112",
-      "price": 3028.0,
+      "section": "A",
+      "price": 2734.0,
       "faceValue": null,
       "url": "https://gametime.co/mlb-baseball/cubs-at-yankees-tickets/4-30-2027-bronx-ny-yankee-stadium/events/6a5982c888a5c3ec26a0dfb2?quantity=2"
     },
     {
       "gamePk": 852984,
       "provider": "Gametime",
-      "section": "112",
-      "price": 3028.0,
+      "section": "A",
+      "price": 2734.0,
       "faceValue": null,
       "url": "https://gametime.co/mlb-baseball/cubs-at-yankees-tickets/5-1-2027-bronx-ny-yankee-stadium/events/6a5982c8ce99f76db7ef0f4b?quantity=2"
     },
     {
       "gamePk": 852977,
       "provider": "Gametime",
-      "section": "112",
-      "price": 3028.0,
+      "section": "A",
+      "price": 2734.0,
       "faceValue": null,
       "url": "https://gametime.co/mlb-baseball/cubs-at-yankees-tickets/5-2-2027-bronx-ny-yankee-stadium/events/6a5982c8398ad60051db767b?quantity=2"
     },
@@ -149,7 +149,7 @@
       "gamePk": 852976,
       "provider": "Gametime",
       "section": "A",
-      "price": 1953.0,
+      "price": 2051.0,
       "faceValue": null,
       "url": "https://gametime.co/mlb-baseball/rays-at-yankees-tickets/5-3-2027-bronx-ny-yankee-stadium/events/6a5982c8ef04d129d5d52048?quantity=2"
     },
@@ -157,7 +157,7 @@
       "gamePk": 852961,
       "provider": "Gametime",
       "section": "A",
-      "price": 1953.0,
+      "price": 2051.0,
       "faceValue": null,
       "url": "https://gametime.co/mlb-baseball/rays-at-yankees-tickets/5-4-2027-bronx-ny-yankee-stadium/events/6a5982c800b253935b8e9dd8?quantity=2"
     },
@@ -165,7 +165,7 @@
       "gamePk": 852971,
       "provider": "Gametime",
       "section": "A",
-      "price": 1953.0,
+      "price": 2051.0,
       "faceValue": null,
       "url": "https://gametime.co/mlb-baseball/rays-at-yankees-tickets/5-5-2027-bronx-ny-yankee-stadium/events/6a5982c8e8a357f03f178f0c?quantity=2"
     },
@@ -181,7 +181,7 @@
       "gamePk": 852969,
       "provider": "Gametime",
       "section": "B",
-      "price": 3687.0,
+      "price": 3679.0,
       "faceValue": null,
       "url": "https://gametime.co/mlb-baseball/phillies-at-yankees-tickets/5-14-2027-bronx-ny-yankee-stadium/events/6a5982c8cffcd4b5cab569c9?quantity=2"
     },
@@ -189,7 +189,7 @@
       "gamePk": 852966,
       "provider": "Gametime",
       "section": "B",
-      "price": 3687.0,
+      "price": 3679.0,
       "faceValue": null,
       "url": "https://gametime.co/mlb-baseball/phillies-at-yankees-tickets/5-15-2027-bronx-ny-yankee-stadium/events/6a5982c8eba3ce1a7e72b943?quantity=2"
     },
@@ -197,7 +197,7 @@
       "gamePk": 852970,
       "provider": "Gametime",
       "section": "B",
-      "price": 3687.0,
+      "price": 3679.0,
       "faceValue": null,
       "url": "https://gametime.co/mlb-baseball/phillies-at-yankees-tickets/5-16-2027-bronx-ny-yankee-stadium/events/6a5982c82bb8d9d1a2b4273e?quantity=2"
     },
@@ -205,23 +205,23 @@
       "gamePk": 852959,
       "provider": "Gametime",
       "section": "410",
-      "price": 2415.0,
+      "price": 3022.0,
       "faceValue": null,
       "url": "https://gametime.co/mlb-baseball/angels-at-yankees-tickets/5-18-2027-bronx-ny-yankee-stadium/events/6a5982c86d6c7ba6b237a684?quantity=2"
     },
     {
       "gamePk": 852965,
       "provider": "Gametime",
-      "section": "133",
-      "price": 2415.0,
+      "section": "223",
+      "price": 3022.0,
       "faceValue": null,
       "url": "https://gametime.co/mlb-baseball/angels-at-yankees-tickets/5-19-2027-bronx-ny-yankee-stadium/events/6a5982c8e343825a1361f761?quantity=2"
     },
     {
       "gamePk": 852964,
       "provider": "Gametime",
-      "section": "133",
-      "price": 2415.0,
+      "section": "223",
+      "price": 3022.0,
       "faceValue": null,
       "url": "https://gametime.co/mlb-baseball/angels-at-yankees-tickets/5-20-2027-bronx-ny-yankee-stadium/events/6a5982c9fcf4bde363806434?quantity=2"
     },
@@ -229,7 +229,7 @@
       "gamePk": 852958,
       "provider": "Gametime",
       "section": "B",
-      "price": 3687.0,
+      "price": 3679.0,
       "faceValue": null,
       "url": "https://gametime.co/mlb-baseball/giants-at-yankees-tickets/5-21-2027-bronx-ny-yankee-stadium/events/6a5982c9ce99f76db7ef0f4c?quantity=2"
     },
@@ -237,7 +237,7 @@
       "gamePk": 852967,
       "provider": "Gametime",
       "section": "B",
-      "price": 3687.0,
+      "price": 3679.0,
       "faceValue": null,
       "url": "https://gametime.co/mlb-baseball/giants-at-yankees-tickets/5-22-2027-bronx-ny-yankee-stadium/events/6a5982c9c63731e6ce65c0fe?quantity=2"
     },
@@ -245,55 +245,55 @@
       "gamePk": 852960,
       "provider": "Gametime",
       "section": "B",
-      "price": 3687.0,
+      "price": 3679.0,
       "faceValue": null,
       "url": "https://gametime.co/mlb-baseball/giants-at-yankees-tickets/5-23-2027-bronx-ny-yankee-stadium/events/6a5982c9673e0bf3e507bff6?quantity=2"
     },
     {
       "gamePk": 852963,
       "provider": "Gametime",
-      "section": "A",
-      "price": 2117.0,
+      "section": "223",
+      "price": 1512.0,
       "faceValue": null,
       "url": "https://gametime.co/mlb-baseball/royals-at-yankees-tickets/5-31-2027-bronx-ny-yankee-stadium/events/6a5982c97702f23c4144a0ad?quantity=2"
     },
     {
       "gamePk": 852968,
       "provider": "Gametime",
-      "section": "A",
-      "price": 2117.0,
+      "section": "223",
+      "price": 1512.0,
       "faceValue": null,
       "url": "https://gametime.co/mlb-baseball/royals-at-yankees-tickets/6-1-2027-bronx-ny-yankee-stadium/events/6a5982c90a5557225e5cb2c0?quantity=2"
     },
     {
       "gamePk": 852950,
       "provider": "Gametime",
-      "section": "A",
-      "price": 2117.0,
+      "section": "B",
+      "price": 1840.0,
       "faceValue": null,
       "url": "https://gametime.co/mlb-baseball/royals-at-yankees-tickets/6-2-2027-bronx-ny-yankee-stadium/events/6a5982c99eb26e98fbf5873f?quantity=2"
     },
     {
       "gamePk": 852945,
       "provider": "Gametime",
-      "section": "A",
-      "price": 2279.0,
+      "section": "B",
+      "price": 1840.0,
       "faceValue": null,
       "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/6-8-2027-bronx-ny-yankee-stadium/events/6a5982c9f67db6c3d28cadd4?quantity=2"
     },
     {
       "gamePk": 852944,
       "provider": "Gametime",
-      "section": "A",
-      "price": 2279.0,
+      "section": "223",
+      "price": 1512.0,
       "faceValue": null,
       "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/6-9-2027-bronx-ny-yankee-stadium/events/6a5982c9179ff4e271589ffe?quantity=2"
     },
     {
       "gamePk": 852946,
       "provider": "Gametime",
-      "section": "A",
-      "price": 2279.0,
+      "section": "223",
+      "price": 1512.0,
       "faceValue": null,
       "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/6-10-2027-bronx-ny-yankee-stadium/events/6a5982c9f9ff2fd1bcbabf4d?quantity=2"
     },
@@ -301,7 +301,7 @@
       "gamePk": 852954,
       "provider": "Gametime",
       "section": "B",
-      "price": 3687.0,
+      "price": 3679.0,
       "faceValue": null,
       "url": "https://gametime.co/mlb-baseball/red-sox-at-yankees-tickets/6-11-2027-bronx-ny-yankee-stadium/events/6a5982c982a472686ba194d1?quantity=2"
     },
@@ -309,7 +309,7 @@
       "gamePk": 852953,
       "provider": "Gametime",
       "section": "B",
-      "price": 3687.0,
+      "price": 3679.0,
       "faceValue": null,
       "url": "https://gametime.co/mlb-baseball/red-sox-at-yankees-tickets/6-12-2027-bronx-ny-yankee-stadium/events/6a5982c9bc2fda67d8946dfd?quantity=2"
     },
@@ -317,23 +317,23 @@
       "gamePk": 852952,
       "provider": "Gametime",
       "section": "B",
-      "price": 3687.0,
+      "price": 3679.0,
       "faceValue": null,
       "url": "https://gametime.co/mlb-baseball/red-sox-at-yankees-tickets/6-13-2027-bronx-ny-yankee-stadium/events/6a5982c9ce99f76db7ef0f4d?quantity=2"
     },
     {
       "gamePk": 852957,
       "provider": "Gametime",
-      "section": "A",
-      "price": 2442.0,
+      "section": "112",
+      "price": 2423.0,
       "faceValue": null,
       "url": "https://gametime.co/mlb-baseball/tigers-at-yankees-tickets/6-25-2027-bronx-ny-yankee-stadium/events/6a5982c5de7afe12fa917569?quantity=2"
     },
     {
       "gamePk": 852956,
       "provider": "Gametime",
-      "section": "A",
-      "price": 2442.0,
+      "section": "18",
+      "price": 1649.0,
       "faceValue": null,
       "url": "https://gametime.co/mlb-baseball/tigers-at-yankees-tickets/6-26-2027-bronx-ny-yankee-stadium/events/6a5982c55c9b940271f715a0?quantity=2"
     },
@@ -348,32 +348,32 @@
     {
       "gamePk": 852955,
       "provider": "Gametime",
-      "section": "A",
-      "price": 2117.0,
+      "section": "112",
+      "price": 2423.0,
       "faceValue": null,
       "url": "https://gametime.co/mlb-baseball/mariners-at-yankees-tickets/6-28-2027-bronx-ny-yankee-stadium/events/6a5982c5d9794f67dc81a76e?quantity=2"
     },
     {
       "gamePk": 852948,
       "provider": "Gametime",
-      "section": "A",
-      "price": 2117.0,
+      "section": "112",
+      "price": 2423.0,
       "faceValue": null,
       "url": "https://gametime.co/mlb-baseball/mariners-at-yankees-tickets/6-29-2027-bronx-ny-yankee-stadium/events/6a5982c5d2eefd87bd3d7ee3?quantity=2"
     },
     {
       "gamePk": 852949,
       "provider": "Gametime",
-      "section": "A",
-      "price": 2117.0,
+      "section": "112",
+      "price": 2423.0,
       "faceValue": null,
       "url": "https://gametime.co/mlb-baseball/mariners-at-yankees-tickets/6-30-2027-bronx-ny-yankee-stadium/events/6a5982c545e705fc8968d005?quantity=2"
     },
     {
       "gamePk": 852947,
       "provider": "Gametime",
-      "section": "A",
-      "price": 2117.0,
+      "section": "112",
+      "price": 2423.0,
       "faceValue": null,
       "url": "https://gametime.co/mlb-baseball/mariners-at-yankees-tickets/7-1-2027-bronx-ny-yankee-stadium/events/6a5982c563af24e0173952b0?quantity=2"
     },
@@ -396,8 +396,8 @@
     {
       "gamePk": 852929,
       "provider": "Gametime",
-      "section": "B",
-      "price": 1653.0,
+      "section": "18",
+      "price": 1466.0,
       "faceValue": null,
       "url": "https://gametime.co/mlb-baseball/astros-at-yankees-tickets/7-4-2027-bronx-ny-yankee-stadium/events/6a5982c5c63731e6ce65c0fd?quantity=2"
     },
@@ -405,7 +405,7 @@
       "gamePk": 852942,
       "provider": "Gametime",
       "section": "B",
-      "price": 3577.0,
+      "price": 3569.0,
       "faceValue": null,
       "url": "https://gametime.co/mlb-baseball/mets-at-yankees-tickets/7-16-2027-bronx-ny-yankee-stadium/events/6a5982c5f9ff2fd1bcbabf4b?quantity=2"
     },
@@ -413,7 +413,7 @@
       "gamePk": 852931,
       "provider": "Gametime",
       "section": "18",
-      "price": 3594.0,
+      "price": 3587.0,
       "faceValue": null,
       "url": "https://gametime.co/mlb-baseball/mets-at-yankees-tickets/7-17-2027-bronx-ny-yankee-stadium/events/6a5982c595f54023e08bddd7?quantity=2"
     },
@@ -421,95 +421,95 @@
       "gamePk": 852939,
       "provider": "Gametime",
       "section": "B",
-      "price": 3577.0,
+      "price": 3569.0,
       "faceValue": null,
       "url": "https://gametime.co/mlb-baseball/mets-at-yankees-tickets/7-18-2027-bronx-ny-yankee-stadium/events/6a5982c5bc2fda67d8946dfb?quantity=2"
     },
     {
       "gamePk": 852938,
       "provider": "Gametime",
-      "section": "A",
-      "price": 2117.0,
+      "section": "16",
+      "price": 1166.0,
       "faceValue": null,
       "url": "https://gametime.co/mlb-baseball/guardians-at-yankees-tickets/7-19-2027-bronx-ny-yankee-stadium/events/6a5982c56d6c7ba6b237a683?quantity=2"
     },
     {
       "gamePk": 852940,
       "provider": "Gametime",
-      "section": "A",
-      "price": 2117.0,
+      "section": "18",
+      "price": 1222.0,
       "faceValue": null,
       "url": "https://gametime.co/mlb-baseball/guardians-at-yankees-tickets/7-20-2027-bronx-ny-yankee-stadium/events/6a5982c5ef04d129d5d52047?quantity=2"
     },
     {
       "gamePk": 852933,
       "provider": "Gametime",
-      "section": "A",
-      "price": 2117.0,
+      "section": "18",
+      "price": 1222.0,
       "faceValue": null,
       "url": "https://gametime.co/mlb-baseball/guardians-at-yankees-tickets/7-21-2027-bronx-ny-yankee-stadium/events/6a5982c595f54023e08bddd8?quantity=2"
     },
     {
       "gamePk": 852936,
       "provider": "Gametime",
-      "section": "A",
-      "price": 2442.0,
+      "section": "18",
+      "price": 1435.0,
       "faceValue": null,
       "url": "https://gametime.co/mlb-baseball/blue-jays-at-yankees-tickets/7-30-2027-bronx-ny-yankee-stadium/events/6a5982c5fcf4bde363806433?quantity=2"
     },
     {
       "gamePk": 852943,
       "provider": "Gametime",
-      "section": "A",
-      "price": 2604.0,
+      "section": "18",
+      "price": 1649.0,
       "faceValue": null,
       "url": "https://gametime.co/mlb-baseball/blue-jays-at-yankees-tickets/7-31-2027-bronx-ny-yankee-stadium/events/6a5982c53d28279a364e01f8?quantity=2"
     },
     {
       "gamePk": 852935,
       "provider": "Gametime",
-      "section": "A",
-      "price": 2442.0,
+      "section": "18",
+      "price": 1557.0,
       "faceValue": null,
       "url": "https://gametime.co/mlb-baseball/blue-jays-at-yankees-tickets/8-1-2027-bronx-ny-yankee-stadium/events/6a5982c6de7afe12fa91756b?quantity=2"
     },
     {
       "gamePk": 852937,
       "provider": "Gametime",
-      "section": "A",
-      "price": 2117.0,
+      "section": "B",
+      "price": 1105.0,
       "faceValue": null,
       "url": "https://gametime.co/mlb-baseball/blue-jays-at-yankees-tickets/8-2-2027-bronx-ny-yankee-stadium/events/6a5982c57702f23c4144a0ab?quantity=2"
     },
     {
       "gamePk": 852930,
       "provider": "Gametime",
-      "section": "A",
-      "price": 1953.0,
+      "section": "B",
+      "price": 1105.0,
       "faceValue": null,
       "url": "https://gametime.co/mlb-baseball/twins-at-yankees-tickets/8-3-2027-bronx-ny-yankee-stadium/events/6a5982c62bb8d9d1a2b4273c?quantity=2"
     },
     {
       "gamePk": 852932,
       "provider": "Gametime",
-      "section": "A",
-      "price": 1953.0,
+      "section": "B",
+      "price": 1105.0,
       "faceValue": null,
       "url": "https://gametime.co/mlb-baseball/twins-at-yankees-tickets/8-4-2027-bronx-ny-yankee-stadium/events/6a5982c645e705fc8968d006?quantity=2"
     },
     {
       "gamePk": 852918,
       "provider": "Gametime",
-      "section": "A",
-      "price": 1953.0,
+      "section": "B",
+      "price": 1228.0,
       "faceValue": null,
       "url": "https://gametime.co/mlb-baseball/twins-at-yankees-tickets/8-5-2027-bronx-ny-yankee-stadium/events/6a5982c6a825951fc165e5a1?quantity=2"
     },
     {
       "gamePk": 852921,
       "provider": "Gametime",
-      "section": "A",
-      "price": 2117.0,
+      "section": "18",
+      "price": 1100.0,
       "faceValue": null,
       "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/8-16-2027-bronx-ny-yankee-stadium/events/6aea546f54283950726c9c88?quantity=2"
     },
@@ -524,80 +524,80 @@
     {
       "gamePk": 852919,
       "provider": "Gametime",
-      "section": "A",
-      "price": 2117.0,
+      "section": "B",
+      "price": 1166.0,
       "faceValue": null,
       "url": "https://gametime.co/mlb-baseball/orioles-at-yankees-tickets/8-18-2027-bronx-ny-yankee-stadium/events/6a5982c64fb76aed0ed86dce?quantity=2"
     },
     {
       "gamePk": 852927,
       "provider": "Gametime",
-      "section": "A",
-      "price": 2279.0,
+      "section": "18",
+      "price": 1405.0,
       "faceValue": null,
       "url": "https://gametime.co/mlb-baseball/rangers-at-yankees-tickets/8-20-2027-bronx-ny-yankee-stadium/events/6a5982c6bc2fda67d8946dfc?quantity=2"
     },
     {
       "gamePk": 852926,
       "provider": "Gametime",
-      "section": "A",
-      "price": 2442.0,
+      "section": "18",
+      "price": 1588.0,
       "faceValue": null,
       "url": "https://gametime.co/mlb-baseball/rangers-at-yankees-tickets/8-21-2027-bronx-ny-yankee-stadium/events/6a5982c6be0211fffb590ca1?quantity=2"
     },
     {
       "gamePk": 852925,
       "provider": "Gametime",
-      "section": null,
-      "price": 17.0,
+      "section": "18",
+      "price": 1527.0,
       "faceValue": null,
       "url": "https://gametime.co/mlb-baseball/rangers-at-yankees-tickets/8-22-2027-bronx-ny-yankee-stadium/events/6a5982c6398ad60051db7679?quantity=2"
     },
     {
       "gamePk": 852920,
       "provider": "Gametime",
-      "section": "A",
-      "price": 2279.0,
+      "section": "B",
+      "price": 1228.0,
       "faceValue": null,
       "url": "https://gametime.co/mlb-baseball/padres-at-yankees-tickets/8-31-2027-bronx-ny-yankee-stadium/events/6a5982c6c40d169ac9eb4ba2?quantity=2"
     },
     {
       "gamePk": 852923,
       "provider": "Gametime",
-      "section": "A",
-      "price": 2279.0,
+      "section": "B",
+      "price": 1228.0,
       "faceValue": null,
       "url": "https://gametime.co/mlb-baseball/padres-at-yankees-tickets/9-1-2027-bronx-ny-yankee-stadium/events/6a5982c6f9ff2fd1bcbabf4c?quantity=2"
     },
     {
       "gamePk": 852928,
       "provider": "Gametime",
-      "section": "A",
-      "price": 2279.0,
+      "section": "B",
+      "price": 1228.0,
       "faceValue": null,
       "url": "https://gametime.co/mlb-baseball/padres-at-yankees-tickets/9-2-2027-bronx-ny-yankee-stadium/events/6a5982c6e8a357f03f178f0b?quantity=2"
     },
     {
       "gamePk": 852915,
       "provider": "Gametime",
-      "section": "A",
-      "price": 2117.0,
+      "section": "18",
+      "price": 1344.0,
       "faceValue": null,
       "url": "https://gametime.co/mlb-baseball/rays-at-yankees-tickets/9-3-2027-bronx-ny-yankee-stadium/events/6a5982c6d9794f67dc81a76f?quantity=2"
     },
     {
       "gamePk": 852924,
       "provider": "Gametime",
-      "section": "A",
-      "price": 2279.0,
+      "section": "18",
+      "price": 1527.0,
       "faceValue": null,
       "url": "https://gametime.co/mlb-baseball/rays-at-yankees-tickets/9-4-2027-bronx-ny-yankee-stadium/events/6a5982c65c9b940271f715a1?quantity=2"
     },
     {
       "gamePk": 852917,
       "provider": "Gametime",
-      "section": "A",
-      "price": 2117.0,
+      "section": "18",
+      "price": 1466.0,
       "faceValue": null,
       "url": "https://gametime.co/mlb-baseball/rays-at-yankees-tickets/9-5-2027-bronx-ny-yankee-stadium/events/6a5982c642a934851296db87?quantity=2"
     },
@@ -629,7 +629,7 @@
       "gamePk": 852909,
       "provider": "Gametime",
       "section": "B",
-      "price": 3687.0,
+      "price": 3679.0,
       "faceValue": null,
       "url": "https://gametime.co/mlb-baseball/red-sox-at-yankees-tickets/9-17-2027-bronx-ny-yankee-stadium/events/6a5982c6e343825a1361f760?quantity=2"
     },
@@ -637,7 +637,7 @@
       "gamePk": 852902,
       "provider": "Gametime",
       "section": "B",
-      "price": 3687.0,
+      "price": 3679.0,
       "faceValue": null,
       "url": "https://gametime.co/mlb-baseball/red-sox-at-yankees-tickets/9-18-2027-bronx-ny-yankee-stadium/events/6a5982c61dddab04b4bc8c46?quantity=2"
     },
@@ -645,7 +645,7 @@
       "gamePk": 852911,
       "provider": "Gametime",
       "section": "B",
-      "price": 3687.0,
+      "price": 3679.0,
       "faceValue": null,
       "url": "https://gametime.co/mlb-baseball/red-sox-at-yankees-tickets/9-19-2027-bronx-ny-yankee-stadium/events/6a5982c62bb8d9d1a2b4273d?quantity=2"
     },
@@ -677,7 +677,7 @@
       "gamePk": 852991,
       "provider": "Vivid Seats",
       "section": null,
-      "price": 25.0,
+      "price": 24.0,
       "faceValue": null,
       "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-3-29-2027--sports-mlb-baseball/production/7306067?quantity=2"
     },
@@ -693,7 +693,7 @@
       "gamePk": 852988,
       "provider": "Vivid Seats",
       "section": null,
-      "price": 25.0,
+      "price": 17.0,
       "faceValue": null,
       "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-3-31-2027--sports-mlb-baseball/production/7306071?quantity=2"
     },
@@ -701,7 +701,7 @@
       "gamePk": 852974,
       "provider": "Vivid Seats",
       "section": null,
-      "price": 39.0,
+      "price": 40.0,
       "faceValue": null,
       "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-4-9-2027--sports-mlb-baseball/production/7306073?quantity=2"
     },
@@ -709,7 +709,7 @@
       "gamePk": 852972,
       "provider": "Vivid Seats",
       "section": null,
-      "price": 44.0,
+      "price": 36.0,
       "faceValue": null,
       "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-4-10-2027--sports-mlb-baseball/production/7306075?quantity=2"
     },
@@ -717,7 +717,7 @@
       "gamePk": 852975,
       "provider": "Vivid Seats",
       "section": null,
-      "price": 30.0,
+      "price": 25.0,
       "faceValue": null,
       "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-4-11-2027--sports-mlb-baseball/production/7306077?quantity=2"
     },
@@ -725,7 +725,7 @@
       "gamePk": 852979,
       "provider": "Vivid Seats",
       "section": null,
-      "price": 47.0,
+      "price": 48.0,
       "faceValue": null,
       "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-4-16-2027--sports-mlb-baseball/production/7306079?quantity=2"
     },
@@ -733,7 +733,7 @@
       "gamePk": 852981,
       "provider": "Vivid Seats",
       "section": null,
-      "price": 38.0,
+      "price": 32.0,
       "faceValue": null,
       "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-4-17-2027--sports-mlb-baseball/production/7306081?quantity=2"
     },
@@ -741,7 +741,7 @@
       "gamePk": 852978,
       "provider": "Vivid Seats",
       "section": null,
-      "price": 37.0,
+      "price": 25.0,
       "faceValue": null,
       "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-4-18-2027--sports-mlb-baseball/production/7306083?quantity=2"
     },
@@ -765,7 +765,7 @@
       "gamePk": 852982,
       "provider": "Vivid Seats",
       "section": null,
-      "price": 19.0,
+      "price": 18.0,
       "faceValue": null,
       "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-4-21-2027--sports-mlb-baseball/production/7306089?quantity=2"
     },
@@ -773,7 +773,7 @@
       "gamePk": 852983,
       "provider": "Vivid Seats",
       "section": null,
-      "price": 31.0,
+      "price": 32.0,
       "faceValue": null,
       "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-4-30-2027--sports-mlb-baseball/production/7306091?quantity=2"
     },
@@ -781,7 +781,7 @@
       "gamePk": 852984,
       "provider": "Vivid Seats",
       "section": null,
-      "price": 56.0,
+      "price": 47.0,
       "faceValue": null,
       "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-5-1-2027--sports-mlb-baseball/production/7306093?quantity=2"
     },
@@ -789,7 +789,7 @@
       "gamePk": 852977,
       "provider": "Vivid Seats",
       "section": null,
-      "price": 48.0,
+      "price": 36.0,
       "faceValue": null,
       "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-5-2-2027--sports-mlb-baseball/production/7306095?quantity=2"
     },
@@ -813,7 +813,7 @@
       "gamePk": 852971,
       "provider": "Vivid Seats",
       "section": null,
-      "price": 21.0,
+      "price": 22.0,
       "faceValue": null,
       "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-5-5-2027--sports-mlb-baseball/production/7306101?quantity=2"
     },
@@ -829,7 +829,7 @@
       "gamePk": 852969,
       "provider": "Vivid Seats",
       "section": null,
-      "price": 44.0,
+      "price": 45.0,
       "faceValue": null,
       "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-5-14-2027--sports-mlb-baseball/production/7306105?quantity=2"
     },
@@ -837,7 +837,7 @@
       "gamePk": 852966,
       "provider": "Vivid Seats",
       "section": null,
-      "price": 58.0,
+      "price": 57.0,
       "faceValue": null,
       "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-5-15-2027--sports-mlb-baseball/production/7306107?quantity=2"
     },
@@ -845,7 +845,7 @@
       "gamePk": 852970,
       "provider": "Vivid Seats",
       "section": null,
-      "price": 44.0,
+      "price": 36.0,
       "faceValue": null,
       "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-5-16-2027--sports-mlb-baseball/production/7306109?quantity=2"
     },
@@ -877,7 +877,7 @@
       "gamePk": 852958,
       "provider": "Vivid Seats",
       "section": null,
-      "price": 38.0,
+      "price": 39.0,
       "faceValue": null,
       "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-5-21-2027--sports-mlb-baseball/production/7306117?quantity=2"
     },
@@ -885,7 +885,7 @@
       "gamePk": 852967,
       "provider": "Vivid Seats",
       "section": null,
-      "price": 49.0,
+      "price": 50.0,
       "faceValue": null,
       "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-5-22-2027--sports-mlb-baseball/production/7306119?quantity=2"
     },
@@ -901,7 +901,7 @@
       "gamePk": 852963,
       "provider": "Vivid Seats",
       "section": null,
-      "price": 23.0,
+      "price": 24.0,
       "faceValue": null,
       "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-5-31-2027--sports-mlb-baseball/production/7306123?quantity=2"
     },
@@ -909,7 +909,7 @@
       "gamePk": 852968,
       "provider": "Vivid Seats",
       "section": null,
-      "price": 28.0,
+      "price": 25.0,
       "faceValue": null,
       "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-6-1-2027--sports-mlb-baseball/production/7306125?quantity=2"
     },
@@ -917,7 +917,7 @@
       "gamePk": 852950,
       "provider": "Vivid Seats",
       "section": null,
-      "price": 29.0,
+      "price": 25.0,
       "faceValue": null,
       "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-6-2-2027--sports-mlb-baseball/production/7306127?quantity=2"
     },
@@ -949,7 +949,7 @@
       "gamePk": 852954,
       "provider": "Vivid Seats",
       "section": null,
-      "price": 76.0,
+      "price": 53.0,
       "faceValue": null,
       "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-6-11-2027--sports-mlb-baseball/production/7306135?quantity=2"
     },
@@ -957,7 +957,7 @@
       "gamePk": 852953,
       "provider": "Vivid Seats",
       "section": null,
-      "price": 87.0,
+      "price": 74.0,
       "faceValue": null,
       "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-6-12-2027--sports-mlb-baseball/production/7306137?quantity=2"
     },
@@ -965,7 +965,7 @@
       "gamePk": 852952,
       "provider": "Vivid Seats",
       "section": null,
-      "price": 68.0,
+      "price": 58.0,
       "faceValue": null,
       "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-6-13-2027--sports-mlb-baseball/production/7306139?quantity=2"
     },
@@ -973,7 +973,7 @@
       "gamePk": 852957,
       "provider": "Vivid Seats",
       "section": null,
-      "price": 23.0,
+      "price": 24.0,
       "faceValue": null,
       "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-6-25-2027--sports-mlb-baseball/production/7306141?quantity=2"
     },
@@ -981,7 +981,7 @@
       "gamePk": 852956,
       "provider": "Vivid Seats",
       "section": null,
-      "price": 23.0,
+      "price": 24.0,
       "faceValue": null,
       "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-6-26-2027--sports-mlb-baseball/production/7306143?quantity=2"
     },
@@ -989,7 +989,7 @@
       "gamePk": 852951,
       "provider": "Vivid Seats",
       "section": null,
-      "price": 23.0,
+      "price": 24.0,
       "faceValue": null,
       "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-6-27-2027--sports-mlb-baseball/production/7306145?quantity=2"
     },
@@ -1037,7 +1037,7 @@
       "gamePk": 852941,
       "provider": "Vivid Seats",
       "section": null,
-      "price": 30.0,
+      "price": 31.0,
       "faceValue": null,
       "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-7-3-2027--sports-mlb-baseball/production/7566240?quantity=2"
     },
@@ -1045,7 +1045,7 @@
       "gamePk": 852929,
       "provider": "Vivid Seats",
       "section": null,
-      "price": 23.0,
+      "price": 24.0,
       "faceValue": null,
       "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-7-4-2027--sports-mlb-baseball/production/7566242?quantity=2"
     },
@@ -1053,7 +1053,7 @@
       "gamePk": 852942,
       "provider": "Vivid Seats",
       "section": null,
-      "price": 121.0,
+      "price": 124.0,
       "faceValue": null,
       "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-7-16-2027--sports-mlb-baseball/production/7306161?quantity=2"
     },
@@ -1061,7 +1061,7 @@
       "gamePk": 852931,
       "provider": "Vivid Seats",
       "section": null,
-      "price": 109.0,
+      "price": 111.0,
       "faceValue": null,
       "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-7-17-2027--sports-mlb-baseball/production/7306163?quantity=2"
     },
@@ -1069,7 +1069,7 @@
       "gamePk": 852939,
       "provider": "Vivid Seats",
       "section": null,
-      "price": 85.0,
+      "price": 75.0,
       "faceValue": null,
       "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-7-18-2027--sports-mlb-baseball/production/7306165?quantity=2"
     },
@@ -1101,7 +1101,7 @@
       "gamePk": 852936,
       "provider": "Vivid Seats",
       "section": null,
-      "price": 24.0,
+      "price": 25.0,
       "faceValue": null,
       "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-7-30-2027--sports-mlb-baseball/production/7306173?quantity=2"
     },
@@ -1109,7 +1109,7 @@
       "gamePk": 852943,
       "provider": "Vivid Seats",
       "section": null,
-      "price": 23.0,
+      "price": 24.0,
       "faceValue": null,
       "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-7-31-2027--sports-mlb-baseball/production/7306175?quantity=2"
     },
@@ -1117,7 +1117,7 @@
       "gamePk": 852935,
       "provider": "Vivid Seats",
       "section": null,
-      "price": 23.0,
+      "price": 24.0,
       "faceValue": null,
       "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-8-1-2027--sports-mlb-baseball/production/7306177?quantity=2"
     },
@@ -1165,7 +1165,7 @@
       "gamePk": 852919,
       "provider": "Vivid Seats",
       "section": null,
-      "price": 17.0,
+      "price": 18.0,
       "faceValue": null,
       "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-8-18-2027--sports-mlb-baseball/production/7306195?quantity=2"
     },
@@ -1173,7 +1173,7 @@
       "gamePk": 852927,
       "provider": "Vivid Seats",
       "section": null,
-      "price": 23.0,
+      "price": 24.0,
       "faceValue": null,
       "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-8-20-2027--sports-mlb-baseball/production/7306197?quantity=2"
     },
@@ -1221,7 +1221,7 @@
       "gamePk": 852915,
       "provider": "Vivid Seats",
       "section": null,
-      "price": 24.0,
+      "price": 25.0,
       "faceValue": null,
       "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-3-2027--sports-mlb-baseball/production/7306209?quantity=2"
     },
@@ -1229,7 +1229,7 @@
       "gamePk": 852924,
       "provider": "Vivid Seats",
       "section": null,
-      "price": 23.0,
+      "price": 24.0,
       "faceValue": null,
       "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-4-2027--sports-mlb-baseball/production/7306211?quantity=2"
     },
@@ -1245,7 +1245,7 @@
       "gamePk": 852916,
       "provider": "Vivid Seats",
       "section": null,
-      "price": 16.0,
+      "price": 15.0,
       "faceValue": null,
       "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-14-2027--sports-mlb-baseball/production/7306215?quantity=2"
     },
@@ -1261,7 +1261,7 @@
       "gamePk": 852913,
       "provider": "Vivid Seats",
       "section": null,
-      "price": 12.0,
+      "price": 13.0,
       "faceValue": null,
       "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-16-2027--sports-mlb-baseball/production/7306219?quantity=2"
     },
@@ -1269,7 +1269,7 @@
       "gamePk": 852909,
       "provider": "Vivid Seats",
       "section": null,
-      "price": 76.0,
+      "price": 75.0,
       "faceValue": null,
       "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-17-2027--sports-mlb-baseball/production/7306221?quantity=2"
     },
@@ -1277,7 +1277,7 @@
       "gamePk": 852902,
       "provider": "Vivid Seats",
       "section": null,
-      "price": 85.0,
+      "price": 68.0,
       "faceValue": null,
       "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-18-2027--sports-mlb-baseball/production/7306223?quantity=2"
     },
@@ -1285,7 +1285,7 @@
       "gamePk": 852911,
       "provider": "Vivid Seats",
       "section": null,
-      "price": 73.0,
+      "price": 57.0,
       "faceValue": null,
       "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-9-19-2027--sports-mlb-baseball/production/7306225?quantity=2"
     }
