@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-23T16:20:44Z",
+  "fetchedAt": "2026-12-24T16:11:02Z",
   "quotes": [
     {
       "gamePk": 852989,
@@ -653,7 +653,7 @@
       "gamePk": 852989,
       "provider": "Vivid Seats",
       "section": null,
-      "price": 149.0,
+      "price": 153.0,
       "faceValue": null,
       "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-3-25-2027--sports-mlb-baseball/production/7306061?quantity=2"
     },
@@ -805,7 +805,7 @@
       "gamePk": 852961,
       "provider": "Vivid Seats",
       "section": null,
-      "price": 22.0,
+      "price": 15.0,
       "faceValue": null,
       "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-5-4-2027--sports-mlb-baseball/production/7306099?quantity=2"
     },
@@ -1053,7 +1053,7 @@
       "gamePk": 852942,
       "provider": "Vivid Seats",
       "section": null,
-      "price": 121.0,
+      "price": 126.0,
       "faceValue": null,
       "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-7-16-2027--sports-mlb-baseball/production/7306161?quantity=2"
     },
@@ -1173,7 +1173,7 @@
       "gamePk": 852927,
       "provider": "Vivid Seats",
       "section": null,
-      "price": 7.0,
+      "price": 23.0,
       "faceValue": null,
       "url": "https://www.vividseats.com/new-york-yankees-tickets-yankee-stadium-8-20-2027--sports-mlb-baseball/production/7306197?quantity=2"
     },
