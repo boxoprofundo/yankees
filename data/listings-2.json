@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-24T16:11:02Z",
+  "fetchedAt": "2026-12-25T16:14:06Z",
   "quotes": [
     {
       "gamePk": 852989,
@@ -164,8 +164,8 @@
     {
       "gamePk": 852971,
       "provider": "Gametime",
-      "section": "112",
-      "price": 2423.0,
+      "section": "A",
+      "price": 2051.0,
       "faceValue": null,
       "url": "https://gametime.co/mlb-baseball/rays-at-yankees-tickets/5-5-2027-bronx-ny-yankee-stadium/events/6a5982c8e8a357f03f178f0c?quantity=2"
     },
